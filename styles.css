@@ -5458,22 +5458,24 @@ body[data-page="home"] .hero .constellation-1 {
   .hero-block.hero-main {
     grid-template-columns: 1fr !important;
     gap: 0 !important;
+    text-align: center;
   }
   .hero-block.hero-main .hero-left {
     display: contents;
   }
   .hero-block.hero-main .hero-eyebrow {
     order: 1;
-    justify-self: start;
+    justify-self: center;
   }
   .hero-block.hero-main .hero-title-main {
     order: 2;
+    text-align: center;
   }
   .hero-block.hero-main .hero-right {
     order: 3;
     justify-self: center;
     text-align: center;
-    margin: 4px auto 18px;
+    margin: 6px auto 18px;
     width: 100%;
   }
   .hero-block.hero-main .hero-right picture {
@@ -5481,15 +5483,22 @@ body[data-page="home"] .hero .constellation-1 {
   }
   .hero-block.hero-main .hero-desc {
     order: 4;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
   }
   .hero-block.hero-main .hero-cta-dl {
     order: 5;
+    justify-content: center;
   }
   .hero-block.hero-main .hero-sysreq {
     order: 6;
+    text-align: center;
   }
   .hero-block.hero-main .hero-store {
     order: 7;
+    justify-self: center;
+    justify-content: center;
   }
   .hero-block.hero-main .hero-icon,
   .hero-block.hero-main .hero-icon-fallback {
@@ -5515,7 +5524,7 @@ body[data-page="home"] .hero .constellation-1 {
     gap: 10px;
   }
   .hero-block.hero-main .hero-eyebrow::before {
-    width: 26px;
+    width: 24px;
   }
   .hero-block.hero-main .hero-eyebrow::after {
     margin-left: 6px;
@@ -5555,7 +5564,7 @@ body[data-page="home"] .hero .constellation-1 {
     width: 100%;
     font-size: 14.5px;
     line-height: 1.55;
-    text-align: left;
+    text-align: center;
     margin-top: 0;
   }
   .hero-block.hero-main .hero-desc:lang(ja) {
