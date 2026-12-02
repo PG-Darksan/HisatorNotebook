@@ -5440,7 +5440,21 @@ h1:lang(ja) {
 }
 
 /* ═══ 13. モバイル版トップ: アプリロゴを説明文の上に配置しファーストビュー内に表示 ═══ */
+/* 星座 (constellation-1) がアプリロゴに重ならない位置へ調整 */
+body[data-page="home"] .hero .constellation-1 {
+  top: 635px;
+  right: 4%;
+  width: 210px;
+  height: 120px;
+}
+.hero-block.hero-main .hero-desc {
+  line-height: 1.72;
+}
+
 @media (max-width: 960px) {
+  body[data-page="home"] .hero .constellation-1 {
+    display: none;
+  }
   .hero-block.hero-main {
     grid-template-columns: 1fr !important;
     gap: 0 !important;
@@ -5459,7 +5473,7 @@ h1:lang(ja) {
     order: 3;
     justify-self: center;
     text-align: center;
-    margin: 4px auto 22px;
+    margin: 4px auto 18px;
     width: 100%;
   }
   .hero-block.hero-main .hero-right picture {
@@ -5518,19 +5532,32 @@ h1:lang(ja) {
     font-size: 0.44em;
   }
   .hero-block.hero-main .hero-right {
-    margin: 12px auto 16px;
+    margin: 10px auto 12px;
   }
   .hero-block.hero-main .hero-icon,
   .hero-block.hero-main .hero-icon-fallback {
     max-width: clamp(148px, 44vw, 184px) !important;
   }
   .hero-block.hero-main .hero-desc {
-    font-size: 14.5px;
-    line-height: 1.75;
+    font-size: 13.5px;
+    line-height: 1.48;
+    letter-spacing: -0.01em;
     margin-top: 0;
   }
+  .hero-block.hero-main .hero-desc br {
+    display: none;
+  }
+  .hero-block.hero-main .hero-desc-line {
+    display: block;
+  }
+  .hero-block.hero-main .hero-desc-line + br + .hero-desc-line {
+    margin-top: 4px;
+  }
+  .hero-block.hero-main .hero-desc-line:lang(ja) {
+    text-wrap: balance;
+  }
   .hero-block.hero-main .hero-cta-dl {
-    margin-top: 20px;
+    margin-top: 18px;
     gap: 10px;
   }
   .hero-block.hero-main .hero-store {
@@ -5543,7 +5570,7 @@ h1:lang(ja) {
     padding: 152px 0 64px;
   }
   .hero-block.hero-main .hero-right {
-    margin: 10px auto 12px;
+    margin: 8px auto 10px;
   }
   .hero-block.hero-main .hero-icon,
   .hero-block.hero-main .hero-icon-fallback {
@@ -5551,40 +5578,81 @@ h1:lang(ja) {
   }
 }
 
-/* ═══ 14. その他の製作物 — Web アプリ・サイト (extensions.html) ═══ */
-.works-nav {
+/* ═══ 14. その他の製作物 — タブ切替 & Web アプリ・サイト (extensions.html) ═══ */
+.works-tabs-wrap {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
-  margin-top: 26px;
+  margin-top: 28px;
 }
-.works-nav-link {
+.works-tabs {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
-  padding: 10px 20px;
+  gap: 6px;
+  padding: 6px;
   border-radius: 999px;
-  background: rgba(16, 28, 46, 0.78);
-  border: 1px solid rgba(111, 195, 232, 0.34);
-  color: #EAF4FC !important;
-  font-size: 13.5px;
-  font-weight: 500;
-  text-decoration: none;
-  transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+  background: rgba(10, 18, 32, 0.86);
+  border: 1px solid rgba(111, 195, 232, 0.3);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.06);
 }
-.works-nav-link:hover {
-  transform: translateY(-2px);
-  border-color: rgba(232, 181, 99, 0.72);
-  background: rgba(24, 40, 64, 0.92);
+.works-tab {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(214, 232, 246, 0.82);
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  transition: background 0.22s ease, color 0.22s ease, box-shadow 0.22s ease, transform 0.2s ease;
 }
-.works-nav-count {
+.works-tab:hover:not(.is-active) {
+  color: #FFFFFF;
+  background: rgba(111, 195, 232, 0.14);
+}
+.works-tab:focus-visible {
+  outline: 2px solid #FFD98A;
+  outline-offset: 2px;
+}
+.works-tab.is-active {
+  background: linear-gradient(135deg, #FFE6B3 0%, #F4B961 100%);
+  color: #0C1622;
+  box-shadow: 0 6px 18px rgba(244, 185, 97, 0.34);
+}
+.works-tab-count {
   font-family: 'JetBrains Mono', monospace;
   font-size: 11px;
-  padding: 2px 7px;
+  font-weight: 700;
+  padding: 2px 8px;
   border-radius: 999px;
-  background: rgba(111, 195, 232, 0.16);
+  background: rgba(111, 195, 232, 0.18);
   color: #9EDDF8;
+  transition: background 0.22s ease, color 0.22s ease;
+}
+.works-tab.is-active .works-tab-count {
+  background: rgba(12, 22, 34, 0.16);
+  color: #0C1622;
+}
+
+.works-panel[hidden] {
+  display: none !important;
+}
+.works-panel.is-active {
+  animation: works-panel-in 0.26s ease;
+}
+@keyframes works-panel-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .works-panel.is-active { animation: none; }
 }
 
 .works-section-head {
@@ -5742,8 +5810,12 @@ h1:lang(ja) {
 }
 
 .works-ext-divider {
-  padding-top: 72px;
+  padding-top: 60px;
   padding-bottom: 12px;
+}
+.works-ext-divider + .feature-detail-section {
+  border-top: none;
+  padding-top: 32px;
 }
 
 @media (max-width: 860px) {
@@ -5756,13 +5828,26 @@ h1:lang(ja) {
   }
 }
 @media (max-width: 640px) {
-  .works-nav {
-    gap: 8px;
-    margin-top: 20px;
+  .works-tabs-wrap {
+    margin-top: 22px;
   }
-  .works-nav-link {
+  .works-tabs {
+    width: 100%;
+    max-width: 420px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 5px;
+  }
+  .works-tab {
     font-size: 12.5px;
-    padding: 8px 14px;
+    padding: 10px 10px;
+    gap: 6px;
+  }
+  .works-tab-count {
+    font-size: 10.5px;
+    padding: 1px 6px;
   }
 }
+
 

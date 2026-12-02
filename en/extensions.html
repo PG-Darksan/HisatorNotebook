@@ -61,7 +61,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../images/icon.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../images/icon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../images/icon.png">
-  <link rel="stylesheet" href="../styles.css?v=20261202a">
+  <link rel="stylesheet" href="../styles.css?v=20261202b">
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "HisatorNotebook", "url": "https://hisator-notebook.com/", "logo": "https://hisator-notebook.com/images/icon.png", "sameAs": ["https://github.com/PG-Darksan", "https://github.com/PG-Darksan/HisatorNotebook", "https://apps.microsoft.com/detail/9N1TW1JD747L", "https://it-lab.hisator-notebook.com/", "https://study-lab.hisator-notebook.com/", "https://trivia.hisator-notebook.com/", "https://matching.hisator-notebook.com/"]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://hisator-notebook.com/en/"}, {"@type": "ListItem", "position": 2, "name": "Other Works", "item": "https://hisator-notebook.com/en/extensions.html"}]}</script>
@@ -106,16 +106,25 @@
     <div class="container">
       <h1 class="page-hero-title">Other Works — Web Apps & Browser Extensions</h1>
       <p class="page-hero-sub">— Free, no-signup web apps (ITlab, StudyLab, Trivia Lab, Matching) and lightweight browser extensions for Chrome, Edge, and Firefox</p>
-      <div class="works-nav">
-        <a href="#web-apps" class="works-nav-link">Web Apps & Sites <span class="works-nav-count">4</span></a>
-        <a href="#browser-extensions" class="works-nav-link">Browser Extensions <span class="works-nav-count">3</span></a>
+      <div class="works-tabs-wrap">
+        <div class="works-tabs" role="tablist" aria-label="Project categories">
+          <button type="button" class="works-tab is-active" id="tab-web-apps" role="tab" aria-selected="true" aria-controls="panel-web-apps" data-works-tab="web-apps">
+            <span>Web Apps & Sites</span>
+            <span class="works-tab-count">4</span>
+          </button>
+          <button type="button" class="works-tab" id="tab-browser-extensions" role="tab" aria-selected="false" aria-controls="panel-browser-extensions" data-works-tab="browser-extensions" tabindex="-1">
+            <span>Browser Extensions</span>
+            <span class="works-tab-count">3</span>
+          </button>
+        </div>
       </div>
     </div>
   </section>
 
   <div class="container">
 
-    <!-- Web アプリ・サイト -->
+    <!-- タブパネル 1: Web アプリ・サイト -->
+    <div class="works-panel is-active" id="panel-web-apps" role="tabpanel" aria-labelledby="tab-web-apps" data-works-panel="web-apps">
     <section class="feature-detail-section" id="web-apps">
       <div class="works-section-head">
         <div class="fd-eyebrow">— WEB APPS &amp; SITES</div>
@@ -257,7 +266,10 @@
         <b>HisatorNotebook Pro / Max Perk:</b> If you subscribe to HisatorNotebook Pro or Max, enter your User ID (UID) in each site's settings to hide ads.
       </div>
     </section>
+    </div>
 
+    <!-- タブパネル 2: ブラウザー拡張機能 -->
+    <div class="works-panel" id="panel-browser-extensions" role="tabpanel" aria-labelledby="tab-browser-extensions" data-works-panel="browser-extensions" hidden>
     <!-- ブラウザー拡張機能 見出し -->
     <div class="works-ext-divider" id="browser-extensions">
       <div class="works-section-head" style="margin-bottom:0;">
@@ -599,6 +611,7 @@
         </div>
       </div>
     </section>
+    </div>
 
   </div>
 </main>
@@ -629,7 +642,7 @@
   </div>
 </footer>
 
-<script src="../app.js" defer></script>
+<script src="../app.js?v=20261202b" defer></script>
 
 </body>
 </html>

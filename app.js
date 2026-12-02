@@ -389,6 +389,86 @@
     });
   });
 
+  /* ── その他の製作物: タブ切替 (Web アプリ・サイト / ブラウザー拡張機能) ── */
+  const worksTablist = document.querySelector('.works-tabs[role="tablist"]');
+  if (worksTablist) {
+    const tabs = Array.from(worksTablist.querySelectorAll('.works-tab[data-works-tab]'));
+    const panels = Array.from(document.querySelectorAll('.works-panel[data-works-panel]'));
+
+    function activateWorksTab(name, opts) {
+      const options = opts || {};
+      let matched = false;
+      tabs.forEach(tab => {
+        const active = tab.dataset.worksTab === name;
+        if (active) matched = true;
+        tab.classList.toggle('is-active', active);
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.tabIndex = active ? 0 : -1;
+      });
+      if (!matched) return;
+      panels.forEach(panel => {
+        const active = panel.dataset.worksPanel === name;
+        panel.classList.toggle('is-active', active);
+        panel.hidden = !active;
+        panel.querySelectorAll('video').forEach(v => {
+          if (active) {
+            if (v.hasAttribute('autoplay') && v.muted) {
+              v.play().catch(() => {});
+            }
+          } else {
+            try { v.pause(); } catch (e) {}
+          }
+        });
+      });
+      if (options.updateHash && history && history.replaceState) {
+        const hash = name === 'browser-extensions' ? '#browser-extensions' : '#web-apps';
+        history.replaceState(null, '', hash);
+      }
+      if (options.scrollToId) {
+        const target = document.getElementById(options.scrollToId);
+        if (target) {
+          requestAnimationFrame(() => {
+            target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          });
+        }
+      }
+    }
+
+    tabs.forEach((tab, idx) => {
+      tab.addEventListener('click', () => {
+        activateWorksTab(tab.dataset.worksTab, { updateHash: true });
+      });
+      tab.addEventListener('keydown', (e) => {
+        let nextIdx = null;
+        if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+        else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+        else if (e.key === 'Home') nextIdx = 0;
+        else if (e.key === 'End') nextIdx = tabs.length - 1;
+        if (nextIdx !== null) {
+          e.preventDefault();
+          tabs[nextIdx].focus();
+          activateWorksTab(tabs[nextIdx].dataset.worksTab, { updateHash: true });
+        }
+      });
+    });
+
+    function syncTabFromHash(shouldScroll) {
+      const id = (location.hash || '').replace(/^#/, '');
+      if (!id) return;
+      const target = document.getElementById(id);
+      if (!target) return;
+      const panel = target.closest('.works-panel[data-works-panel]');
+      if (!panel) return;
+      const isSpecificItem = (id !== 'web-apps' && id !== 'browser-extensions' && id !== 'panel-web-apps' && id !== 'panel-browser-extensions');
+      activateWorksTab(panel.dataset.worksPanel, {
+        scrollToId: (shouldScroll && isSpecificItem) ? id : null
+      });
+    }
+
+    syncTabFromHash(true);
+    window.addEventListener('hashchange', () => syncTabFromHash(true));
+  }
+
   /* ── 共通フォーム: ヘルパ ── */
   function showError(input, errorEl, message) {
     input.classList.add('is-error');
