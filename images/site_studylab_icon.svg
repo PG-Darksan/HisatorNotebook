@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#10131e"/>
+  <text x="28" y="43" text-anchor="middle" font-size="29" font-weight="800" letter-spacing="-1.5" font-family="system-ui,-apple-system,sans-serif" fill="#d4f989">SL</text>
+  <circle cx="53" cy="15" r="4.2" fill="#5eead4"/>
+  <circle cx="53" cy="27" r="3.8" fill="#fda4af"/>
+</svg>

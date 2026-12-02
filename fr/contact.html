@@ -7,7 +7,8 @@
   <meta name="description" content="Contact HisatorNotebook : bugs et demandes de fonctionnalités, lus par le développeur. Choisissez une catégorie, indiquez nom, e-mail et message.">
   <meta name="keywords" content="contact,assistance,signalement de bug,demande de fonctionnalité">
   <meta name="author" content="HisatorNotebook">
-  <meta name="robots" content="index, follow">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#0C1622">
   <link rel="canonical" href="https://hisator-notebook.com/fr/contact.html">
   <!-- i18n:alternates (_i18n/build.py が書く) -->
   <link rel="alternate" hreflang="ja" href="https://hisator-notebook.com/contact.html">
@@ -27,35 +28,47 @@
   <meta property="og:title" content="Contact — signalement de bugs et demandes de fonctionnalités | HisatorNotebook">
   <meta property="og:description" content="Contact HisatorNotebook : bugs et demandes de fonctionnalités, lus par le développeur. Choisissez une catégorie, indiquez nom, e-mail et message.">
   <meta property="og:url" content="https://hisator-notebook.com/fr/contact.html">
-  <meta property="og:image" content="https://hisator-notebook.com/images/icon.png">
-  <meta property="og:image:width" content="512">
-  <meta property="og:image:height" content="512">
+  <meta property="og:image" content="https://hisator-notebook.com/images/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Icône de l’application HisatorNotebook">
   <meta property="og:site_name" content="HisatorNotebook">
   <meta property="og:locale" content="fr_FR">
+  <!-- i18n:og-locales (_i18n/build.py が書く) -->
+  <meta property="og:locale:alternate" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:locale:alternate" content="ko_KR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="ru_RU">
+  <!-- /i18n:og-locales -->
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact — signalement de bugs et demandes de fonctionnalités | HisatorNotebook">
   <meta name="twitter:description" content="Contact HisatorNotebook : bugs et demandes de fonctionnalités, lus par le développeur. Choisissez une catégorie, indiquez nom, e-mail et message.">
-  <meta name="twitter:image" content="https://hisator-notebook.com/images/icon.png">
+  <meta name="twitter:image" content="https://hisator-notebook.com/images/og-image.png">
   <meta name="twitter:image:alt" content="Icône de l’application HisatorNotebook">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="manifest" href="../manifest.webmanifest">
   <link rel="shortcut icon" href="../images/icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="../images/icon.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../images/icon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../images/icon.png">
-  <link rel="stylesheet" href="../styles.css?v=20261122b">
+  <link rel="stylesheet" href="../styles.css?v=20261202a">
 
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "HisatorNotebook", "url": "https://hisator-notebook.com/", "logo": "https://hisator-notebook.com/images/icon.png", "sameAs": ["https://github.com/PG-Darksan/HisatorNotebook"]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "HisatorNotebook", "url": "https://hisator-notebook.com/", "logo": "https://hisator-notebook.com/images/icon.png", "sameAs": ["https://github.com/PG-Darksan", "https://github.com/PG-Darksan/HisatorNotebook", "https://apps.microsoft.com/detail/9N1TW1JD747L", "https://it-lab.hisator-notebook.com/", "https://study-lab.hisator-notebook.com/", "https://trivia.hisator-notebook.com/", "https://matching.hisator-notebook.com/"]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://hisator-notebook.com/fr/"}, {"@type": "ListItem", "position": 2, "name": "Contact", "item": "https://hisator-notebook.com/fr/contact.html"}]}</script>
 </head>
 <body data-page="contact">
 
-<nav id="nav">
+<nav id="nav" aria-label="Navigation principale">
   <a href="index.html" class="brand">
     <span class="brand-mark"><img src="../images/icon.png" alt="HisatorNotebook" width="512" height="512" loading="eager" decoding="async">
     </span>
@@ -178,7 +191,7 @@
       </span>
       HisatorNotebook
     </div>
-    <nav class="footer-nav">
+    <nav class="footer-nav" aria-label="Navigation du pied de page">
       <a href="index.html">Accueil</a>
       <a href="features-windows.html">Fonctionnalités Windows</a>
       <a href="features-android.html">Fonctionnalités Android</a>

@@ -61,7 +61,8 @@ PAGES = ['index.html', 'features-windows.html', 'features-android.html', 'ai.htm
 LEGAL = {'privacy.html', 'terms.html'}
 SITEMAP_PAGES = ['index.html', 'features-windows.html', 'features-android.html',
                  'pricing.html', 'ai.html', 'platform.html', 'extensions.html', 'contact.html',
-                 'privacy.html', 'terms.html', 'tokutei.html']
+                 'privacy.html', 'terms.html', 'tokutei.html',
+                 'extensions-privacy.html', 'account-deletion.html']
 
 # 規約類の訳の頭に置く断り書き ({ja} = 日本語の原文への相対リンク)
 NOTICE = {
@@ -283,7 +284,7 @@ class Renderer:
     def ld(self, o, org=False):
         if isinstance(o, dict):
             org = o.get('@type') == 'Organization'
-            return {k: (self.lang.hreflang if k == 'inLanguage' and self.lang is not None
+            return {k: (self.lang.hreflang if k == 'inLanguage' and isinstance(v, str) and self.lang is not None
                         else self.ld(v, org)) for k, v in o.items()}
         if isinstance(o, list):
             return [self.ld(v, org) for v in o]
@@ -388,11 +389,25 @@ def with_alternates(text, page, nl):
     return text
 
 
+def with_og_locales(text, cur, nl):
+    rows = ['<!-- i18n:og-locales (_i18n/build.py が書く) -->']
+    rows += ['<meta property="og:locale:alternate" content="%s">' % L.locale
+             for L in LANGS if L is not cur]
+    rows.append('<!-- /i18n:og-locales -->')
+    block = (nl + '  ').join(rows)
+    if '<!-- i18n:og-locales' in text:
+        return re.sub(r'<!-- i18n:og-locales.*?<!-- /i18n:og-locales -->', lambda m: block,
+                      text, 1, re.S)
+    text, _ = re.subn(r'(<meta property="og:locale" content="[^"]*">)',
+                      lambda m: m.group(1) + nl + '  ' + block, text, 1)
+    return text
+
+
 def ja_source(page):
     """日本語ページに hreflang と言語メニューを入れた物 (これを訳の元にもする)"""
     text = read(ROOT / page)
     nl = nl_of(text)
-    return with_menu(with_alternates(text, page, nl), page, JA, nl)
+    return with_menu(with_og_locales(with_alternates(text, page, nl), JA, nl), page, JA, nl)
 
 
 HOLE = '<!--i18n:menu-->'
@@ -422,6 +437,7 @@ def localize(page, lang, tr):
         out, n = re.subn(pat, rep, out, 1)
         if not n and 'og:' not in pat:
             raise SystemExit('%s: %s が無い' % (page, pat))
+    out = with_og_locales(out, lang, nl)
     if lang.dir in FONTS:
         if JA_FONTS not in out:
             raise SystemExit('%s: 書体の URL が見つからない' % page)

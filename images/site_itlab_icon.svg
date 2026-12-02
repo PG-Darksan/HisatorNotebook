@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="itlabBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3F62E0"/>
+      <stop offset="100%" stop-color="#223799"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#itlabBg)" stroke="#7EA0FF" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="14" y="12" width="36" height="40" rx="6" stroke="#FFFFFF" stroke-width="3.2"/>
+  <line x1="23" y1="12" x2="23" y2="52" stroke="#FFFFFF" stroke-width="3.2"/>
+  <line x1="29" y1="23" x2="42" y2="23" stroke="#C8DCFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="29" y1="32" x2="42" y2="32" stroke="#C8DCFF" stroke-width="3" stroke-linecap="round"/>
+  <line x1="29" y1="41" x2="37" y2="41" stroke="#C8DCFF" stroke-width="3" stroke-linecap="round"/>
+</svg>
