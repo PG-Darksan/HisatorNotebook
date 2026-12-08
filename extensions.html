@@ -61,7 +61,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="images/icon.png">
   <link rel="icon" type="image/png" sizes="16x16" href="images/icon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="images/icon.png">
-  <link rel="stylesheet" href="styles.css?v=20261202d">
+  <link rel="stylesheet" href="styles.css?v=20261208a">
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "HisatorNotebook", "url": "https://hisator-notebook.com/", "logo": "https://hisator-notebook.com/images/icon.png", "sameAs": ["https://github.com/PG-Darksan", "https://github.com/PG-Darksan/HisatorNotebook", "https://apps.microsoft.com/detail/9N1TW1JD747L", "https://it-lab.hisator-notebook.com/", "https://study-lab.hisator-notebook.com/", "https://trivia.hisator-notebook.com/", "https://matching.hisator-notebook.com/"]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://hisator-notebook.com/"}, {"@type": "ListItem", "position": 2, "name": "その他の製作物", "item": "https://hisator-notebook.com/extensions.html"}]}</script>
@@ -105,16 +105,16 @@
   <section class="page-hero">
     <div class="container">
       <h1 class="page-hero-title">その他の製作物 — Web アプリ ＆ ブラウザー拡張機能</h1>
-      <p class="page-hero-sub">— 登録不要・無料で使える Web サイト（ITlab・StudyLab・トリビアラボ・出会いレーダー）と、Chrome・Edge・Firefox 向けの軽量拡張機能</p>
+      <p class="page-hero-sub">— Chrome・Edge・Firefox 向けの軽量拡張機能と、登録不要・無料で使える学習・図鑑・地図などの Web サイト</p>
       <div class="works-tabs-wrap">
         <div class="works-tabs" role="tablist" aria-label="製作物カテゴリ">
-          <button type="button" class="works-tab is-active" id="tab-web-apps" role="tab" aria-selected="true" aria-controls="panel-web-apps" data-works-tab="web-apps">
-            <span>Web アプリ・サイト</span>
-            <span class="works-tab-count">4</span>
-          </button>
-          <button type="button" class="works-tab" id="tab-browser-extensions" role="tab" aria-selected="false" aria-controls="panel-browser-extensions" data-works-tab="browser-extensions" tabindex="-1">
+          <button type="button" class="works-tab is-active" id="tab-browser-extensions" role="tab" aria-selected="true" aria-controls="panel-browser-extensions" data-works-tab="browser-extensions">
             <span>ブラウザー拡張機能</span>
             <span class="works-tab-count">3</span>
+          </button>
+          <button type="button" class="works-tab" id="tab-web-apps" role="tab" aria-selected="false" aria-controls="panel-web-apps" data-works-tab="web-apps" tabindex="-1">
+            <span>Web アプリ・サイト</span>
+            <span class="works-tab-count">97</span>
           </button>
         </div>
       </div>
@@ -123,153 +123,8 @@
 
   <div class="container">
 
-    <!-- タブパネル 1: Web アプリ・サイト -->
-    <div class="works-panel is-active" id="panel-web-apps" role="tabpanel" aria-labelledby="tab-web-apps" data-works-panel="web-apps">
-    <section class="feature-detail-section" id="web-apps">
-      <div class="works-section-head">
-        <div class="fd-eyebrow">— WEB APPS &amp; SITES</div>
-        <h2 class="works-section-title">Web アプリ・サイト</h2>
-        <p class="works-section-sub">アカウント登録不要・無料でブラウザーからすぐ使える学習・雑学クイズ・イベント検索サイトを公開しています。</p>
-      </div>
-
-      <div class="web-apps-grid">
-        <!-- 01: ITlab -->
-        <article class="web-app-card" id="it-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 01 / IT LAB</div>
-            <span class="web-app-domain">it-lab.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="images/site_itlab_icon.svg" alt="ITlab（IT図鑑）アイコン" class="ext-app-icon" width="56" height="56" loading="eager">
-            <div>
-              <h3 class="web-app-name">ITlab（IT図鑑）</h3>
-              <div class="ext-en-sub">IT Encyclopedia &amp; Certification Prep</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">無料・登録不要</span>
-            <span class="web-app-tag">全 67 資格対応</span>
-            <span class="web-app-tag">13 言語 UI</span>
-          </div>
-          <p class="web-app-desc">
-            全 2,295 語の IT 技術用語、全 67 資格・試験別の用語一覧、図解・実装例・実践シナリオ文章題までを備えた IT 学習 Web アプリです。
-          </p>
-          <ul class="web-app-points">
-            <li>2,295 語の IT 用語（18 分野）・214 図解・836 実装例を収録</li>
-            <li>IPA 国家試験・AWS / Azure / GCP・Java・Python・LinuC など 67 資格の演習（全 5,109 問）</li>
-            <li>登録不要・オフライン対応・キーボード操作と 13 言語 UI に対応</li>
-          </ul>
-          <a href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>ITlab（IT図鑑）を開く</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 02: StudyLab -->
-        <article class="web-app-card" id="study-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 02 / STUDY LAB</div>
-            <span class="web-app-domain">study-lab.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="images/site_studylab_icon.svg" alt="StudyLab アイコン" class="ext-app-icon" width="56" height="56" loading="eager">
-            <div>
-              <h3 class="web-app-name">StudyLab（総合学習帳）</h3>
-              <div class="ext-en-sub">Study Atlas — 13 School &amp; Exam Subjects</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">無料・登録不要</span>
-            <span class="web-app-tag">全 13 教科</span>
-            <span class="web-app-tag">英単語 11,009 語</span>
-          </div>
-          <p class="web-app-desc">
-            中学から大学入試までの全 13 教科（数学・理科・英語・国語・社会・地歴公民・情報Ⅰ）を、教科書目次・図解・解説・例題で学べる総合学習 Web アプリです。
-          </p>
-          <ul class="web-app-points">
-            <li>英文法と大学入試英単語 11,009 語（暗記カード・聞き流し・4 択テスト）を一体化</li>
-            <li>国語の教科書定番作品要点・古典文学史年表・理数の図解と公式ガイドを網羅</li>
-            <li>学習記録はブラウザーに自動保存・引き継ぎコードや JSON で別端末へ移行可能</li>
-          </ul>
-          <a href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>StudyLab を開く</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 03: Trivia Lab -->
-        <article class="web-app-card" id="trivia-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 03 / TRIVIA LAB</div>
-            <span class="web-app-domain">trivia.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="images/site_trivia_icon.svg" alt="トリビアラボ（Trivia Lab）アイコン" class="ext-app-icon" width="56" height="56" loading="lazy">
-            <div>
-              <h3 class="web-app-name">トリビアラボ（Trivia Lab）</h3>
-              <div class="ext-en-sub">2,000-Question Multilingual Trivia Quiz</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">無料・登録不要</span>
-            <span class="web-app-tag">全 2,000 問</span>
-            <span class="web-app-tag">6 言語対応</span>
-          </div>
-          <p class="web-app-desc">
-            生き物・天文・地理・植物・音楽・歴史・科学・食と生活・言葉と文化・からだの 10 ジャンル、全 2,000 問を 1 回 5 問ずつ解説付きで遊べる 4 択雑学クイズサイトです。
-          </p>
-          <ul class="web-app-points">
-            <li>全 2,000 問に挿絵・正解と他の選択肢の解説・参考文献リンクを収録</li>
-            <li>間違えた問題の復習モードや、全 2,000 問の検索カタログ・絞り込みに対応</li>
-            <li>日本語・英語・中国語（簡体/繁体）・韓国語・スペイン語の 6 言語に対応</li>
-          </ul>
-          <a href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>トリビアラボを開く</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 04: Matching -->
-        <article class="web-app-card" id="matching">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 04 / MATCHING</div>
-            <span class="web-app-domain">matching.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="images/site_matching_icon.svg" alt="出会いレーダー（Matching）アイコン" class="ext-app-icon" width="56" height="56" loading="lazy">
-            <div>
-              <h3 class="web-app-name">出会いレーダー（Matching）</h3>
-              <div class="ext-en-sub">Radius-Based Local Event Finder</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">無料・登録不要</span>
-            <span class="web-app-tag">地図 × 半径検索</span>
-            <span class="web-app-tag">条件共有 URL</span>
-          </div>
-          <p class="web-app-desc">
-            現在地や指定した駅名・地点から半径 1〜100 km 以内の街コン・婚活パーティー・趣味コンを、地図と一覧で直感的に探せる Web アプリです。
-          </p>
-          <ul class="web-app-points">
-            <li>現在地・地名や駅名検索・地図タップで中心を決め、半径 1〜100 km を円表示</li>
-            <li>地図上の番号付きピンと一覧が連動し、カテゴリ・日程・料金順で絞り込み可能</li>
-            <li>検索条件をそのまま URL で共有でき、アカウント登録不要ですぐ利用可能</li>
-          </ul>
-          <a href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>出会いレーダーを開く</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-      </div>
-
-      <div class="web-apps-adfree-note">
-        <b>HisatorNotebook Pro / Max 特典:</b> HisatorNotebook の Pro または Max プランをご利用の方は、各サイトの設定から利用者 ID（UID）を登録することで広告を非表示にできます。
-      </div>
-    </section>
-    </div>
-
-    <!-- タブパネル 2: ブラウザー拡張機能 -->
-    <div class="works-panel" id="panel-browser-extensions" role="tabpanel" aria-labelledby="tab-browser-extensions" data-works-panel="browser-extensions" hidden>
+    <!-- タブパネル 1: ブラウザー拡張機能 (既定) -->
+    <div class="works-panel is-active" id="panel-browser-extensions" role="tabpanel" aria-labelledby="tab-browser-extensions" data-works-panel="browser-extensions">
     <!-- ブラウザー拡張機能 見出し -->
     <div class="works-ext-divider" id="browser-extensions">
       <div class="works-section-head" style="margin-bottom:0;">
@@ -613,6 +468,702 @@
     </section>
     </div>
 
+    <!-- タブパネル 2: Web アプリ・サイト -->
+    <div class="works-panel" id="panel-web-apps" role="tabpanel" aria-labelledby="tab-web-apps" data-works-panel="web-apps" hidden>
+    <section class="feature-detail-section" id="web-apps">
+      <div class="works-section-head">
+        <div class="fd-eyebrow">— WEB APPS &amp; SITES</div>
+        <h2 class="works-section-title">Web アプリ・サイト</h2>
+        <p class="works-section-sub">アカウント登録不要・無料でブラウザーからすぐ使える、学習・図鑑・地図・クイズなどの Web サイトを公開しています。</p>
+      </div>
+
+      <div class="web-apps-grid">
+        <!-- 01: ITlab -->
+        <article class="web-app-card" id="it-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 01 / IT LAB</div>
+            <span class="web-app-domain">it-lab.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="images/site_itlab_icon.svg" alt="ITlab（IT図鑑）アイコン" class="ext-app-icon" width="56" height="56" loading="eager">
+            <div>
+              <h3 class="web-app-name">ITlab（IT図鑑）</h3>
+              <div class="ext-en-sub">IT Encyclopedia &amp; Certification Prep</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">無料・登録不要</span>
+            <span class="web-app-tag">全 67 資格対応</span>
+            <span class="web-app-tag">13 言語 UI</span>
+          </div>
+          <p class="web-app-desc">
+            全 2,295 語の IT 技術用語、全 67 資格・試験別の用語一覧、図解・実装例・実践シナリオ文章題までを備えた IT 学習 Web アプリです。
+          </p>
+          <ul class="web-app-points">
+            <li>2,295 語の IT 用語（18 分野）・214 図解・836 実装例を収録</li>
+            <li>IPA 国家試験・AWS / Azure / GCP・Java・Python・LinuC など 67 資格の演習（全 5,109 問）</li>
+            <li>登録不要・オフライン対応・キーボード操作と 13 言語 UI に対応</li>
+          </ul>
+          <a href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>ITlab（IT図鑑）を開く</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 02: StudyLab -->
+        <article class="web-app-card" id="study-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 02 / STUDY LAB</div>
+            <span class="web-app-domain">study-lab.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="images/site_studylab_icon.svg" alt="StudyLab アイコン" class="ext-app-icon" width="56" height="56" loading="eager">
+            <div>
+              <h3 class="web-app-name">StudyLab（総合学習帳）</h3>
+              <div class="ext-en-sub">Study Atlas — 13 School &amp; Exam Subjects</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">無料・登録不要</span>
+            <span class="web-app-tag">全 13 教科</span>
+            <span class="web-app-tag">英単語 11,009 語</span>
+          </div>
+          <p class="web-app-desc">
+            中学から大学入試までの全 13 教科（数学・理科・英語・国語・社会・地歴公民・情報Ⅰ）を、教科書目次・図解・解説・例題で学べる総合学習 Web アプリです。
+          </p>
+          <ul class="web-app-points">
+            <li>英文法と大学入試英単語 11,009 語（暗記カード・聞き流し・4 択テスト）を一体化</li>
+            <li>国語の教科書定番作品要点・古典文学史年表・理数の図解と公式ガイドを網羅</li>
+            <li>学習記録はブラウザーに自動保存・引き継ぎコードや JSON で別端末へ移行可能</li>
+          </ul>
+          <a href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>StudyLab を開く</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 03: Trivia Lab -->
+        <article class="web-app-card" id="trivia-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 03 / TRIVIA LAB</div>
+            <span class="web-app-domain">trivia.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="images/site_trivia_icon.svg" alt="トリビアラボ（Trivia Lab）アイコン" class="ext-app-icon" width="56" height="56" loading="lazy">
+            <div>
+              <h3 class="web-app-name">トリビアラボ（Trivia Lab）</h3>
+              <div class="ext-en-sub">2,000-Question Multilingual Trivia Quiz</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">無料・登録不要</span>
+            <span class="web-app-tag">全 2,000 問</span>
+            <span class="web-app-tag">6 言語対応</span>
+          </div>
+          <p class="web-app-desc">
+            生き物・天文・地理・植物・音楽・歴史・科学・食と生活・言葉と文化・からだの 10 ジャンル、全 2,000 問を 1 回 5 問ずつ解説付きで遊べる 4 択雑学クイズサイトです。
+          </p>
+          <ul class="web-app-points">
+            <li>全 2,000 問に挿絵・正解と他の選択肢の解説・参考文献リンクを収録</li>
+            <li>間違えた問題の復習モードや、全 2,000 問の検索カタログ・絞り込みに対応</li>
+            <li>日本語・英語・中国語（簡体/繁体）・韓国語・スペイン語の 6 言語に対応</li>
+          </ul>
+          <a href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>トリビアラボを開く</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 04: Matching -->
+        <article class="web-app-card" id="matching">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 04 / MATCHING</div>
+            <span class="web-app-domain">matching.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="images/site_matching_icon.svg" alt="出会いレーダー（Matching）アイコン" class="ext-app-icon" width="56" height="56" loading="lazy">
+            <div>
+              <h3 class="web-app-name">出会いレーダー（Matching）</h3>
+              <div class="ext-en-sub">Radius-Based Local Event Finder</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">無料・登録不要</span>
+            <span class="web-app-tag">地図 × 半径検索</span>
+            <span class="web-app-tag">条件共有 URL</span>
+          </div>
+          <p class="web-app-desc">
+            現在地や指定した駅名・地点から半径 1〜100 km 以内の街コン・婚活パーティー・趣味コンを、地図と一覧で直感的に探せる Web アプリです。
+          </p>
+          <ul class="web-app-points">
+            <li>現在地・地名や駅名検索・地図タップで中心を決め、半径 1〜100 km を円表示</li>
+            <li>地図上の番号付きピンと一覧が連動し、カテゴリ・日程・料金順で絞り込み可能</li>
+            <li>検索条件をそのまま URL で共有でき、アカウント登録不要ですぐ利用可能</li>
+          </ul>
+          <a href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>出会いレーダーを開く</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
+
+      <div class="web-apps-adfree-note">
+        <b>HisatorNotebook Pro / Max 特典:</b> HisatorNotebook の Pro または Max プランをご利用の方は、各サイトの設定から利用者 ID（UID）を登録することで広告を非表示にできます。
+      </div>
+
+      <!-- sites:begin -->
+      <div class="sites-directory" id="all-sites">
+        <div class="sites-dir-head">
+          <div class="fd-eyebrow">— ALL SITES</div>
+          <h3 class="sites-dir-title">サイト一覧</h3>
+        </div>
+        <div class="sites-filter">
+          <input type="search" class="sites-search" placeholder="サイト名・内容で絞り込み" aria-label="サイトを絞り込む" autocomplete="off">
+          <div class="sites-chips" role="group" aria-label="カテゴリー">
+            <button type="button" class="sites-chip is-active" data-cat="all" aria-pressed="true"><span>すべて</span><span class="sites-chip-count">97</span></button>
+            <button type="button" class="sites-chip" data-cat="study" aria-pressed="false"><span>学習・理数・工学</span><span class="sites-chip-count">18</span></button>
+            <button type="button" class="sites-chip" data-cat="it" aria-pressed="false"><span>IT・AI・開発</span><span class="sites-chip-count">13</span></button>
+            <button type="button" class="sites-chip" data-cat="lang" aria-pressed="false"><span>語学・ことば</span><span class="sites-chip-count">10</span></button>
+            <button type="button" class="sites-chip" data-cat="culture" aria-pressed="false"><span>歴史・社会・文化</span><span class="sites-chip-count">14</span></button>
+            <button type="button" class="sites-chip" data-cat="geo" aria-pressed="false"><span>地図・地理・自然</span><span class="sites-chip-count">13</span></button>
+            <button type="button" class="sites-chip" data-cat="ent" aria-pressed="false"><span>エンタメ・ゲーム</span><span class="sites-chip-count">15</span></button>
+            <button type="button" class="sites-chip" data-cat="life" aria-pressed="false"><span>暮らし・お金・地域</span><span class="sites-chip-count">14</span></button>
+          </div>
+        </div>
+
+        <section class="sites-group" data-cat="study" aria-labelledby="sites-cat-study">
+          <h4 class="sites-group-title" id="sites-cat-study"><span>学習・理数・工学</span><span class="sites-group-count">18</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">StudyLab（総合学習帳）</div>
+              <div class="site-card-desc">中学〜大学入試の 13 教科を図解・解説・例題で学ぶ</div>
+              <div class="site-card-host">study-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/aptitude-test-prep/" target="_blank" rel="noopener">
+              <div class="site-card-name">適性検査ラボ</div>
+              <div class="site-card-desc">SPI・玉手箱など 6 種のオリジナル問題 280 問と性格診断</div>
+              <div class="site-card-host">pg-darksan.github.io/aptitude-test-prep</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">力学アトラス</div>
+              <div class="site-card-desc">高校物理から大学の古典力学までを 9 つのシミュレーターで</div>
+              <div class="site-card-host">pg-darksan.github.io/mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/analytical-mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">解析力学アトラス</div>
+              <div class="site-card-desc">ラグランジュ・ハミルトン力学を二重振り子などの実験で</div>
+              <div class="site-card-host">pg-darksan.github.io/analytical-mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/quantum-mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">量子力学アトラス</div>
+              <div class="site-card-desc">二重スリット・トンネル効果など 8 つのシミュレーター</div>
+              <div class="site-card-host">pg-darksan.github.io/quantum-mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/thermal-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">熱工学アトラス</div>
+              <div class="site-card-desc">熱力学の法則・熱機関のサイクル・伝熱をシミュレーターで</div>
+              <div class="site-card-host">pg-darksan.github.io/thermal-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/electrical-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">電気電子工学アトラス</div>
+              <div class="site-card-desc">回路・半導体・オペアンプ・デジタル論理を動く回路で</div>
+              <div class="site-card-host">pg-darksan.github.io/electrical-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/control-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">制御工学アトラス</div>
+              <div class="site-card-desc">フィードバック制御から PID・LQR の倒立振子まで</div>
+              <div class="site-card-host">pg-darksan.github.io/control-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/materials-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">材料工学アトラス</div>
+              <div class="site-card-desc">結晶・状態図・熱処理・応力ひずみ線図を動かして学ぶ</div>
+              <div class="site-card-host">pg-darksan.github.io/materials-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/biomedical-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">医用工学アトラス</div>
+              <div class="site-card-desc">生体計測・医用画像・人工臓器・電気安全を 7 つの実験で</div>
+              <div class="site-card-host">pg-darksan.github.io/biomedical-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/fisheries-science/" target="_blank" rel="noopener">
+              <div class="site-card-name">水産学アトラス</div>
+              <div class="site-card-desc">資源管理・養殖・鮮度など水産学の 7 分野を図解で</div>
+              <div class="site-card-host">pg-darksan.github.io/fisheries-science</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/linear-algebra/" target="_blank" rel="noopener">
+              <div class="site-card-name">線形代数アトラス</div>
+              <div class="site-card-desc">ベクトル・行列・固有値・SVD を全 12 章と実験室で</div>
+              <div class="site-card-host">pg-darksan.github.io/linear-algebra</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/vector-calculus/" target="_blank" rel="noopener">
+              <div class="site-card-name">ベクトル解析アトラス</div>
+              <div class="site-card-desc">grad・div・rot と積分定理を動く図で</div>
+              <div class="site-card-host">pg-darksan.github.io/vector-calculus</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/complex-analysis/" target="_blank" rel="noopener">
+              <div class="site-card-name">複素解析アトラス</div>
+              <div class="site-card-desc">複素平面から留数定理・リーマン球面まで全 12 章</div>
+              <div class="site-card-host">pg-darksan.github.io/complex-analysis</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/differential-equations/" target="_blank" rel="noopener">
+              <div class="site-card-name">微分方程式アトラス</div>
+              <div class="site-card-desc">1 階の微分方程式からカオス・熱と波動の方程式まで</div>
+              <div class="site-card-host">pg-darksan.github.io/differential-equations</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/discrete-math/" target="_blank" rel="noopener">
+              <div class="site-card-name">離散数学アトラス</div>
+              <div class="site-card-desc">論理・集合・グラフ・RSA 暗号を 10 の実験で</div>
+              <div class="site-card-host">pg-darksan.github.io/discrete-math</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/statistics/" target="_blank" rel="noopener">
+              <div class="site-card-name">統計学アトラス</div>
+              <div class="site-card-desc">検定・信頼区間・回帰を動く図とシミュレーターで</div>
+              <div class="site-card-host">pg-darksan.github.io/statistics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/unsolved-problems/" target="_blank" rel="noopener">
+              <div class="site-card-name">未解決の境界</div>
+              <div class="site-card-desc">リーマン予想など数学と物理学の未解決問題 24 件を図解</div>
+              <div class="site-card-host">pg-darksan.github.io/unsolved-problems</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="it" aria-labelledby="sites-cat-it">
+          <h4 class="sites-group-title" id="sites-cat-it"><span>IT・AI・開発</span><span class="sites-group-count">13</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ITlab（IT図鑑）</div>
+              <div class="site-card-desc">IT 用語 2,295 語と 67 資格のオリジナル練習問題</div>
+              <div class="site-card-host">it-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/ml-ai-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">ML &amp; AI アトラス</div>
+              <div class="site-card-desc">機械学習 18 手法・画像認識 OSS・主要 LLM の比較</div>
+              <div class="site-card-host">pg-darksan.github.io/ml-ai-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/ai-coding-cli-guide/" target="_blank" rel="noopener">
+              <div class="site-card-name">AI コーディング CLI 比較リファレンス</div>
+              <div class="site-card-desc">Codex・Claude Code・Antigravity のコマンド 190 件と MCP 設定</div>
+              <div class="site-card-host">pg-darksan.github.io/ai-coding-cli-guide</div>
+            </a>
+            <a class="site-card" href="https://ai-slide-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">AI Slide Lab</div>
+              <div class="site-card-desc">同じお題の AI スライド 40 枚でモデルと Skills を比較</div>
+              <div class="site-card-host">ai-slide-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/app-dev-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">アプリ開発技術アトラス</div>
+              <div class="site-card-desc">スマホ・業務用・ゲームの開発技術を比較</div>
+              <div class="site-card-host">pg-darksan.github.io/app-dev-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/app-store-publishing-manual/" target="_blank" rel="noopener">
+              <div class="site-card-name">アプリストア公開マニュアル</div>
+              <div class="site-card-desc">6 ストアの登録・審査・リジェクト対策をまとめた手引き</div>
+              <div class="site-card-host">pg-darksan.github.io/app-store-publishing-manual</div>
+            </a>
+            <a class="site-card" href="https://git-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Git Visual Atlas</div>
+              <div class="site-card-desc">Git のコマンド 32 個と Pull Request の原則を動く図で</div>
+              <div class="site-card-host">git-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://network-protocol-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">通信プロトコル視覚化図鑑</div>
+              <div class="site-card-desc">DNS・TCP・TLS など 8 種の通信を 1 ステップずつ再生</div>
+              <div class="site-card-host">network-protocol-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://linux-distro-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Linux ディストリビューション図鑑</div>
+              <div class="site-card-desc">31 種のシェア・特徴・系統樹と 1 対 1 の比較</div>
+              <div class="site-card-host">linux-distro-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://it-history-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">COMPUTING CHRONICLE</div>
+              <div class="site-card-desc">IT 技術の転換点 46 件と製品 12 個の誕生史</div>
+              <div class="site-card-host">it-history-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://everyday-tech-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">身近な技術の仕組み図鑑</div>
+              <div class="site-card-desc">バーコードから GPS・暗号まで 18 技術を図解と実験で</div>
+              <div class="site-card-host">everyday-tech-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/only-in-app-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">そのアプリにしかない機能大図鑑</div>
+              <div class="site-card-desc">3 大ストアの 35 アプリの代わりのきかない機能</div>
+              <div class="site-card-host">pg-darksan.github.io/only-in-app-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/sns-signup-hub/" target="_blank" rel="noopener">
+              <div class="site-card-name">SNS Signup Hub</div>
+              <div class="site-card-desc">SNS 101 件の公式アカウント作成ページへのリンク集</div>
+              <div class="site-card-host">pg-darksan.github.io/sns-signup-hub</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="lang" aria-labelledby="sites-cat-lang">
+          <h4 class="sites-group-title" id="sites-cat-lang"><span>語学・ことば</span><span class="sites-group-count">10</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://pg-darksan.github.io/English-words/" target="_blank" rel="noopener">
+              <div class="site-card-name">入試英単語</div>
+              <div class="site-card-desc">大学入試の英単語・熟語 11,009 項目をカードとテストで</div>
+              <div class="site-card-host">pg-darksan.github.io/English-words</div>
+            </a>
+            <a class="site-card" href="https://english-etymology.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">英語の語源アトラス</div>
+              <div class="site-card-desc">語根・接辞で読む英単語の由来と 67 語根の派生語</div>
+              <div class="site-card-host">english-etymology.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/abbreviations/" target="_blank" rel="noopener">
+              <div class="site-card-name">略語アトラス</div>
+              <div class="site-card-desc">10 分野 215 語の略語の正式名称・頭文字・由来</div>
+              <div class="site-card-host">pg-darksan.github.io/abbreviations</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/chigai-zukan/" target="_blank" rel="noopener">
+              <div class="site-card-name">違い図鑑</div>
+              <div class="site-card-desc">似ている物・言葉 60 テーマの違いを図解と比較表で</div>
+              <div class="site-card-host">pg-darksan.github.io/chigai-zukan</div>
+            </a>
+            <a class="site-card" href="https://chinese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">華語・中華アトラス</div>
+              <div class="site-card-desc">中国語の発音・会話と中国文化・主要 12 都市</div>
+              <div class="site-card-host">chinese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://taiwanese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">台湾語・台湾文化アトラス</div>
+              <div class="site-card-desc">台湾語の声調・フレーズと夜市・茶・廟の文化</div>
+              <div class="site-card-host">taiwanese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://korean-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">韓国語・韓国文化アトラス</div>
+              <div class="site-card-desc">ハングル・発音の変化・フレーズと主要 8 都市</div>
+              <div class="site-card-host">korean-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://german-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ドイツ語＆ドイツ文化アトラス</div>
+              <div class="site-card-desc">発音・名詞の性と格変化・会話と主要 12 都市</div>
+              <div class="site-card-host">german-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://portuguese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Português Atlas</div>
+              <div class="site-card-desc">欧州ポルトガル語の発音・動詞の活用と主要 10 都市</div>
+              <div class="site-card-host">portuguese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://brazil-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ブラジル語アトラス</div>
+              <div class="site-card-desc">音声で学ぶブラジルポルトガル語と主要 9 都市</div>
+              <div class="site-card-host">brazil-atlas.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="culture" aria-labelledby="sites-cat-culture">
+          <h4 class="sites-group-title" id="sites-cat-culture"><span>歴史・社会・文化</span><span class="sites-group-count">14</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://pg-darksan.github.io/company-history/" target="_blank" rel="noopener">
+              <div class="site-card-name">企業歴史図鑑</div>
+              <div class="site-card-desc">日本と世界の有名企業 32 社の創業と沿革</div>
+              <div class="site-card-host">pg-darksan.github.io/company-history</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/japan-political-parties/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本政党史アーカイブ</div>
+              <div class="site-card-desc">明治から 2026 年までの政党の変遷を年表と系譜図で</div>
+              <div class="site-card-host">pg-darksan.github.io/japan-political-parties</div>
+            </a>
+            <a class="site-card" href="https://japan-origins.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本発祥大百科</div>
+              <div class="site-card-desc">世界に広がった日本生まれの発明・文化 62 件</div>
+              <div class="site-card-host">japan-origins.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/economics/" target="_blank" rel="noopener">
+              <div class="site-card-name">経済学アトラス</div>
+              <div class="site-card-desc">需要と供給・IS-LM・ゲーム理論を 6 つの実験室で</div>
+              <div class="site-card-host">pg-darksan.github.io/economics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/psychology/" target="_blank" rel="noopener">
+              <div class="site-card-name">心理学アトラス</div>
+              <div class="site-card-desc">認知バイアスなど心理学の現象・用語 137 項目</div>
+              <div class="site-card-host">pg-darksan.github.io/psychology</div>
+            </a>
+            <a class="site-card" href="https://philosophy-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">哲学アトラス</div>
+              <div class="site-card-desc">哲学者 35 人と西洋・東洋 2,600 年の哲学史</div>
+              <div class="site-card-host">philosophy-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://myth-bible.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">神話と聖書の書庫</div>
+              <div class="site-card-desc">聖書と世界の神話 30 篇の要約と人物辞典</div>
+              <div class="site-card-host">myth-bible.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/famous-artists/" target="_blank" rel="noopener">
+              <div class="site-card-name">世界の著名芸術家ギャラリー</div>
+              <div class="site-card-desc">芸術家 32 名とパブリックドメインの名画 69 点</div>
+              <div class="site-card-host">pg-darksan.github.io/famous-artists</div>
+            </a>
+            <a class="site-card" href="https://design-award-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">デザイン賞大鑑</div>
+              <div class="site-card-desc">グッドデザイン大賞と世界のデザイン賞の受賞作 111 件</div>
+              <div class="site-card-host">design-award-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/buzzword-archive/" target="_blank" rel="noopener">
+              <div class="site-card-name">新語・流行語大賞アーカイブ</div>
+              <div class="site-card-desc">1984〜2026 年の歴代受賞語 458 語</div>
+              <div class="site-card-host">pg-darksan.github.io/buzzword-archive</div>
+            </a>
+            <a class="site-card" href="https://net-meme-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ネットミーム元ネタ大辞典</div>
+              <div class="site-card-desc">日本と海外のネットミーム 42 件の起源と広まり方</div>
+              <div class="site-card-host">net-meme-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kaidan/" target="_blank" rel="noopener">
+              <div class="site-card-name">百鬼夜話</div>
+              <div class="site-card-desc">古典怪談から都市伝説まで 24 話を縦書きでも読める</div>
+              <div class="site-card-host">pg-darksan.github.io/kaidan</div>
+            </a>
+            <a class="site-card" href="https://urban-legends.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">都市伝説アーカイブ</div>
+              <div class="site-card-desc">日本と世界の都市伝説 32 件の発祥と検証</div>
+              <div class="site-card-host">urban-legends.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/unsolved-cases/" target="_blank" rel="noopener">
+              <div class="site-card-name">未解決事件アーカイブ</div>
+              <div class="site-card-desc">日本と世界の未解決事件 24 件の経緯と論点</div>
+              <div class="site-card-host">pg-darksan.github.io/unsolved-cases</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="geo" aria-labelledby="sites-cat-geo">
+          <h4 class="sites-group-title" id="sites-cat-geo"><span>地図・地理・自然</span><span class="sites-group-count">13</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://furusato.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ふるさと図鑑</div>
+              <div class="site-card-desc">47 都道府県の名所・方言・郷土料理・お土産</div>
+              <div class="site-card-host">furusato.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://hyakumeizan-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本百名山マップ</div>
+              <div class="site-card-desc">全 100 座を地形図と航空写真で探す</div>
+              <div class="site-card-host">hyakumeizan-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://japan-history-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">発祥の地・歴史事件マップ</div>
+              <div class="site-card-desc">近くの「日本初」と歴史事件の現場 258 件を探す</div>
+              <div class="site-card-host">japan-history-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://anime-seichi-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">アニメ・漫画 聖地巡礼マップ</div>
+              <div class="site-card-desc">97 作品の聖地 152 か所を地図で探す</div>
+              <div class="site-card-host">anime-seichi-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/japan-campus-map/" target="_blank" rel="noopener">
+              <div class="site-card-name">全国大学キャンパスマップ</div>
+              <div class="site-card-desc">264 大学 419 キャンパスを学部と偏差値で探す</div>
+              <div class="site-card-host">pg-darksan.github.io/japan-campus-map</div>
+            </a>
+            <a class="site-card" href="https://japan-railways.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本鉄道大鑑</div>
+              <div class="site-card-desc">55 路線の停車駅と 155 年の鉄道史</div>
+              <div class="site-card-host">japan-railways.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/world-heritage-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">世界遺産アトラス</div>
+              <div class="site-card-desc">世界遺産 45 件を世界地図と衛星写真で巡る</div>
+              <div class="site-card-host">pg-darksan.github.io/world-heritage-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/world-flags-quiz/" target="_blank" rel="noopener">
+              <div class="site-card-name">世界の国旗・首都アトラス</div>
+              <div class="site-card-desc">197 の国・地域の国旗と首都をクイズで覚える</div>
+              <div class="site-card-host">pg-darksan.github.io/world-flags-quiz</div>
+            </a>
+            <a class="site-card" href="https://us-states-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">アメリカ 50 州アトラス</div>
+              <div class="site-card-desc">州の形・位置・州都を 5 種の地図クイズで</div>
+              <div class="site-card-host">us-states-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://constellations.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">星空・星座アトラス</div>
+              <div class="site-card-desc">いま見える星と 46 星座の見頃が分かる星空マップ</div>
+              <div class="site-card-host">constellations.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://cosmos-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">宇宙・天体アトラス</div>
+              <div class="site-card-desc">惑星・星雲・銀河をシミュレーターで学ぶ</div>
+              <div class="site-card-host">cosmos-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fish-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">魚類大鑑</div>
+              <div class="site-card-desc">魚 36 種の旬・捌き方・生息域</div>
+              <div class="site-card-host">fish-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://gemstone-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">世界宝石図鑑</div>
+              <div class="site-card-desc">宝石 40 種の鉱物データと 1 カラットの時価相場</div>
+              <div class="site-card-host">gemstone-atlas.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="ent" aria-labelledby="sites-cat-ent">
+          <h4 class="sites-group-title" id="sites-cat-ent"><span>エンタメ・ゲーム</span><span class="sites-group-count">15</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">トリビアラボ</div>
+              <div class="site-card-desc">解説と出典付きの 4 択雑学クイズ</div>
+              <div class="site-card-host">trivia.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/igo/" target="_blank" rel="noopener">
+              <div class="site-card-name">幽玄囲碁</div>
+              <div class="site-card-desc">9・13・19 路盤で CPU と対局できる囲碁</div>
+              <div class="site-card-host">pg-darksan.github.io/igo</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/shogi/" target="_blank" rel="noopener">
+              <div class="site-card-name">将棋道場</div>
+              <div class="site-card-desc">4 段階の AI と対局できる本将棋</div>
+              <div class="site-card-host">pg-darksan.github.io/shogi</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/sports-rules/" target="_blank" rel="noopener">
+              <div class="site-card-name">スポルル</div>
+              <div class="site-card-desc">12 競技のルールを審判ゲームとクイズで</div>
+              <div class="site-card-host">pg-darksan.github.io/sports-rules</div>
+            </a>
+            <a class="site-card" href="https://mystery-dungeon-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">不思議のダンジョン 仕組みラボ</div>
+              <div class="site-card-desc">ローグライクの仕組みを遊びながら学ぶ</div>
+              <div class="site-card-host">mystery-dungeon-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://zelda-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ハイラル年代記</div>
+              <div class="site-card-desc">ゼルダの伝説 25 作品の物語を時系列で解説</div>
+              <div class="site-card-host">zelda-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fate-story-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Fate Chronicle</div>
+              <div class="site-card-desc">Fate シリーズ 8 系統の物語を時系列で解説</div>
+              <div class="site-card-host">fate-story-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://jojo-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ジョジョ部別クロニクル</div>
+              <div class="site-card-desc">第 1〜9 部の解説・血統図・スタンド図鑑</div>
+              <div class="site-card-host">jojo-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/seiyuu-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本声優名鑑</div>
+              <div class="site-card-desc">声優 48 名の声質・所属・代表作と公式 PV</div>
+              <div class="site-card-host">pg-darksan.github.io/seiyuu-atlas</div>
+            </a>
+            <a class="site-card" href="https://idol-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">アイドルグループ完全図鑑</div>
+              <div class="site-card-desc">国内外のアイドル 45 組の歴史と系譜</div>
+              <div class="site-card-host">idol-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://singer-origins.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">有名歌手の生い立ちアーカイブ</div>
+              <div class="site-card-desc">歌手 34 組の幼少期から名曲誕生まで</div>
+              <div class="site-card-host">singer-origins.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://enka-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">演歌大鑑</div>
+              <div class="site-card-desc">演歌の歴史・歌手 47 名・名曲 75 曲</div>
+              <div class="site-card-host">enka-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kouhaku-archive/" target="_blank" rel="noopener">
+              <div class="site-card-name">紅白歌合戦アーカイブ</div>
+              <div class="site-card-desc">1951〜2026 年の出場歌手と曲目</div>
+              <div class="site-card-host">pg-darksan.github.io/kouhaku-archive</div>
+            </a>
+            <a class="site-card" href="https://western-hits-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">洋楽名曲アーカイブ</div>
+              <div class="site-card-desc">1960〜2026 年の人気洋楽 134 曲を年別に</div>
+              <div class="site-card-host">western-hits-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://owarai-gp-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">笑冠大鑑</div>
+              <div class="site-card-desc">お笑い賞レース 6 大会の歴代王者と決勝進出者</div>
+              <div class="site-card-host">owarai-gp-archive.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="life" aria-labelledby="sites-cat-life">
+          <h4 class="sites-group-title" id="sites-cat-life"><span>暮らし・お金・地域</span><span class="sites-group-count">14</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://japan-tax-simulator.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本の税金シミュレーター</div>
+              <div class="site-card-desc">令和 8 年分の所得税・住民税と手取りを試算</div>
+              <div class="site-card-host">japan-tax-simulator.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/trade-guide/" target="_blank" rel="noopener">
+              <div class="site-card-name">Trade Atlas</div>
+              <div class="site-card-desc">株・FX・仮想通貨の手法と PBR の見方</div>
+              <div class="site-card-host">pg-darksan.github.io/trade-guide</div>
+            </a>
+            <a class="site-card" href="https://takarakuji.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">宝くじ完全図鑑</div>
+              <div class="site-card-desc">全 21 種の当せん確率・賞金・期待値</div>
+              <div class="site-card-host">takarakuji.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kaiten-sushi/" target="_blank" rel="noopener">
+              <div class="site-card-name">回転寿司チェーン比較ナビ</div>
+              <div class="site-card-desc">6 社の決算・店舗数・価格を比較</div>
+              <div class="site-card-host">pg-darksan.github.io/kaiten-sushi</div>
+            </a>
+            <a class="site-card" href="https://business-manners.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">社会人マナー辞典</div>
+              <div class="site-card-desc">席次・名刺交換・敬語を図解で</div>
+              <div class="site-card-host">business-manners.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://dental-care-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">歯のケア図鑑</div>
+              <div class="site-card-desc">磨く場所・虫歯の C1〜C4・歯ブラシの選び方</div>
+              <div class="site-card-host">dental-care-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fatigue-gi-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">疲れにくい食＆GI辞典</div>
+              <div class="site-card-desc">130 品目の GI 値・GL 値と疲れにくい食材</div>
+              <div class="site-card-host">fatigue-gi-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/pollen-radar/" target="_blank" rel="noopener">
+              <div class="site-card-name">花粉レーダー</div>
+              <div class="site-card-desc">現在地周辺の花粉の飛散の推定と薬選び</div>
+              <div class="site-card-host">pg-darksan.github.io/pollen-radar</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/nearby-companies/" target="_blank" rel="noopener">
+              <div class="site-card-name">周辺企業マップ</div>
+              <div class="site-card-desc">現在地の近くの企業・オフィスを地図で探す</div>
+              <div class="site-card-host">pg-darksan.github.io/nearby-companies</div>
+            </a>
+            <a class="site-card" href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">出会いレーダー</div>
+              <div class="site-card-desc">近くの街コン・婚活イベントを半径で探す</div>
+              <div class="site-card-host">matching.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://live.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ライブレーダー</div>
+              <div class="site-card-desc">近くのライブ・コンサートを半径で探す</div>
+              <div class="site-card-host">live.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://martial-arts.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">格闘技レーダー</div>
+              <div class="site-card-desc">近くの格闘技ジム・道場を半径で探す</div>
+              <div class="site-card-host">martial-arts.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://volunteer.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ボランティアレーダー</div>
+              <div class="site-card-desc">近くのボランティアの募集を半径で探す</div>
+              <div class="site-card-host">volunteer.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/circle-finder/" target="_blank" rel="noopener">
+              <div class="site-card-name">大人のサークル帖</div>
+              <div class="site-card-desc">年齢・性別に合う社会人サークルと体験の例</div>
+              <div class="site-card-host">pg-darksan.github.io/circle-finder</div>
+            </a>
+          </div>
+        </section>
+
+        <p class="sites-empty" hidden>条件に合うサイトはありません</p>
+      </div>
+      <!-- sites:end -->
+    </section>
+    </div>
+
   </div>
 </main>
 
@@ -646,7 +1197,7 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261202b" defer></script>
+<script src="app.js?v=20261208a" defer></script>
 
 </body>
 </html>

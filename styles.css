@@ -5456,7 +5456,8 @@ body[data-page="home"] .hero .constellation-1 {
     display: none;
   }
   .hero-block.hero-main {
-    grid-template-columns: 1fr !important;
+    /* minmax(0, …): 長い行があっても列が画面幅より広がらないように (1fr だけだと最小幅 = 中身の幅) */
+    grid-template-columns: minmax(0, 1fr) !important;
     gap: 0 !important;
     text-align: center;
   }
@@ -5593,10 +5594,30 @@ body[data-page="home"] .hero .constellation-1 {
   .hero-block.hero-main .hero-sysreq {
     width: 100%;
   }
+  /* 動作環境は項目 (sysreq-item) の切れ目で折り返す。 nowrap だと macOS を足した時のように
+     1 行が画面より長くなり、 グリッドの列ごと広がってヒーロー全体が右にはみ出す。
+     HTML の区切り「・」「 · 」 は文字の大きさ 0 で隠し、 項目の後ろに付け直す
+     (そのままだと折り返した行が「・」 で始まる)。 HTML は訳の辞書の鍵なので触らない */
+  .hero-block.hero-main .hero-sysreq {
+    --sysreq-fs: 12.5px;
+    --sysreq-ls: 0.02em;
+    --sysreq-sep: "\00a0·\00a0";
+    font-size: 0;
+    white-space: normal;
+    text-wrap: balance;
+  }
   .hero-block.hero-main .hero-sysreq:lang(ja) {
-    font-size: clamp(9.8px, 2.74vw, 12.5px);
-    letter-spacing: -0.01em;
-    white-space: nowrap;
+    --sysreq-fs: clamp(9.8px, 2.74vw, 12.5px);
+    --sysreq-ls: -0.01em;
+    --sysreq-sep: "・";
+  }
+  .hero-block.hero-main .hero-sysreq .sysreq-item {
+    font-size: var(--sysreq-fs);
+    letter-spacing: var(--sysreq-ls);
+    line-height: 1.7;
+  }
+  .hero-block.hero-main .hero-sysreq .sysreq-item:not(:last-child)::after {
+    content: var(--sysreq-sep);
   }
   .hero-block.hero-main .hero-store {
     justify-self: center;
@@ -5877,14 +5898,42 @@ body[data-page="home"] .hero .constellation-1 {
     gap: 4px;
     padding: 5px;
   }
+  /* 狭い画面では件数 (97 など) を札の下の行へ回す。 nowrap のままだと
+     「Web アプリ・サイト 97」 が半分の幅に収まらず、 件数が枠の外へはみ出す */
   .works-tab {
     font-size: 12.5px;
-    padding: 10px 10px;
-    gap: 6px;
+    padding: 9px 8px;
+    gap: 3px 6px;
+    flex-wrap: wrap;
+    align-content: center;
+    white-space: normal;
+    line-height: 1.3;
+    min-width: 0;
+    text-align: center;
+  }
+  /* 片方だけ 2 行になっても左右の札の高さをそろえる */
+  .works-tabs {
+    align-items: stretch;
+  }
+  /* 札が 2 行に折れる時も 「拡張機 / 能」 のように 1 字だけ残さない (文節で折る) */
+  .works-tab > span:first-child {
+    text-wrap: balance;
+  }
+  .works-tab > span:first-child:lang(ja) {
+    word-break: keep-all;
+    word-break: auto-phrase;
+    overflow-wrap: anywhere;
   }
   .works-tab-count {
     font-size: 10.5px;
     padding: 1px 6px;
+  }
+}
+@media (max-width: 360px) {
+  /* 320px 幅でも 「ブラウザー拡張機能」 (1 文節) が 1 行に収まる大きさ */
+  .works-tab {
+    font-size: 11.5px;
+    padding: 8px 6px;
   }
 }
 
@@ -5894,4 +5943,201 @@ body[data-page="home"] .hero .constellation-1 {
   cursor: not-allowed;
   pointer-events: none;
   box-shadow: none;
+}
+
+/* ═══ 14. その他の製作物: Web サイト一覧 (2026-12-08、 約 100 件) ═══
+   extensions.html の <!-- sites:begin --> 〜 <!-- sites:end -->。 カテゴリーのチップと
+   語句で絞り込む (app.js)。 カード全体が 1 つのリンク。 名前・説明・URL は別の div
+   (= 訳の辞書の鍵が別々になり、 URL が変わっても訳し直しが要らない) */
+.sites-directory {
+  margin-top: 56px;
+}
+.sites-dir-head {
+  margin-bottom: 18px;
+}
+.sites-dir-title {
+  font-family: var(--font-serif);
+  font-size: clamp(21px, 2.4vw, 27px);
+  font-weight: 600;
+  line-height: 1.35;
+  color: #FFFFFF;
+}
+.sites-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+.sites-search {
+  width: min(100%, 440px);
+  padding: 11px 18px;
+  border-radius: 999px;
+  border: 1px solid rgba(111, 195, 232, 0.34);
+  background: rgba(10, 18, 32, 0.86);
+  color: #FFFFFF;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.4;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.sites-search::placeholder {
+  color: rgba(214, 228, 239, 0.5);
+}
+.sites-search:focus {
+  border-color: rgba(244, 185, 97, 0.75);
+  box-shadow: 0 0 0 3px rgba(244, 185, 97, 0.18);
+}
+.sites-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.sites-chip {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(111, 195, 232, 0.3);
+  background: rgba(10, 18, 32, 0.7);
+  color: rgba(214, 232, 246, 0.86);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.sites-chip:hover:not(.is-active) {
+  color: #FFFFFF;
+  background: rgba(111, 195, 232, 0.14);
+}
+.sites-chip:focus-visible {
+  outline: 2px solid #FFD98A;
+  outline-offset: 2px;
+}
+.sites-chip.is-active {
+  background: linear-gradient(135deg, #FFE6B3 0%, #F4B961 100%);
+  border-color: transparent;
+  color: #0C1622;
+}
+.sites-chip-count,
+.sites-group-count {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 1px 7px;
+  border-radius: 999px;
+  background: rgba(111, 195, 232, 0.18);
+  color: #9EDDF8;
+}
+.sites-chip.is-active .sites-chip-count {
+  background: rgba(12, 22, 34, 0.16);
+  color: #0C1622;
+}
+.sites-group + .sites-group {
+  margin-top: 34px;
+}
+.sites-group-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  font-family: var(--font-serif);
+  font-size: 18px;
+  font-weight: 600;
+  color: #FFE4A8;
+}
+.sites-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(250px, 100%), 1fr));
+  gap: 12px;
+}
+.site-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 15px 16px 13px;
+  border-radius: 14px;
+  background: linear-gradient(165deg, rgba(18, 30, 48, 0.88) 0%, rgba(10, 18, 31, 0.94) 100%);
+  border: 1px solid rgba(111, 195, 232, 0.22);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.site-card:hover {
+  transform: translateY(-2px);
+  border-color: rgba(232, 181, 99, 0.62);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.36);
+}
+.site-card:focus-visible {
+  outline: 2px solid #FFD98A;
+  outline-offset: 2px;
+}
+.site-card-name {
+  padding-right: 18px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.45;
+  color: #FFFFFF;
+}
+.site-card-name::after {
+  content: "↗";
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  font-size: 13px;
+  color: rgba(244, 185, 97, 0.85);
+}
+.site-card-desc {
+  font-size: 13px;
+  line-height: 1.65;
+  color: rgba(214, 228, 239, 0.8);
+}
+.site-card-host {
+  margin-top: auto;
+  padding-top: 4px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  line-height: 1.4;
+  color: rgba(158, 221, 248, 0.72);
+  overflow-wrap: anywhere;
+}
+.sites-group[hidden],
+.site-card[hidden],
+.sites-empty[hidden] {
+  display: none !important;
+}
+.sites-empty {
+  padding: 28px 0 8px;
+  text-align: center;
+  font-size: 14px;
+  color: rgba(214, 228, 239, 0.72);
+}
+:is(.site-card-name, .site-card-desc):lang(ja) {
+  word-break: keep-all;
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 640px) {
+  .sites-directory {
+    margin-top: 44px;
+  }
+  .sites-search {
+    width: 100%;
+  }
+  .sites-chips {
+    gap: 6px;
+  }
+  .sites-chip {
+    padding: 6px 11px;
+    font-size: 12.5px;
+  }
+  .site-card {
+    padding: 13px 14px 12px;
+  }
 }

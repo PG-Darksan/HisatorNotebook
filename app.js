@@ -469,6 +469,53 @@
     window.addEventListener('hashchange', () => syncTabFromHash(true));
   }
 
+  /* ── その他の製作物: Web サイト一覧の絞り込み (カテゴリーのチップ + 語句) ──
+     語句は空白区切りの全部を含むカードだけ残す (名前・説明・URL の文字が対象)。
+     画面の文言 (該当なし) は HTML 側に置くので、 各言語の訳は build.py が入れる */
+  const sitesDir = document.querySelector('.sites-directory');
+  if (sitesDir) {
+    const chips = Array.from(sitesDir.querySelectorAll('.sites-chip[data-cat]'));
+    const groups = Array.from(sitesDir.querySelectorAll('.sites-group[data-cat]'));
+    const search = sitesDir.querySelector('.sites-search');
+    const empty = sitesDir.querySelector('.sites-empty');
+    const norm = (s) => String(s || '').normalize('NFKC').toLowerCase();
+    const haystack = new Map();
+    groups.forEach(g => g.querySelectorAll('.site-card').forEach(card => {
+      haystack.set(card, norm(card.textContent.replace(/\s+/g, ' ') + ' ' + card.getAttribute('href')));
+    }));
+    let currentCat = 'all';
+
+    function applySitesFilter() {
+      const words = norm(search ? search.value : '').split(/\s+/).filter(Boolean);
+      let shown = 0;
+      groups.forEach(g => {
+        const catOk = currentCat === 'all' || g.dataset.cat === currentCat;
+        let n = 0;
+        g.querySelectorAll('.site-card').forEach(card => {
+          const ok = catOk && words.every(w => haystack.get(card).includes(w));
+          card.hidden = !ok;
+          if (ok) n++;
+        });
+        g.hidden = n === 0;
+        shown += n;
+      });
+      if (empty) empty.hidden = shown !== 0;
+    }
+
+    chips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        currentCat = chip.dataset.cat;
+        chips.forEach(c => {
+          const on = c === chip;
+          c.classList.toggle('is-active', on);
+          c.setAttribute('aria-pressed', on ? 'true' : 'false');
+        });
+        applySitesFilter();
+      });
+    });
+    if (search) search.addEventListener('input', applySitesFilter);
+  }
+
   /* ── 共通フォーム: ヘルパ ── */
   function showError(input, errorEl, message) {
     input.classList.add('is-error');

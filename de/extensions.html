@@ -61,7 +61,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../images/icon.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../images/icon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../images/icon.png">
-  <link rel="stylesheet" href="../styles.css?v=20261202d">
+  <link rel="stylesheet" href="../styles.css?v=20261208a">
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "HisatorNotebook", "url": "https://hisator-notebook.com/", "logo": "https://hisator-notebook.com/images/icon.png", "sameAs": ["https://github.com/PG-Darksan", "https://github.com/PG-Darksan/HisatorNotebook", "https://apps.microsoft.com/detail/9N1TW1JD747L", "https://it-lab.hisator-notebook.com/", "https://study-lab.hisator-notebook.com/", "https://trivia.hisator-notebook.com/", "https://matching.hisator-notebook.com/"]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Startseite", "item": "https://hisator-notebook.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Weitere Projekte", "item": "https://hisator-notebook.com/de/extensions.html"}]}</script>
@@ -105,16 +105,16 @@
   <section class="page-hero">
     <div class="container">
       <h1 class="page-hero-title">Weitere Projekte — Web-Apps & Browser-Erweiterungen</h1>
-      <p class="page-hero-sub">— Kostenlose Web-Apps ohne Anmeldung (ITlab, StudyLab, Trivia Lab, Matching) und schlanke Erweiterungen für Chrome, Edge und Firefox</p>
+      <p class="page-hero-sub">— Schlanke Erweiterungen für Chrome, Edge und Firefox sowie kostenlose Websites ohne Anmeldung für Lernen, Nachschlagewerke, Karten und mehr</p>
       <div class="works-tabs-wrap">
         <div class="works-tabs" role="tablist" aria-label="Projektkategorien">
-          <button type="button" class="works-tab is-active" id="tab-web-apps" role="tab" aria-selected="true" aria-controls="panel-web-apps" data-works-tab="web-apps">
-            <span>Web-Apps & Websites</span>
-            <span class="works-tab-count">4</span>
-          </button>
-          <button type="button" class="works-tab" id="tab-browser-extensions" role="tab" aria-selected="false" aria-controls="panel-browser-extensions" data-works-tab="browser-extensions" tabindex="-1">
+          <button type="button" class="works-tab is-active" id="tab-browser-extensions" role="tab" aria-selected="true" aria-controls="panel-browser-extensions" data-works-tab="browser-extensions">
             <span>Browser-Erweiterungen</span>
             <span class="works-tab-count">3</span>
+          </button>
+          <button type="button" class="works-tab" id="tab-web-apps" role="tab" aria-selected="false" aria-controls="panel-web-apps" data-works-tab="web-apps" tabindex="-1">
+            <span>Web-Apps & Websites</span>
+            <span class="works-tab-count">97</span>
           </button>
         </div>
       </div>
@@ -123,153 +123,8 @@
 
   <div class="container">
 
-    <!-- タブパネル 1: Web アプリ・サイト -->
-    <div class="works-panel is-active" id="panel-web-apps" role="tabpanel" aria-labelledby="tab-web-apps" data-works-panel="web-apps">
-    <section class="feature-detail-section" id="web-apps">
-      <div class="works-section-head">
-        <div class="fd-eyebrow">— WEB APPS &amp; SITES</div>
-        <h2 class="works-section-title">Web-Apps & Websites</h2>
-        <p class="works-section-sub">Kostenlose Web-Apps ohne Registrierung direkt im Browser — für IT-Wissen, Schulfächer, Quizfragen und lokale Events.</p>
-      </div>
-
-      <div class="web-apps-grid">
-        <!-- 01: ITlab -->
-        <article class="web-app-card" id="it-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 01 / IT LAB</div>
-            <span class="web-app-domain">it-lab.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="../images/site_itlab_icon.svg" alt="ITlab-Symbol" class="ext-app-icon" width="56" height="56" loading="eager">
-            <div>
-              <h3 class="web-app-name">ITlab (IT-Enzyklopädie)</h3>
-              <div class="ext-en-sub">IT Encyclopedia &amp; Certification Prep</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">Kostenlos · Ohne Konto</span>
-            <span class="web-app-tag">67 Zertifizierungen</span>
-            <span class="web-app-tag">13-Sprachen-UI</span>
-          </div>
-          <p class="web-app-desc">
-            Eine IT-Lern-Web-App mit 2.295 Fachbegriffen, Glossaren für 67 Zertifizierungen, Diagrammen, Codebeispielen und praxisnahen Szenarioaufgaben.
-          </p>
-          <ul class="web-app-points">
-            <li>2.295 IT-Begriffe aus 18 Bereichen, 214 Diagramme sowie 836 Code- und Konfigurationsbeispiele</li>
-            <li>5.109 Übungsfragen für 67 Prüfungen wie IPA, AWS/Azure/GCP, Java, Python und LinuC</li>
-            <li>Ohne Anmeldung, offline nutzbar, Tastatursteuerung und Oberfläche in 13 Sprachen</li>
-          </ul>
-          <a href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>ITlab öffnen</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 02: StudyLab -->
-        <article class="web-app-card" id="study-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 02 / STUDY LAB</div>
-            <span class="web-app-domain">study-lab.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="../images/site_studylab_icon.svg" alt="StudyLab-Symbol" class="ext-app-icon" width="56" height="56" loading="eager">
-            <div>
-              <h3 class="web-app-name">StudyLab (Lernatlas)</h3>
-              <div class="ext-en-sub">Study Atlas — 13 School &amp; Exam Subjects</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">Kostenlos · Ohne Konto</span>
-            <span class="web-app-tag">13 Fächer</span>
-            <span class="web-app-tag">11.009 Englisch-Vokabeln</span>
-          </div>
-          <p class="web-app-desc">
-            Umfassende Lern-Web-App für 13 Fächer von der Mittelstufe bis zur Aufnahmeprüfung mit Lehrplanübersicht, Diagrammen, Erklärungen und Beispielen.
-          </p>
-          <ul class="web-app-points">
-            <li>Vereint englische Grammatik mit 11.009 Prüfungsvokabeln (Lernkarten, Audio-Modus und 4-Antworten-Quiz)</li>
-            <li>Umfasst Literaturzusammenfassungen, klassische Zeitleisten sowie visuelle MINT-Formelguides</li>
-            <li>Fortschritt wird automatisch im Browser gespeichert und per Übertragungscode oder JSON übertragbar</li>
-          </ul>
-          <a href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>StudyLab öffnen</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 03: Trivia Lab -->
-        <article class="web-app-card" id="trivia-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 03 / TRIVIA LAB</div>
-            <span class="web-app-domain">trivia.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="../images/site_trivia_icon.svg" alt="Trivia Lab-Symbol" class="ext-app-icon" width="56" height="56" loading="lazy">
-            <div>
-              <h3 class="web-app-name">Trivia Lab</h3>
-              <div class="ext-en-sub">2,000-Question Multilingual Trivia Quiz</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">Kostenlos · Ohne Konto</span>
-            <span class="web-app-tag">2.000 Fragen</span>
-            <span class="web-app-tag">6 Sprachen</span>
-          </div>
-          <p class="web-app-desc">
-            Ein Multiple-Choice-Quiz mit 2.000 Fragen in 10 Kategorien — Tiere, Astronomie, Geografie, Botanik, Musik, Geschichte, Wissenschaft, Essen, Kultur und Körper.
-          </p>
-          <ul class="web-app-points">
-            <li>Alle 2.000 Fragen bieten Illustrationen, ausführliche Erklärungen aller Optionen und Quellenlinks</li>
-            <li>Wiederholungsmodus für Fehler sowie durchsuchbarer Katalog aller 2.000 Fragen mit Filtern</li>
-            <li>Verfügbar in 6 Sprachen: Japanisch, Englisch, Chinesisch (vereinf./trad.), Koreanisch und Spanisch</li>
-          </ul>
-          <a href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>Trivia Lab öffnen</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 04: Matching -->
-        <article class="web-app-card" id="matching">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 04 / MATCHING</div>
-            <span class="web-app-domain">matching.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="../images/site_matching_icon.svg" alt="Matching-Symbol" class="ext-app-icon" width="56" height="56" loading="lazy">
-            <div>
-              <h3 class="web-app-name">Deai Radar (Matching)</h3>
-              <div class="ext-en-sub">Radius-Based Local Event Finder</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">Kostenlos · Ohne Konto</span>
-            <span class="web-app-tag">Karte & Umkreissuche</span>
-            <span class="web-app-tag">Teilbare Filter-URL</span>
-          </div>
-          <p class="web-app-desc">
-            Web-App mit Karte und Liste zum Finden von Kennenlern- und Hobby-Events im Umkreis von 1 bis 100 km um deinen Standort oder einen Bahnhof.
-          </p>
-          <ul class="web-app-points">
-            <li>Zentrum per GPS, Orts-/Bahnhofssuche oder Kartentipp wählen mit 1–100-km-Kreisansicht</li>
-            <li>Nummerierte Kartenpins synchron zur Liste sowie Filter nach Kategorie, Datum, Entfernung und Preis</li>
-            <li>Suchfilter direkt per URL teilen — sofort kostenlos und ohne Anmeldung nutzbar</li>
-          </ul>
-          <a href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>Matching öffnen</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-      </div>
-
-      <div class="web-apps-adfree-note">
-        <b>HisatorNotebook Pro / Max Vorteil:</b> Mit einem HisatorNotebook Pro- oder Max-Abo kannst du deine Benutzer-ID (UID) in den Einstellungen der jeweiligen Website hinterlegen, um Werbung auszublenden.
-      </div>
-    </section>
-    </div>
-
-    <!-- タブパネル 2: ブラウザー拡張機能 -->
-    <div class="works-panel" id="panel-browser-extensions" role="tabpanel" aria-labelledby="tab-browser-extensions" data-works-panel="browser-extensions" hidden>
+    <!-- タブパネル 1: ブラウザー拡張機能 (既定) -->
+    <div class="works-panel is-active" id="panel-browser-extensions" role="tabpanel" aria-labelledby="tab-browser-extensions" data-works-panel="browser-extensions">
     <!-- ブラウザー拡張機能 見出し -->
     <div class="works-ext-divider" id="browser-extensions">
       <div class="works-section-head" style="margin-bottom:0;">
@@ -613,6 +468,702 @@
     </section>
     </div>
 
+    <!-- タブパネル 2: Web アプリ・サイト -->
+    <div class="works-panel" id="panel-web-apps" role="tabpanel" aria-labelledby="tab-web-apps" data-works-panel="web-apps" hidden>
+    <section class="feature-detail-section" id="web-apps">
+      <div class="works-section-head">
+        <div class="fd-eyebrow">— WEB APPS &amp; SITES</div>
+        <h2 class="works-section-title">Web-Apps & Websites</h2>
+        <p class="works-section-sub">Wir veröffentlichen Websites für Lernen, Nachschlagewerke, Karten, Quiz und mehr, die kostenlos und ohne Konto direkt im Browser laufen.</p>
+      </div>
+
+      <div class="web-apps-grid">
+        <!-- 01: ITlab -->
+        <article class="web-app-card" id="it-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 01 / IT LAB</div>
+            <span class="web-app-domain">it-lab.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="../images/site_itlab_icon.svg" alt="ITlab-Symbol" class="ext-app-icon" width="56" height="56" loading="eager">
+            <div>
+              <h3 class="web-app-name">ITlab (IT-Enzyklopädie)</h3>
+              <div class="ext-en-sub">IT Encyclopedia &amp; Certification Prep</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">Kostenlos · Ohne Konto</span>
+            <span class="web-app-tag">67 Zertifizierungen</span>
+            <span class="web-app-tag">13-Sprachen-UI</span>
+          </div>
+          <p class="web-app-desc">
+            Eine IT-Lern-Web-App mit 2.295 Fachbegriffen, Glossaren für 67 Zertifizierungen, Diagrammen, Codebeispielen und praxisnahen Szenarioaufgaben.
+          </p>
+          <ul class="web-app-points">
+            <li>2.295 IT-Begriffe aus 18 Bereichen, 214 Diagramme sowie 836 Code- und Konfigurationsbeispiele</li>
+            <li>5.109 Übungsfragen für 67 Prüfungen wie IPA, AWS/Azure/GCP, Java, Python und LinuC</li>
+            <li>Ohne Anmeldung, offline nutzbar, Tastatursteuerung und Oberfläche in 13 Sprachen</li>
+          </ul>
+          <a href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>ITlab öffnen</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 02: StudyLab -->
+        <article class="web-app-card" id="study-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 02 / STUDY LAB</div>
+            <span class="web-app-domain">study-lab.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="../images/site_studylab_icon.svg" alt="StudyLab-Symbol" class="ext-app-icon" width="56" height="56" loading="eager">
+            <div>
+              <h3 class="web-app-name">StudyLab (Lernatlas)</h3>
+              <div class="ext-en-sub">Study Atlas — 13 School &amp; Exam Subjects</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">Kostenlos · Ohne Konto</span>
+            <span class="web-app-tag">13 Fächer</span>
+            <span class="web-app-tag">11.009 Englisch-Vokabeln</span>
+          </div>
+          <p class="web-app-desc">
+            Umfassende Lern-Web-App für 13 Fächer von der Mittelstufe bis zur Aufnahmeprüfung mit Lehrplanübersicht, Diagrammen, Erklärungen und Beispielen.
+          </p>
+          <ul class="web-app-points">
+            <li>Vereint englische Grammatik mit 11.009 Prüfungsvokabeln (Lernkarten, Audio-Modus und 4-Antworten-Quiz)</li>
+            <li>Umfasst Literaturzusammenfassungen, klassische Zeitleisten sowie visuelle MINT-Formelguides</li>
+            <li>Fortschritt wird automatisch im Browser gespeichert und per Übertragungscode oder JSON übertragbar</li>
+          </ul>
+          <a href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>StudyLab öffnen</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 03: Trivia Lab -->
+        <article class="web-app-card" id="trivia-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 03 / TRIVIA LAB</div>
+            <span class="web-app-domain">trivia.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="../images/site_trivia_icon.svg" alt="Trivia Lab-Symbol" class="ext-app-icon" width="56" height="56" loading="lazy">
+            <div>
+              <h3 class="web-app-name">Trivia Lab</h3>
+              <div class="ext-en-sub">2,000-Question Multilingual Trivia Quiz</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">Kostenlos · Ohne Konto</span>
+            <span class="web-app-tag">2.000 Fragen</span>
+            <span class="web-app-tag">6 Sprachen</span>
+          </div>
+          <p class="web-app-desc">
+            Ein Multiple-Choice-Quiz mit 2.000 Fragen in 10 Kategorien — Tiere, Astronomie, Geografie, Botanik, Musik, Geschichte, Wissenschaft, Essen, Kultur und Körper.
+          </p>
+          <ul class="web-app-points">
+            <li>Alle 2.000 Fragen bieten Illustrationen, ausführliche Erklärungen aller Optionen und Quellenlinks</li>
+            <li>Wiederholungsmodus für Fehler sowie durchsuchbarer Katalog aller 2.000 Fragen mit Filtern</li>
+            <li>Verfügbar in 6 Sprachen: Japanisch, Englisch, Chinesisch (vereinf./trad.), Koreanisch und Spanisch</li>
+          </ul>
+          <a href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>Trivia Lab öffnen</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 04: Matching -->
+        <article class="web-app-card" id="matching">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 04 / MATCHING</div>
+            <span class="web-app-domain">matching.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="../images/site_matching_icon.svg" alt="Matching-Symbol" class="ext-app-icon" width="56" height="56" loading="lazy">
+            <div>
+              <h3 class="web-app-name">Deai Radar (Matching)</h3>
+              <div class="ext-en-sub">Radius-Based Local Event Finder</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">Kostenlos · Ohne Konto</span>
+            <span class="web-app-tag">Karte & Umkreissuche</span>
+            <span class="web-app-tag">Teilbare Filter-URL</span>
+          </div>
+          <p class="web-app-desc">
+            Web-App mit Karte und Liste zum Finden von Kennenlern- und Hobby-Events im Umkreis von 1 bis 100 km um deinen Standort oder einen Bahnhof.
+          </p>
+          <ul class="web-app-points">
+            <li>Zentrum per GPS, Orts-/Bahnhofssuche oder Kartentipp wählen mit 1–100-km-Kreisansicht</li>
+            <li>Nummerierte Kartenpins synchron zur Liste sowie Filter nach Kategorie, Datum, Entfernung und Preis</li>
+            <li>Suchfilter direkt per URL teilen — sofort kostenlos und ohne Anmeldung nutzbar</li>
+          </ul>
+          <a href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>Matching öffnen</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
+
+      <div class="web-apps-adfree-note">
+        <b>HisatorNotebook Pro / Max Vorteil:</b> Mit einem HisatorNotebook Pro- oder Max-Abo kannst du deine Benutzer-ID (UID) in den Einstellungen der jeweiligen Website hinterlegen, um Werbung auszublenden.
+      </div>
+
+      <!-- sites:begin -->
+      <div class="sites-directory" id="all-sites">
+        <div class="sites-dir-head">
+          <div class="fd-eyebrow">— ALL SITES</div>
+          <h3 class="sites-dir-title">Alle Websites</h3>
+        </div>
+        <div class="sites-filter">
+          <input type="search" class="sites-search" placeholder="Nach Name oder Inhalt filtern" aria-label="Websites filtern" autocomplete="off">
+          <div class="sites-chips" role="group" aria-label="Kategorie">
+            <button type="button" class="sites-chip is-active" data-cat="all" aria-pressed="true"><span>Alle</span><span class="sites-chip-count">97</span></button>
+            <button type="button" class="sites-chip" data-cat="study" aria-pressed="false"><span>Lernen, Naturwissenschaft, Technik</span><span class="sites-chip-count">18</span></button>
+            <button type="button" class="sites-chip" data-cat="it" aria-pressed="false"><span>IT, KI, Entwicklung</span><span class="sites-chip-count">13</span></button>
+            <button type="button" class="sites-chip" data-cat="lang" aria-pressed="false"><span>Sprachen und Wörter</span><span class="sites-chip-count">10</span></button>
+            <button type="button" class="sites-chip" data-cat="culture" aria-pressed="false"><span>Geschichte, Gesellschaft, Kultur</span><span class="sites-chip-count">14</span></button>
+            <button type="button" class="sites-chip" data-cat="geo" aria-pressed="false"><span>Karten, Geografie, Natur</span><span class="sites-chip-count">13</span></button>
+            <button type="button" class="sites-chip" data-cat="ent" aria-pressed="false"><span>Unterhaltung und Spiele</span><span class="sites-chip-count">15</span></button>
+            <button type="button" class="sites-chip" data-cat="life" aria-pressed="false"><span>Alltag, Geld, Region</span><span class="sites-chip-count">14</span></button>
+          </div>
+        </div>
+
+        <section class="sites-group" data-cat="study" aria-labelledby="sites-cat-study">
+          <h4 class="sites-group-title" id="sites-cat-study"><span>Lernen, Naturwissenschaft, Technik</span><span class="sites-group-count">18</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">StudyLab (Lernatlas)</div>
+              <div class="site-card-desc">13 Fächer von der Mittelstufe bis zur Uni-Aufnahmeprüfung mit Diagrammen, Erklärungen und Beispielaufgaben</div>
+              <div class="site-card-host">study-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/aptitude-test-prep/" target="_blank" rel="noopener">
+              <div class="site-card-name">Eignungstest-Labor</div>
+              <div class="site-card-desc">280 Originalaufgaben in 6 Typen wie SPI und Tamatebako plus Persönlichkeitstest</div>
+              <div class="site-card-host">pg-darksan.github.io/aptitude-test-prep</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">Mechanik-Atlas</div>
+              <div class="site-card-desc">Von Schulphysik bis klassischer Mechanik an der Uni mit 9 Simulatoren</div>
+              <div class="site-card-host">pg-darksan.github.io/mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/analytical-mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">Analytische-Mechanik-Atlas</div>
+              <div class="site-card-desc">Lagrange- und Hamilton-Mechanik mit Experimenten wie dem Doppelpendel</div>
+              <div class="site-card-host">pg-darksan.github.io/analytical-mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/quantum-mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">Quantenmechanik-Atlas</div>
+              <div class="site-card-desc">8 Simulatoren, u. a. zu Doppelspalt und Tunneleffekt</div>
+              <div class="site-card-host">pg-darksan.github.io/quantum-mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/thermal-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">Wärmetechnik-Atlas</div>
+              <div class="site-card-desc">Gesetze der Thermodynamik, Kreisprozesse und Wärmeübertragung im Simulator</div>
+              <div class="site-card-host">pg-darksan.github.io/thermal-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/electrical-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">Elektrotechnik-Atlas</div>
+              <div class="site-card-desc">Schaltungen, Halbleiter, Operationsverstärker und Digitallogik als lebendige Schaltungen</div>
+              <div class="site-card-host">pg-darksan.github.io/electrical-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/control-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">Regelungstechnik-Atlas</div>
+              <div class="site-card-desc">Von der Rückkopplungsregelung bis zum invertierten Pendel mit PID und LQR</div>
+              <div class="site-card-host">pg-darksan.github.io/control-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/materials-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">Werkstofftechnik-Atlas</div>
+              <div class="site-card-desc">Kristalle, Zustandsdiagramme, Wärmebehandlung und Spannungs-Dehnungs-Kurven interaktiv lernen</div>
+              <div class="site-card-host">pg-darksan.github.io/materials-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/biomedical-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">Medizintechnik-Atlas</div>
+              <div class="site-card-desc">Biomessung, medizinische Bildgebung, künstliche Organe und elektrische Sicherheit in 7 Experimenten</div>
+              <div class="site-card-host">pg-darksan.github.io/biomedical-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/fisheries-science/" target="_blank" rel="noopener">
+              <div class="site-card-name">Fischereiwissenschaften-Atlas</div>
+              <div class="site-card-desc">7 Bereiche der Fischereiwissenschaft wie Bestandsmanagement, Aquakultur und Frische in Diagrammen</div>
+              <div class="site-card-host">pg-darksan.github.io/fisheries-science</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/linear-algebra/" target="_blank" rel="noopener">
+              <div class="site-card-name">Lineare-Algebra-Atlas</div>
+              <div class="site-card-desc">Vektoren, Matrizen, Eigenwerte und SVD in 12 Kapiteln mit Labor</div>
+              <div class="site-card-host">pg-darksan.github.io/linear-algebra</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/vector-calculus/" target="_blank" rel="noopener">
+              <div class="site-card-name">Vektoranalysis-Atlas</div>
+              <div class="site-card-desc">grad, div, rot und Integralsätze in animierten Diagrammen</div>
+              <div class="site-card-host">pg-darksan.github.io/vector-calculus</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/complex-analysis/" target="_blank" rel="noopener">
+              <div class="site-card-name">Komplexe-Analysis-Atlas</div>
+              <div class="site-card-desc">12 Kapitel von der komplexen Ebene bis zum Residuensatz und zur Riemannschen Zahlenkugel</div>
+              <div class="site-card-host">pg-darksan.github.io/complex-analysis</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/differential-equations/" target="_blank" rel="noopener">
+              <div class="site-card-name">Differentialgleichungen-Atlas</div>
+              <div class="site-card-desc">Von Differentialgleichungen 1. Ordnung bis zu Chaos sowie Wärmeleitungs- und Wellengleichung</div>
+              <div class="site-card-host">pg-darksan.github.io/differential-equations</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/discrete-math/" target="_blank" rel="noopener">
+              <div class="site-card-name">Diskrete-Mathematik-Atlas</div>
+              <div class="site-card-desc">Logik, Mengen, Graphen und RSA-Verschlüsselung in 10 Experimenten</div>
+              <div class="site-card-host">pg-darksan.github.io/discrete-math</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/statistics/" target="_blank" rel="noopener">
+              <div class="site-card-name">Statistik-Atlas</div>
+              <div class="site-card-desc">Tests, Konfidenzintervalle und Regression in animierten Diagrammen und Simulatoren</div>
+              <div class="site-card-host">pg-darksan.github.io/statistics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/unsolved-problems/" target="_blank" rel="noopener">
+              <div class="site-card-name">Grenzen des Ungelösten</div>
+              <div class="site-card-desc">24 ungelöste Probleme aus Mathematik und Physik wie die Riemannsche Vermutung in Diagrammen</div>
+              <div class="site-card-host">pg-darksan.github.io/unsolved-problems</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="it" aria-labelledby="sites-cat-it">
+          <h4 class="sites-group-title" id="sites-cat-it"><span>IT, KI, Entwicklung</span><span class="sites-group-count">13</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ITlab (IT-Enzyklopädie)</div>
+              <div class="site-card-desc">2.295 IT-Begriffe und eigene Übungsaufgaben für 67 Zertifizierungen</div>
+              <div class="site-card-host">it-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/ml-ai-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">ML &amp; AI Atlas</div>
+              <div class="site-card-desc">18 Methoden des maschinellen Lernens, Open-Source-Bilderkennung und ein Vergleich der wichtigsten LLMs</div>
+              <div class="site-card-host">pg-darksan.github.io/ml-ai-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/ai-coding-cli-guide/" target="_blank" rel="noopener">
+              <div class="site-card-name">Referenz: KI-Coding-CLIs im Vergleich</div>
+              <div class="site-card-desc">190 Befehle von Codex, Claude Code und Antigravity sowie MCP-Einrichtung</div>
+              <div class="site-card-host">pg-darksan.github.io/ai-coding-cli-guide</div>
+            </a>
+            <a class="site-card" href="https://ai-slide-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">AI Slide Lab</div>
+              <div class="site-card-desc">Modelle und Skills im Vergleich anhand von 40 KI-Folien zum selben Thema</div>
+              <div class="site-card-host">ai-slide-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/app-dev-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">Atlas der App-Entwicklungstechnik</div>
+              <div class="site-card-desc">Entwicklungstechniken für Smartphone-, Business- und Spiele-Apps im Vergleich</div>
+              <div class="site-card-host">pg-darksan.github.io/app-dev-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/app-store-publishing-manual/" target="_blank" rel="noopener">
+              <div class="site-card-name">Handbuch zur Veröffentlichung in App-Stores</div>
+              <div class="site-card-desc">Leitfaden zu Registrierung, Prüfung und Ablehnungsvermeidung in 6 Stores</div>
+              <div class="site-card-host">pg-darksan.github.io/app-store-publishing-manual</div>
+            </a>
+            <a class="site-card" href="https://git-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Git Visual Atlas</div>
+              <div class="site-card-desc">32 Git-Befehle und die Grundsätze von Pull Requests in animierten Diagrammen</div>
+              <div class="site-card-host">git-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://network-protocol-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Bildatlas der Kommunikationsprotokolle</div>
+              <div class="site-card-desc">8 Kommunikationsabläufe wie DNS, TCP und TLS Schritt für Schritt abspielen</div>
+              <div class="site-card-host">network-protocol-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://linux-distro-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Linux-Distributionen im Bild</div>
+              <div class="site-card-desc">31 Distributionen mit Marktanteil, Merkmalen, Stammbaum und Eins-zu-eins-Vergleich</div>
+              <div class="site-card-host">linux-distro-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://it-history-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">COMPUTING CHRONICLE</div>
+              <div class="site-card-desc">46 Wendepunkte der IT-Technik und die Entstehungsgeschichte von 12 Produkten</div>
+              <div class="site-card-host">it-history-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://everyday-tech-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Bildatlas: Wie Alltagstechnik funktioniert</div>
+              <div class="site-card-desc">18 Technologien vom Barcode bis zu GPS und Verschlüsselung in Diagrammen und Experimenten</div>
+              <div class="site-card-host">everyday-tech-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/only-in-app-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">Großer Atlas der unersetzlichen App-Funktionen</div>
+              <div class="site-card-desc">Unersetzliche Funktionen von 35 Apps in den 3 großen Stores</div>
+              <div class="site-card-host">pg-darksan.github.io/only-in-app-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/sns-signup-hub/" target="_blank" rel="noopener">
+              <div class="site-card-name">SNS Signup Hub</div>
+              <div class="site-card-desc">Linksammlung zu den offiziellen Kontoerstellungsseiten von 101 sozialen Netzwerken</div>
+              <div class="site-card-host">pg-darksan.github.io/sns-signup-hub</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="lang" aria-labelledby="sites-cat-lang">
+          <h4 class="sites-group-title" id="sites-cat-lang"><span>Sprachen und Wörter</span><span class="sites-group-count">10</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://pg-darksan.github.io/English-words/" target="_blank" rel="noopener">
+              <div class="site-card-name">Prüfungsvokabeln Englisch</div>
+              <div class="site-card-desc">11.009 Vokabeln und Wendungen der Uni-Aufnahmeprüfung mit Lernkarten und Tests</div>
+              <div class="site-card-host">pg-darksan.github.io/English-words</div>
+            </a>
+            <a class="site-card" href="https://english-etymology.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Etymologie-Atlas Englisch</div>
+              <div class="site-card-desc">Wortherkunft über Wurzeln und Affixe, mit Ableitungen von 67 Wortwurzeln</div>
+              <div class="site-card-host">english-etymology.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/abbreviations/" target="_blank" rel="noopener">
+              <div class="site-card-name">Abkürzungs-Atlas</div>
+              <div class="site-card-desc">Langformen, Initialen und Herkunft von 215 Abkürzungen aus 10 Bereichen</div>
+              <div class="site-card-host">pg-darksan.github.io/abbreviations</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/chigai-zukan/" target="_blank" rel="noopener">
+              <div class="site-card-name">Unterschiede im Bild</div>
+              <div class="site-card-desc">Unterschiede ähnlicher Dinge und Wörter in 60 Themen mit Diagrammen und Vergleichstabellen</div>
+              <div class="site-card-host">pg-darksan.github.io/chigai-zukan</div>
+            </a>
+            <a class="site-card" href="https://chinese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Chinesisch-und-China-Atlas</div>
+              <div class="site-card-desc">Chinesische Aussprache und Konversation, chinesische Kultur und 12 große Städte</div>
+              <div class="site-card-host">chinese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://taiwanese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Taiwanisch-und-Taiwan-Atlas</div>
+              <div class="site-card-desc">Taiwanesische Töne und Redewendungen sowie Nachtmärkte, Tee und Tempelkultur</div>
+              <div class="site-card-host">taiwanese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://korean-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Koreanisch-und-Korea-Atlas</div>
+              <div class="site-card-desc">Hangul, Ausspracheveränderungen, Redewendungen und 8 große Städte</div>
+              <div class="site-card-host">korean-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://german-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Deutsch-und-Deutschland-Atlas</div>
+              <div class="site-card-desc">Aussprache, Nomengenus und Deklination, Konversation und 12 große Städte</div>
+              <div class="site-card-host">german-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://portuguese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Português Atlas</div>
+              <div class="site-card-desc">Aussprache und Verbkonjugation im europäischen Portugiesisch und 10 große Städte</div>
+              <div class="site-card-host">portuguese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://brazil-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Brasilianisch-Atlas</div>
+              <div class="site-card-desc">Brasilianisches Portugiesisch per Audio lernen und 9 große Städte</div>
+              <div class="site-card-host">brazil-atlas.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="culture" aria-labelledby="sites-cat-culture">
+          <h4 class="sites-group-title" id="sites-cat-culture"><span>Geschichte, Gesellschaft, Kultur</span><span class="sites-group-count">14</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://pg-darksan.github.io/company-history/" target="_blank" rel="noopener">
+              <div class="site-card-name">Bildatlas der Unternehmensgeschichte</div>
+              <div class="site-card-desc">Gründung und Werdegang von 32 bekannten Unternehmen aus Japan und der Welt</div>
+              <div class="site-card-host">pg-darksan.github.io/company-history</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/japan-political-parties/" target="_blank" rel="noopener">
+              <div class="site-card-name">Archiv der japanischen Parteiengeschichte</div>
+              <div class="site-card-desc">Der Wandel der Parteien von der Meiji-Zeit bis 2026 in Zeitleiste und Stammbaum</div>
+              <div class="site-card-host">pg-darksan.github.io/japan-political-parties</div>
+            </a>
+            <a class="site-card" href="https://japan-origins.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Große Enzyklopädie der Erfindungen aus Japan</div>
+              <div class="site-card-desc">62 in Japan entstandene Erfindungen und Kulturgüter, die die Welt erobert haben</div>
+              <div class="site-card-host">japan-origins.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/economics/" target="_blank" rel="noopener">
+              <div class="site-card-name">Wirtschaftswissenschaft-Atlas</div>
+              <div class="site-card-desc">Angebot und Nachfrage, IS-LM und Spieltheorie in 6 Laboren</div>
+              <div class="site-card-host">pg-darksan.github.io/economics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/psychology/" target="_blank" rel="noopener">
+              <div class="site-card-name">Psychologie-Atlas</div>
+              <div class="site-card-desc">137 Phänomene und Begriffe der Psychologie, darunter kognitive Verzerrungen</div>
+              <div class="site-card-host">pg-darksan.github.io/psychology</div>
+            </a>
+            <a class="site-card" href="https://philosophy-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Philosophie-Atlas</div>
+              <div class="site-card-desc">35 Philosophen und 2.600 Jahre westliche und östliche Philosophiegeschichte</div>
+              <div class="site-card-host">philosophy-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://myth-bible.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Bibliothek der Mythen und der Bibel</div>
+              <div class="site-card-desc">Zusammenfassungen von 30 Werken aus Bibel und Weltmythologie sowie ein Personenlexikon</div>
+              <div class="site-card-host">myth-bible.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/famous-artists/" target="_blank" rel="noopener">
+              <div class="site-card-name">Galerie berühmter Künstler der Welt</div>
+              <div class="site-card-desc">32 Künstler und 69 gemeinfreie Meisterwerke</div>
+              <div class="site-card-host">pg-darksan.github.io/famous-artists</div>
+            </a>
+            <a class="site-card" href="https://design-award-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Große Sammlung der Designpreise</div>
+              <div class="site-card-desc">111 Preisträger des Good Design Award und weltweiter Designpreise</div>
+              <div class="site-card-host">design-award-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/buzzword-archive/" target="_blank" rel="noopener">
+              <div class="site-card-name">Archiv der Neologismen und Modewörter des Jahres</div>
+              <div class="site-card-desc">458 Gewinnerwörter von 1984 bis 2026</div>
+              <div class="site-card-host">pg-darksan.github.io/buzzword-archive</div>
+            </a>
+            <a class="site-card" href="https://net-meme-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Großes Lexikon der Ursprünge von Internet-Memes</div>
+              <div class="site-card-desc">Ursprung und Verbreitung von 42 Internet-Memes aus Japan und dem Ausland</div>
+              <div class="site-card-host">net-meme-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kaidan/" target="_blank" rel="noopener">
+              <div class="site-card-name">Hyakki Yawa (Nächtliche Geistergeschichten)</div>
+              <div class="site-card-desc">24 Geschichten von klassischen Spukerzählungen bis zu modernen Legenden, auch vertikal lesbar</div>
+              <div class="site-card-host">pg-darksan.github.io/kaidan</div>
+            </a>
+            <a class="site-card" href="https://urban-legends.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Archiv der modernen Legenden</div>
+              <div class="site-card-desc">Ursprung und Überprüfung von 32 modernen Legenden aus Japan und der Welt</div>
+              <div class="site-card-host">urban-legends.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/unsolved-cases/" target="_blank" rel="noopener">
+              <div class="site-card-name">Archiv ungelöster Fälle</div>
+              <div class="site-card-desc">Hergang und Streitpunkte von 24 ungelösten Fällen aus Japan und der Welt</div>
+              <div class="site-card-host">pg-darksan.github.io/unsolved-cases</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="geo" aria-labelledby="sites-cat-geo">
+          <h4 class="sites-group-title" id="sites-cat-geo"><span>Karten, Geografie, Natur</span><span class="sites-group-count">13</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://furusato.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Heimat-Atlas</div>
+              <div class="site-card-desc">Sehenswürdigkeiten, Dialekte, regionale Gerichte und Souvenirs der 47 Präfekturen</div>
+              <div class="site-card-host">furusato.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://hyakumeizan-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Karte der 100 berühmten japanischen Berge</div>
+              <div class="site-card-desc">Alle 100 Gipfel auf topografischer Karte und Luftbild entdecken</div>
+              <div class="site-card-host">hyakumeizan-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://japan-history-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Karte der Ursprungsorte und historischen Ereignisse</div>
+              <div class="site-card-desc">258 "Japan-Premieren" und Schauplätze historischer Ereignisse in der Nähe entdecken</div>
+              <div class="site-card-host">japan-history-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://anime-seichi-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Pilgerkarte zu Anime- und Manga-Schauplätzen</div>
+              <div class="site-card-desc">152 Schauplätze aus 97 Werken auf der Karte entdecken</div>
+              <div class="site-card-host">anime-seichi-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/japan-campus-map/" target="_blank" rel="noopener">
+              <div class="site-card-name">Karte der Universitätscampus in ganz Japan</div>
+              <div class="site-card-desc">419 Campus von 264 Universitäten nach Fakultät und Prüfungsnote finden</div>
+              <div class="site-card-host">pg-darksan.github.io/japan-campus-map</div>
+            </a>
+            <a class="site-card" href="https://japan-railways.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Große Sammlung der japanischen Eisenbahn</div>
+              <div class="site-card-desc">Haltestellen von 55 Linien und 155 Jahre Eisenbahngeschichte</div>
+              <div class="site-card-host">japan-railways.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/world-heritage-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">Welterbe-Atlas</div>
+              <div class="site-card-desc">45 Welterbestätten auf Weltkarte und Satellitenbild bereisen</div>
+              <div class="site-card-host">pg-darksan.github.io/world-heritage-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/world-flags-quiz/" target="_blank" rel="noopener">
+              <div class="site-card-name">Atlas der Flaggen und Hauptstädte der Welt</div>
+              <div class="site-card-desc">Flaggen und Hauptstädte von 197 Ländern und Regionen per Quiz lernen</div>
+              <div class="site-card-host">pg-darksan.github.io/world-flags-quiz</div>
+            </a>
+            <a class="site-card" href="https://us-states-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Atlas der 50 US-Bundesstaaten</div>
+              <div class="site-card-desc">Form, Lage und Hauptstadt der Bundesstaaten in 5 Kartenquiz</div>
+              <div class="site-card-host">us-states-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://constellations.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Sternenhimmel- und Sternbilder-Atlas</div>
+              <div class="site-card-desc">Sternenkarte mit den aktuell sichtbaren Sternen und der besten Sichtbarkeit von 46 Sternbildern</div>
+              <div class="site-card-host">constellations.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://cosmos-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Weltraum-und-Himmelskörper-Atlas</div>
+              <div class="site-card-desc">Planeten, Nebel und Galaxien im Simulator lernen</div>
+              <div class="site-card-host">cosmos-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fish-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Große Sammlung der Fische</div>
+              <div class="site-card-desc">Saison, Zerlegung und Lebensraum von 36 Fischarten</div>
+              <div class="site-card-host">fish-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://gemstone-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Bildatlas der Edelsteine der Welt</div>
+              <div class="site-card-desc">Mineraldaten von 40 Edelsteinen und der aktuelle Marktpreis pro Karat</div>
+              <div class="site-card-host">gemstone-atlas.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="ent" aria-labelledby="sites-cat-ent">
+          <h4 class="sites-group-title" id="sites-cat-ent"><span>Unterhaltung und Spiele</span><span class="sites-group-count">15</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Trivia Lab</div>
+              <div class="site-card-desc">Trivia-Quiz mit 4 Antworten, Erklärungen und Quellenangaben</div>
+              <div class="site-card-host">trivia.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/igo/" target="_blank" rel="noopener">
+              <div class="site-card-name">Yugen Go</div>
+              <div class="site-card-desc">Go gegen den Computer auf Brettern mit 9, 13 und 19 Linien</div>
+              <div class="site-card-host">pg-darksan.github.io/igo</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/shogi/" target="_blank" rel="noopener">
+              <div class="site-card-name">Shogi-Dojo</div>
+              <div class="site-card-desc">Echtes Shogi gegen KI in 4 Stärkestufen</div>
+              <div class="site-card-host">pg-darksan.github.io/shogi</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/sports-rules/" target="_blank" rel="noopener">
+              <div class="site-card-name">Sporuru</div>
+              <div class="site-card-desc">Regeln von 12 Sportarten per Schiedsrichter-Spiel und Quiz</div>
+              <div class="site-card-host">pg-darksan.github.io/sports-rules</div>
+            </a>
+            <a class="site-card" href="https://mystery-dungeon-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Mystery-Dungeon-Mechanik-Labor</div>
+              <div class="site-card-desc">Die Mechanik von Roguelikes spielerisch lernen</div>
+              <div class="site-card-host">mystery-dungeon-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://zelda-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Chroniken von Hyrule</div>
+              <div class="site-card-desc">Die Handlung von 25 Titeln der Legend-of-Zelda-Reihe in chronologischer Erklärung</div>
+              <div class="site-card-host">zelda-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fate-story-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Fate Chronicle</div>
+              <div class="site-card-desc">Die Handlung von 8 Linien der Fate-Reihe in chronologischer Erklärung</div>
+              <div class="site-card-host">fate-story-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://jojo-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">JoJo-Chronik nach Teilen</div>
+              <div class="site-card-desc">Erklärungen zu Teil 1 bis 9, Stammbäume und Stand-Lexikon</div>
+              <div class="site-card-host">jojo-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/seiyuu-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">Verzeichnis japanischer Synchronsprecher</div>
+              <div class="site-card-desc">Stimmcharakter, Agentur und Hauptrollen von 48 Synchronsprechern sowie offizielle PVs</div>
+              <div class="site-card-host">pg-darksan.github.io/seiyuu-atlas</div>
+            </a>
+            <a class="site-card" href="https://idol-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Vollständiger Atlas der Idol-Gruppen</div>
+              <div class="site-card-desc">Geschichte und Genealogie von 45 Idol-Gruppen aus dem In- und Ausland</div>
+              <div class="site-card-host">idol-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://singer-origins.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Archiv der Lebensgeschichten berühmter Sänger</div>
+              <div class="site-card-desc">34 Sänger und Gruppen von der Kindheit bis zur Entstehung ihrer Hits</div>
+              <div class="site-card-host">singer-origins.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://enka-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Große Sammlung des Enka</div>
+              <div class="site-card-desc">Geschichte des Enka, 47 Sänger und 75 Hits</div>
+              <div class="site-card-host">enka-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kouhaku-archive/" target="_blank" rel="noopener">
+              <div class="site-card-name">Archiv von NHK Kōhaku Uta Gassen</div>
+              <div class="site-card-desc">Teilnehmende Sänger und Lieder von 1951 bis 2026</div>
+              <div class="site-card-host">pg-darksan.github.io/kouhaku-archive</div>
+            </a>
+            <a class="site-card" href="https://western-hits-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Archiv westlicher Musikklassiker</div>
+              <div class="site-card-desc">134 beliebte westliche Songs von 1960 bis 2026 nach Jahr</div>
+              <div class="site-card-host">western-hits-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://owarai-gp-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Große Sammlung der Comedy-Preise</div>
+              <div class="site-card-desc">Alle Champions und Finalisten der 6 großen Comedy-Wettbewerbe</div>
+              <div class="site-card-host">owarai-gp-archive.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="life" aria-labelledby="sites-cat-life">
+          <h4 class="sites-group-title" id="sites-cat-life"><span>Alltag, Geld, Region</span><span class="sites-group-count">14</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://japan-tax-simulator.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Steuersimulator für Japan</div>
+              <div class="site-card-desc">Einkommen- und Einwohnersteuer sowie Nettogehalt für das Steuerjahr 2026 berechnen</div>
+              <div class="site-card-host">japan-tax-simulator.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/trade-guide/" target="_blank" rel="noopener">
+              <div class="site-card-name">Trade Atlas</div>
+              <div class="site-card-desc">Methoden für Aktien, Forex und Kryptowährungen und wie man das KBV (PBR) liest</div>
+              <div class="site-card-host">pg-darksan.github.io/trade-guide</div>
+            </a>
+            <a class="site-card" href="https://takarakuji.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Vollständiger Atlas der Lotterien</div>
+              <div class="site-card-desc">Gewinnchancen, Preise und Erwartungswerte aller 21 Lotterien</div>
+              <div class="site-card-host">takarakuji.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kaiten-sushi/" target="_blank" rel="noopener">
+              <div class="site-card-name">Vergleichsnavi der Sushi-Kreisel-Ketten</div>
+              <div class="site-card-desc">Abschlüsse, Filialzahl und Preise von 6 Unternehmen im Vergleich</div>
+              <div class="site-card-host">pg-darksan.github.io/kaiten-sushi</div>
+            </a>
+            <a class="site-card" href="https://business-manners.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Lexikon der Berufsetikette</div>
+              <div class="site-card-desc">Sitzordnung, Visitenkartenaustausch und Höflichkeitssprache in Diagrammen</div>
+              <div class="site-card-host">business-manners.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://dental-care-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Bildatlas der Zahnpflege</div>
+              <div class="site-card-desc">Wo man putzt, Karies C1 bis C4 und die Wahl der Zahnbürste</div>
+              <div class="site-card-host">dental-care-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fatigue-gi-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Lexikon für ermüdungsarme Ernährung und GI</div>
+              <div class="site-card-desc">GI- und GL-Werte von 130 Lebensmitteln und ermüdungsarme Zutaten</div>
+              <div class="site-card-host">fatigue-gi-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/pollen-radar/" target="_blank" rel="noopener">
+              <div class="site-card-name">Pollenradar</div>
+              <div class="site-card-desc">Geschätzter Pollenflug rund um den Standort und Hilfe bei der Medikamentenwahl</div>
+              <div class="site-card-host">pg-darksan.github.io/pollen-radar</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/nearby-companies/" target="_blank" rel="noopener">
+              <div class="site-card-name">Karte der Firmen in der Umgebung</div>
+              <div class="site-card-desc">Firmen und Büros in der Nähe des Standorts auf der Karte finden</div>
+              <div class="site-card-host">pg-darksan.github.io/nearby-companies</div>
+            </a>
+            <a class="site-card" href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Deai Radar (Matching)</div>
+              <div class="site-card-desc">Singles-Mixer und Heiratsvermittlungs-Events in der Nähe nach Umkreis finden</div>
+              <div class="site-card-host">matching.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://live.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Live-Radar</div>
+              <div class="site-card-desc">Live-Auftritte und Konzerte in der Nähe nach Umkreis finden</div>
+              <div class="site-card-host">live.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://martial-arts.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Kampfsport-Radar</div>
+              <div class="site-card-desc">Kampfsport-Studios und Dojos in der Nähe nach Umkreis finden</div>
+              <div class="site-card-host">martial-arts.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://volunteer.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Freiwilligen-Radar</div>
+              <div class="site-card-desc">Freiwilligenangebote in der Nähe nach Umkreis finden</div>
+              <div class="site-card-host">volunteer.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/circle-finder/" target="_blank" rel="noopener">
+              <div class="site-card-name">Vereinsführer für Erwachsene</div>
+              <div class="site-card-desc">Beispiele für Vereine und Erfahrungen für Berufstätige passend zu Alter und Geschlecht</div>
+              <div class="site-card-host">pg-darksan.github.io/circle-finder</div>
+            </a>
+          </div>
+        </section>
+
+        <p class="sites-empty" hidden>Keine passenden Websites gefunden</p>
+      </div>
+      <!-- sites:end -->
+    </section>
+    </div>
+
   </div>
 </main>
 
@@ -642,7 +1193,7 @@
   </div>
 </footer>
 
-<script src="../app.js?v=20261202b" defer></script>
+<script src="../app.js?v=20261208a" defer></script>
 
 </body>
 </html>

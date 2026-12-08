@@ -61,7 +61,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../images/icon.png">
   <link rel="icon" type="image/png" sizes="16x16" href="../images/icon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../images/icon.png">
-  <link rel="stylesheet" href="../styles.css?v=20261202d">
+  <link rel="stylesheet" href="../styles.css?v=20261208a">
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "HisatorNotebook", "url": "https://hisator-notebook.com/", "logo": "https://hisator-notebook.com/images/icon.png", "sameAs": ["https://github.com/PG-Darksan", "https://github.com/PG-Darksan/HisatorNotebook", "https://apps.microsoft.com/detail/9N1TW1JD747L", "https://it-lab.hisator-notebook.com/", "https://study-lab.hisator-notebook.com/", "https://trivia.hisator-notebook.com/", "https://matching.hisator-notebook.com/"]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://hisator-notebook.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "其他作品", "item": "https://hisator-notebook.com/zh/extensions.html"}]}</script>
@@ -105,16 +105,16 @@
   <section class="page-hero">
     <div class="container">
       <h1 class="page-hero-title">其他作品 — Web 应用与浏览器扩展</h1>
-      <p class="page-hero-sub">— 无需注册、免费使用的 Web 网站（ITlab、StudyLab、Trivia Lab、Matching）与 Chrome / Edge / Firefox 轻量扩展</p>
+      <p class="page-hero-sub">— 面向 Chrome、Edge、Firefox 的轻量扩展，以及无需注册、免费使用的学习、图鉴、地图等 Web 网站</p>
       <div class="works-tabs-wrap">
         <div class="works-tabs" role="tablist" aria-label="作品分类">
-          <button type="button" class="works-tab is-active" id="tab-web-apps" role="tab" aria-selected="true" aria-controls="panel-web-apps" data-works-tab="web-apps">
-            <span>Web 应用与网站</span>
-            <span class="works-tab-count">4</span>
-          </button>
-          <button type="button" class="works-tab" id="tab-browser-extensions" role="tab" aria-selected="false" aria-controls="panel-browser-extensions" data-works-tab="browser-extensions" tabindex="-1">
+          <button type="button" class="works-tab is-active" id="tab-browser-extensions" role="tab" aria-selected="true" aria-controls="panel-browser-extensions" data-works-tab="browser-extensions">
             <span>浏览器扩展</span>
             <span class="works-tab-count">3</span>
+          </button>
+          <button type="button" class="works-tab" id="tab-web-apps" role="tab" aria-selected="false" aria-controls="panel-web-apps" data-works-tab="web-apps" tabindex="-1">
+            <span>Web 应用与网站</span>
+            <span class="works-tab-count">97</span>
           </button>
         </div>
       </div>
@@ -123,153 +123,8 @@
 
   <div class="container">
 
-    <!-- タブパネル 1: Web アプリ・サイト -->
-    <div class="works-panel is-active" id="panel-web-apps" role="tabpanel" aria-labelledby="tab-web-apps" data-works-panel="web-apps">
-    <section class="feature-detail-section" id="web-apps">
-      <div class="works-section-head">
-        <div class="fd-eyebrow">— WEB APPS &amp; SITES</div>
-        <h2 class="works-section-title">Web 应用与网站</h2>
-        <p class="works-section-sub">无需注册账号，在浏览器中即可免费使用的 IT 学习、学科备考、百科问答与周边活动搜索网站。</p>
-      </div>
-
-      <div class="web-apps-grid">
-        <!-- 01: ITlab -->
-        <article class="web-app-card" id="it-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 01 / IT LAB</div>
-            <span class="web-app-domain">it-lab.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="../images/site_itlab_icon.svg" alt="ITlab（IT图鉴）图标" class="ext-app-icon" width="56" height="56" loading="eager">
-            <div>
-              <h3 class="web-app-name">ITlab（IT图鉴）</h3>
-              <div class="ext-en-sub">IT Encyclopedia &amp; Certification Prep</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">免费 · 无需注册</span>
-            <span class="web-app-tag">覆盖 67 项认证</span>
-            <span class="web-app-tag">13 种语言界面</span>
-          </div>
-          <p class="web-app-desc">
-            收录 2,295 条 IT 技术术语、67 项考试分类词汇、图解、代码实现与实战情景题的 IT 学习 Web 应用。
-          </p>
-          <ul class="web-app-points">
-            <li>收录 18 大领域 2,295 条 IT 术语、214 张图解与 836 个代码及配置示例</li>
-            <li>覆盖 IPA、AWS/Azure/GCP、Java、Python、LinuC 等 67 项认证共 5,109 道练习题</li>
-            <li>无需注册、支持离线使用、快捷键操作及 13 种语言界面</li>
-          </ul>
-          <a href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>打开 ITlab（IT图鉴）</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 02: StudyLab -->
-        <article class="web-app-card" id="study-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 02 / STUDY LAB</div>
-            <span class="web-app-domain">study-lab.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="../images/site_studylab_icon.svg" alt="StudyLab 图标" class="ext-app-icon" width="56" height="56" loading="eager">
-            <div>
-              <h3 class="web-app-name">StudyLab（综合学习册）</h3>
-              <div class="ext-en-sub">Study Atlas — 13 School &amp; Exam Subjects</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">免费 · 无需注册</span>
-            <span class="web-app-tag">全 13 门学科</span>
-            <span class="web-app-tag">11,009 个英语词汇</span>
-          </div>
-          <p class="web-app-desc">
-            涵盖初中至大学入学考试 13 门学科，结合教材目录、图解、详解与例题的综合学习 Web 应用。
-          </p>
-          <ul class="web-app-points">
-            <li>整合英语语法与 11,009 个升学英语词汇（记忆卡、听力磨耳、四选一测验）</li>
-            <li>涵盖语文名篇要点、古典文学史年表与数理化公式图解指南</li>
-            <li>学习记录自动保存在浏览器，可通过迁移码或 JSON 同步至其他设备</li>
-          </ul>
-          <a href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>打开 StudyLab</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 03: Trivia Lab -->
-        <article class="web-app-card" id="trivia-lab">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 03 / TRIVIA LAB</div>
-            <span class="web-app-domain">trivia.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="../images/site_trivia_icon.svg" alt="Trivia Lab 图标" class="ext-app-icon" width="56" height="56" loading="lazy">
-            <div>
-              <h3 class="web-app-name">Trivia Lab（百科问答实验室）</h3>
-              <div class="ext-en-sub">2,000-Question Multilingual Trivia Quiz</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">免费 · 无需注册</span>
-            <span class="web-app-tag">共 2,000 题</span>
-            <span class="web-app-tag">支持 6 种语言</span>
-          </div>
-          <p class="web-app-desc">
-            涵盖生物、天文、地理、植物、音乐、历史、科学、饮食生活、语言文化与人体 10 大类别共 2,000 道四选一百科问答，每轮 5 题附详解。
-          </p>
-          <ul class="web-app-points">
-            <li>全部 2,000 题均配插图、正解与干扰项解析以及参考资料链接</li>
-            <li>支持错题复习模式及全部 2,000 题的关键词检索与分类筛选</li>
-            <li>支持日语、英语、简体中文、繁体中文、韩语和西班牙语 6 种语言</li>
-          </ul>
-          <a href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>打开 Trivia Lab</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-
-        <!-- 04: Matching -->
-        <article class="web-app-card" id="matching">
-          <div class="web-app-top">
-            <div class="fd-eyebrow">— 04 / MATCHING</div>
-            <span class="web-app-domain">matching.hisator-notebook.com</span>
-          </div>
-          <div class="web-app-head">
-            <img src="../images/site_matching_icon.svg" alt="Matching（活动雷达）图标" class="ext-app-icon" width="56" height="56" loading="lazy">
-            <div>
-              <h3 class="web-app-name">Matching（活动雷达）</h3>
-              <div class="ext-en-sub">Radius-Based Local Event Finder</div>
-            </div>
-          </div>
-          <div class="web-app-tags">
-            <span class="web-app-tag">免费 · 无需注册</span>
-            <span class="web-app-tag">地图 × 半径搜索</span>
-            <span class="web-app-tag">筛选条件链接分享</span>
-          </div>
-          <p class="web-app-desc">
-            可根据当前位置或指定车站与地点，在地图和列表中直观搜索半径 1–100 km 内联谊、交友及兴趣活动的 Web 应用。
-          </p>
-          <ul class="web-app-points">
-            <li>支持定位、地名或车站搜索、点击地图设定中心并在地图上绘制 1–100 km 半径范围</li>
-            <li>地图编号标记与列表实时联动，支持按分类、日期、距离与价格筛选排序</li>
-            <li>可直接通过 URL 分享搜索条件，无需注册账号即可免费使用</li>
-          </ul>
-          <a href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
-            <span>打开 Matching（活动雷达）</span>
-            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
-          </a>
-        </article>
-      </div>
-
-      <div class="web-apps-adfree-note">
-        <b>HisatorNotebook Pro / Max 专属福利：</b>HisatorNotebook Pro 或 Max 订阅用户可在各网站设置中登记用户 ID（UID）以隐藏广告。
-      </div>
-    </section>
-    </div>
-
-    <!-- タブパネル 2: ブラウザー拡張機能 -->
-    <div class="works-panel" id="panel-browser-extensions" role="tabpanel" aria-labelledby="tab-browser-extensions" data-works-panel="browser-extensions" hidden>
+    <!-- タブパネル 1: ブラウザー拡張機能 (既定) -->
+    <div class="works-panel is-active" id="panel-browser-extensions" role="tabpanel" aria-labelledby="tab-browser-extensions" data-works-panel="browser-extensions">
     <!-- ブラウザー拡張機能 見出し -->
     <div class="works-ext-divider" id="browser-extensions">
       <div class="works-section-head" style="margin-bottom:0;">
@@ -613,6 +468,702 @@
     </section>
     </div>
 
+    <!-- タブパネル 2: Web アプリ・サイト -->
+    <div class="works-panel" id="panel-web-apps" role="tabpanel" aria-labelledby="tab-web-apps" data-works-panel="web-apps" hidden>
+    <section class="feature-detail-section" id="web-apps">
+      <div class="works-section-head">
+        <div class="fd-eyebrow">— WEB APPS &amp; SITES</div>
+        <h2 class="works-section-title">Web 应用与网站</h2>
+        <p class="works-section-sub">无需注册账号、免费即可在浏览器中使用的学习、图鉴、地图、问答等 Web 网站。</p>
+      </div>
+
+      <div class="web-apps-grid">
+        <!-- 01: ITlab -->
+        <article class="web-app-card" id="it-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 01 / IT LAB</div>
+            <span class="web-app-domain">it-lab.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="../images/site_itlab_icon.svg" alt="ITlab（IT图鉴）图标" class="ext-app-icon" width="56" height="56" loading="eager">
+            <div>
+              <h3 class="web-app-name">ITlab（IT图鉴）</h3>
+              <div class="ext-en-sub">IT Encyclopedia &amp; Certification Prep</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">免费 · 无需注册</span>
+            <span class="web-app-tag">覆盖 67 项认证</span>
+            <span class="web-app-tag">13 种语言界面</span>
+          </div>
+          <p class="web-app-desc">
+            收录 2,295 条 IT 技术术语、67 项考试分类词汇、图解、代码实现与实战情景题的 IT 学习 Web 应用。
+          </p>
+          <ul class="web-app-points">
+            <li>收录 18 大领域 2,295 条 IT 术语、214 张图解与 836 个代码及配置示例</li>
+            <li>覆盖 IPA、AWS/Azure/GCP、Java、Python、LinuC 等 67 项认证共 5,109 道练习题</li>
+            <li>无需注册、支持离线使用、快捷键操作及 13 种语言界面</li>
+          </ul>
+          <a href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>打开 ITlab（IT图鉴）</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 02: StudyLab -->
+        <article class="web-app-card" id="study-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 02 / STUDY LAB</div>
+            <span class="web-app-domain">study-lab.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="../images/site_studylab_icon.svg" alt="StudyLab 图标" class="ext-app-icon" width="56" height="56" loading="eager">
+            <div>
+              <h3 class="web-app-name">StudyLab（综合学习册）</h3>
+              <div class="ext-en-sub">Study Atlas — 13 School &amp; Exam Subjects</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">免费 · 无需注册</span>
+            <span class="web-app-tag">全 13 门学科</span>
+            <span class="web-app-tag">11,009 个英语词汇</span>
+          </div>
+          <p class="web-app-desc">
+            涵盖初中至大学入学考试 13 门学科，结合教材目录、图解、详解与例题的综合学习 Web 应用。
+          </p>
+          <ul class="web-app-points">
+            <li>整合英语语法与 11,009 个升学英语词汇（记忆卡、听力磨耳、四选一测验）</li>
+            <li>涵盖语文名篇要点、古典文学史年表与数理化公式图解指南</li>
+            <li>学习记录自动保存在浏览器，可通过迁移码或 JSON 同步至其他设备</li>
+          </ul>
+          <a href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>打开 StudyLab</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 03: Trivia Lab -->
+        <article class="web-app-card" id="trivia-lab">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 03 / TRIVIA LAB</div>
+            <span class="web-app-domain">trivia.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="../images/site_trivia_icon.svg" alt="Trivia Lab 图标" class="ext-app-icon" width="56" height="56" loading="lazy">
+            <div>
+              <h3 class="web-app-name">Trivia Lab（百科问答实验室）</h3>
+              <div class="ext-en-sub">2,000-Question Multilingual Trivia Quiz</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">免费 · 无需注册</span>
+            <span class="web-app-tag">共 2,000 题</span>
+            <span class="web-app-tag">支持 6 种语言</span>
+          </div>
+          <p class="web-app-desc">
+            涵盖生物、天文、地理、植物、音乐、历史、科学、饮食生活、语言文化与人体 10 大类别共 2,000 道四选一百科问答，每轮 5 题附详解。
+          </p>
+          <ul class="web-app-points">
+            <li>全部 2,000 题均配插图、正解与干扰项解析以及参考资料链接</li>
+            <li>支持错题复习模式及全部 2,000 题的关键词检索与分类筛选</li>
+            <li>支持日语、英语、简体中文、繁体中文、韩语和西班牙语 6 种语言</li>
+          </ul>
+          <a href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>打开 Trivia Lab</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+
+        <!-- 04: Matching -->
+        <article class="web-app-card" id="matching">
+          <div class="web-app-top">
+            <div class="fd-eyebrow">— 04 / MATCHING</div>
+            <span class="web-app-domain">matching.hisator-notebook.com</span>
+          </div>
+          <div class="web-app-head">
+            <img src="../images/site_matching_icon.svg" alt="Matching（活动雷达）图标" class="ext-app-icon" width="56" height="56" loading="lazy">
+            <div>
+              <h3 class="web-app-name">Matching（活动雷达）</h3>
+              <div class="ext-en-sub">Radius-Based Local Event Finder</div>
+            </div>
+          </div>
+          <div class="web-app-tags">
+            <span class="web-app-tag">免费 · 无需注册</span>
+            <span class="web-app-tag">地图 × 半径搜索</span>
+            <span class="web-app-tag">筛选条件链接分享</span>
+          </div>
+          <p class="web-app-desc">
+            可根据当前位置或指定车站与地点，在地图和列表中直观搜索半径 1–100 km 内联谊、交友及兴趣活动的 Web 应用。
+          </p>
+          <ul class="web-app-points">
+            <li>支持定位、地名或车站搜索、点击地图设定中心并在地图上绘制 1–100 km 半径范围</li>
+            <li>地图编号标记与列表实时联动，支持按分类、日期、距离与价格筛选排序</li>
+            <li>可直接通过 URL 分享搜索条件，无需注册账号即可免费使用</li>
+          </ul>
+          <a href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener noreferrer" class="web-app-cta">
+            <span>打开 Matching（活动雷达）</span>
+            <span class="web-app-cta-arrow" aria-hidden="true">↗</span>
+          </a>
+        </article>
+      </div>
+
+      <div class="web-apps-adfree-note">
+        <b>HisatorNotebook Pro / Max 专属福利：</b>HisatorNotebook Pro 或 Max 订阅用户可在各网站设置中登记用户 ID（UID）以隐藏广告。
+      </div>
+
+      <!-- sites:begin -->
+      <div class="sites-directory" id="all-sites">
+        <div class="sites-dir-head">
+          <div class="fd-eyebrow">— ALL SITES</div>
+          <h3 class="sites-dir-title">网站一览</h3>
+        </div>
+        <div class="sites-filter">
+          <input type="search" class="sites-search" placeholder="按网站名称或内容筛选" aria-label="筛选网站" autocomplete="off">
+          <div class="sites-chips" role="group" aria-label="分类">
+            <button type="button" class="sites-chip is-active" data-cat="all" aria-pressed="true"><span>全部</span><span class="sites-chip-count">97</span></button>
+            <button type="button" class="sites-chip" data-cat="study" aria-pressed="false"><span>学习·理科数学·工程</span><span class="sites-chip-count">18</span></button>
+            <button type="button" class="sites-chip" data-cat="it" aria-pressed="false"><span>IT·AI·开发</span><span class="sites-chip-count">13</span></button>
+            <button type="button" class="sites-chip" data-cat="lang" aria-pressed="false"><span>语言·词汇</span><span class="sites-chip-count">10</span></button>
+            <button type="button" class="sites-chip" data-cat="culture" aria-pressed="false"><span>历史·社会·文化</span><span class="sites-chip-count">14</span></button>
+            <button type="button" class="sites-chip" data-cat="geo" aria-pressed="false"><span>地图·地理·自然</span><span class="sites-chip-count">13</span></button>
+            <button type="button" class="sites-chip" data-cat="ent" aria-pressed="false"><span>娱乐·游戏</span><span class="sites-chip-count">15</span></button>
+            <button type="button" class="sites-chip" data-cat="life" aria-pressed="false"><span>生活·金钱·地区</span><span class="sites-chip-count">14</span></button>
+          </div>
+        </div>
+
+        <section class="sites-group" data-cat="study" aria-labelledby="sites-cat-study">
+          <h4 class="sites-group-title" id="sites-cat-study"><span>学习·理科数学·工程</span><span class="sites-group-count">18</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://study-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">StudyLab（综合学习册）</div>
+              <div class="site-card-desc">用图解、讲解和例题学习初中到大学入学考试的 13 个科目</div>
+              <div class="site-card-host">study-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/aptitude-test-prep/" target="_blank" rel="noopener">
+              <div class="site-card-name">适性检查实验室</div>
+              <div class="site-card-desc">SPI、Tamatebako 等 6 种原创题目共 280 题，附性格测评</div>
+              <div class="site-card-host">pg-darksan.github.io/aptitude-test-prep</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">力学图鉴</div>
+              <div class="site-card-desc">从高中物理到大学经典力学，配 9 个模拟器</div>
+              <div class="site-card-host">pg-darksan.github.io/mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/analytical-mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">分析力学图鉴</div>
+              <div class="site-card-desc">用双摆等实验学习拉格朗日与哈密顿力学</div>
+              <div class="site-card-host">pg-darksan.github.io/analytical-mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/quantum-mechanics/" target="_blank" rel="noopener">
+              <div class="site-card-name">量子力学图鉴</div>
+              <div class="site-card-desc">双缝、隧穿效应等 8 个模拟器</div>
+              <div class="site-card-host">pg-darksan.github.io/quantum-mechanics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/thermal-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">热工程图鉴</div>
+              <div class="site-card-desc">用模拟器学习热力学定律、热机循环与传热</div>
+              <div class="site-card-host">pg-darksan.github.io/thermal-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/electrical-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">电气电子工程图鉴</div>
+              <div class="site-card-desc">用动态电路学习电路、半导体、运算放大器与数字逻辑</div>
+              <div class="site-card-host">pg-darksan.github.io/electrical-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/control-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">控制工程图鉴</div>
+              <div class="site-card-desc">从反馈控制到 PID、LQR 倒立摆</div>
+              <div class="site-card-host">pg-darksan.github.io/control-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/materials-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">材料工程图鉴</div>
+              <div class="site-card-desc">动手学习晶体、相图、热处理与应力应变曲线</div>
+              <div class="site-card-host">pg-darksan.github.io/materials-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/biomedical-engineering/" target="_blank" rel="noopener">
+              <div class="site-card-name">医用工程图鉴</div>
+              <div class="site-card-desc">用 7 个实验学习生物测量、医学影像、人工器官与电气安全</div>
+              <div class="site-card-host">pg-darksan.github.io/biomedical-engineering</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/fisheries-science/" target="_blank" rel="noopener">
+              <div class="site-card-name">水产学图鉴</div>
+              <div class="site-card-desc">用图解学习资源管理、养殖、鲜度等水产学 7 大领域</div>
+              <div class="site-card-host">pg-darksan.github.io/fisheries-science</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/linear-algebra/" target="_blank" rel="noopener">
+              <div class="site-card-name">线性代数图鉴</div>
+              <div class="site-card-desc">用全 12 章和实验室学习向量、矩阵、特征值与 SVD</div>
+              <div class="site-card-host">pg-darksan.github.io/linear-algebra</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/vector-calculus/" target="_blank" rel="noopener">
+              <div class="site-card-name">向量分析图鉴</div>
+              <div class="site-card-desc">用动态图学习 grad、div、rot 与积分定理</div>
+              <div class="site-card-host">pg-darksan.github.io/vector-calculus</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/complex-analysis/" target="_blank" rel="noopener">
+              <div class="site-card-name">复分析图鉴</div>
+              <div class="site-card-desc">从复平面到留数定理、黎曼球面，共 12 章</div>
+              <div class="site-card-host">pg-darksan.github.io/complex-analysis</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/differential-equations/" target="_blank" rel="noopener">
+              <div class="site-card-name">微分方程图鉴</div>
+              <div class="site-card-desc">从一阶微分方程到混沌、热方程与波动方程</div>
+              <div class="site-card-host">pg-darksan.github.io/differential-equations</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/discrete-math/" target="_blank" rel="noopener">
+              <div class="site-card-name">离散数学图鉴</div>
+              <div class="site-card-desc">用 10 个实验学习逻辑、集合、图与 RSA 加密</div>
+              <div class="site-card-host">pg-darksan.github.io/discrete-math</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/statistics/" target="_blank" rel="noopener">
+              <div class="site-card-name">统计学图鉴</div>
+              <div class="site-card-desc">用动态图和模拟器学习检验、置信区间与回归</div>
+              <div class="site-card-host">pg-darksan.github.io/statistics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/unsolved-problems/" target="_blank" rel="noopener">
+              <div class="site-card-name">未解之界</div>
+              <div class="site-card-desc">图解黎曼猜想等数学与物理学未解问题 24 项</div>
+              <div class="site-card-host">pg-darksan.github.io/unsolved-problems</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="it" aria-labelledby="sites-cat-it">
+          <h4 class="sites-group-title" id="sites-cat-it"><span>IT·AI·开发</span><span class="sites-group-count">13</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://it-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">ITlab（IT图鉴）</div>
+              <div class="site-card-desc">2,295 条 IT 术语与 67 项考试的原创练习题</div>
+              <div class="site-card-host">it-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/ml-ai-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">ML &amp; AI 图鉴</div>
+              <div class="site-card-desc">18 种机器学习方法、图像识别开源软件与主流 LLM 对比</div>
+              <div class="site-card-host">pg-darksan.github.io/ml-ai-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/ai-coding-cli-guide/" target="_blank" rel="noopener">
+              <div class="site-card-name">AI 编程 CLI 对比参考</div>
+              <div class="site-card-desc">Codex、Claude Code、Antigravity 的 190 条命令与 MCP 设置</div>
+              <div class="site-card-host">pg-darksan.github.io/ai-coding-cli-guide</div>
+            </a>
+            <a class="site-card" href="https://ai-slide-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">AI Slide Lab</div>
+              <div class="site-card-desc">用同一主题的 40 张 AI 幻灯片对比模型与 Skills</div>
+              <div class="site-card-host">ai-slide-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/app-dev-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">应用开发技术图鉴</div>
+              <div class="site-card-desc">对比手机、企业和游戏的开发技术</div>
+              <div class="site-card-host">pg-darksan.github.io/app-dev-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/app-store-publishing-manual/" target="_blank" rel="noopener">
+              <div class="site-card-name">应用商店上架手册</div>
+              <div class="site-card-desc">汇总 6 个应用商店的注册、审核与防驳回指南</div>
+              <div class="site-card-host">pg-darksan.github.io/app-store-publishing-manual</div>
+            </a>
+            <a class="site-card" href="https://git-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Git Visual Atlas</div>
+              <div class="site-card-desc">用动态图学习 32 个 Git 命令和 Pull Request 原则</div>
+              <div class="site-card-host">git-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://network-protocol-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">通信协议可视化图鉴</div>
+              <div class="site-card-desc">逐步回放 DNS、TCP、TLS 等 8 种通信</div>
+              <div class="site-card-host">network-protocol-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://linux-distro-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Linux 发行版图鉴</div>
+              <div class="site-card-desc">31 种发行版的份额、特点、谱系树与一对一对比</div>
+              <div class="site-card-host">linux-distro-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://it-history-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">COMPUTING CHRONICLE</div>
+              <div class="site-card-desc">46 个 IT 技术转折点与 12 款产品的诞生史</div>
+              <div class="site-card-host">it-history-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://everyday-tech-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">身边技术原理图鉴</div>
+              <div class="site-card-desc">用图解和实验学习从条形码到 GPS、加密的 18 项技术</div>
+              <div class="site-card-host">everyday-tech-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/only-in-app-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">独家功能大图鉴</div>
+              <div class="site-card-desc">3 大应用商店 35 款应用中不可替代的功能</div>
+              <div class="site-card-host">pg-darksan.github.io/only-in-app-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/sns-signup-hub/" target="_blank" rel="noopener">
+              <div class="site-card-name">SNS Signup Hub</div>
+              <div class="site-card-desc">SNS 101 个官方账号注册页面的链接集</div>
+              <div class="site-card-host">pg-darksan.github.io/sns-signup-hub</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="lang" aria-labelledby="sites-cat-lang">
+          <h4 class="sites-group-title" id="sites-cat-lang"><span>语言·词汇</span><span class="sites-group-count">10</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://pg-darksan.github.io/English-words/" target="_blank" rel="noopener">
+              <div class="site-card-name">升学英语单词</div>
+              <div class="site-card-desc">用卡片和测验学习大学入学考试英语单词、短语共 11,009 项</div>
+              <div class="site-card-host">pg-darksan.github.io/English-words</div>
+            </a>
+            <a class="site-card" href="https://english-etymology.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">英语词源图鉴</div>
+              <div class="site-card-desc">从词根、词缀解读英语单词由来，附 67 个词根的派生词</div>
+              <div class="site-card-host">english-etymology.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/abbreviations/" target="_blank" rel="noopener">
+              <div class="site-card-name">缩略语图鉴</div>
+              <div class="site-card-desc">10 个领域 215 个缩略语的全称、首字母与由来</div>
+              <div class="site-card-host">pg-darksan.github.io/abbreviations</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/chigai-zukan/" target="_blank" rel="noopener">
+              <div class="site-card-name">差异图鉴</div>
+              <div class="site-card-desc">用图解和对比表区分相似事物、词语 60 个主题的差异</div>
+              <div class="site-card-host">pg-darksan.github.io/chigai-zukan</div>
+            </a>
+            <a class="site-card" href="https://chinese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">华语·中华图鉴</div>
+              <div class="site-card-desc">中文发音、会话与中国文化、12 座主要城市</div>
+              <div class="site-card-host">chinese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://taiwanese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">台语·台湾文化图鉴</div>
+              <div class="site-card-desc">台语声调、短语与夜市、茶、庙宇文化</div>
+              <div class="site-card-host">taiwanese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://korean-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">韩语·韩国文化图鉴</div>
+              <div class="site-card-desc">韩文字母、发音变化、短语与 8 座主要城市</div>
+              <div class="site-card-host">korean-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://german-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">德语＆德国文化图鉴</div>
+              <div class="site-card-desc">发音、名词的性与格变化、会话与 12 座主要城市</div>
+              <div class="site-card-host">german-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://portuguese-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Português Atlas</div>
+              <div class="site-card-desc">欧洲葡萄牙语的发音、动词变位与 10 座主要城市</div>
+              <div class="site-card-host">portuguese-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://brazil-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">巴西葡语图鉴</div>
+              <div class="site-card-desc">用音频学习巴西葡萄牙语与 9 座主要城市</div>
+              <div class="site-card-host">brazil-atlas.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="culture" aria-labelledby="sites-cat-culture">
+          <h4 class="sites-group-title" id="sites-cat-culture"><span>历史·社会·文化</span><span class="sites-group-count">14</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://pg-darksan.github.io/company-history/" target="_blank" rel="noopener">
+              <div class="site-card-name">企业历史图鉴</div>
+              <div class="site-card-desc">日本与世界 32 家知名企业的创业与沿革</div>
+              <div class="site-card-host">pg-darksan.github.io/company-history</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/japan-political-parties/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本政党史档案</div>
+              <div class="site-card-desc">用年表和谱系图呈现从明治到 2026 年的政党变迁</div>
+              <div class="site-card-host">pg-darksan.github.io/japan-political-parties</div>
+            </a>
+            <a class="site-card" href="https://japan-origins.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本发祥大百科</div>
+              <div class="site-card-desc">传遍世界的日本发明与文化 62 项</div>
+              <div class="site-card-host">japan-origins.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/economics/" target="_blank" rel="noopener">
+              <div class="site-card-name">经济学图鉴</div>
+              <div class="site-card-desc">用 6 个实验室学习供需、IS-LM 与博弈论</div>
+              <div class="site-card-host">pg-darksan.github.io/economics</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/psychology/" target="_blank" rel="noopener">
+              <div class="site-card-name">心理学图鉴</div>
+              <div class="site-card-desc">认知偏差等心理学现象与术语 137 项</div>
+              <div class="site-card-host">pg-darksan.github.io/psychology</div>
+            </a>
+            <a class="site-card" href="https://philosophy-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">哲学图鉴</div>
+              <div class="site-card-desc">35 位哲学家与西方、东方 2,600 年的哲学史</div>
+              <div class="site-card-host">philosophy-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://myth-bible.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">神话与圣经书库</div>
+              <div class="site-card-desc">圣经与世界神话 30 篇摘要及人物辞典</div>
+              <div class="site-card-host">myth-bible.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/famous-artists/" target="_blank" rel="noopener">
+              <div class="site-card-name">世界著名艺术家画廊</div>
+              <div class="site-card-desc">32 位艺术家与 69 幅公共领域名画</div>
+              <div class="site-card-host">pg-darksan.github.io/famous-artists</div>
+            </a>
+            <a class="site-card" href="https://design-award-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">设计奖大鉴</div>
+              <div class="site-card-desc">Good Design Award 大奖与世界设计奖获奖作品 111 件</div>
+              <div class="site-card-host">design-award-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/buzzword-archive/" target="_blank" rel="noopener">
+              <div class="site-card-name">新词·流行语大奖档案</div>
+              <div class="site-card-desc">1984 至 2026 年历届获奖词 458 个</div>
+              <div class="site-card-host">pg-darksan.github.io/buzzword-archive</div>
+            </a>
+            <a class="site-card" href="https://net-meme-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">网络梗出处大辞典</div>
+              <div class="site-card-desc">日本与海外网络梗 42 个的起源与传播方式</div>
+              <div class="site-card-host">net-meme-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kaidan/" target="_blank" rel="noopener">
+              <div class="site-card-name">百鬼夜话</div>
+              <div class="site-card-desc">从古典怪谈到都市传说共 24 则，也可竖排阅读</div>
+              <div class="site-card-host">pg-darksan.github.io/kaidan</div>
+            </a>
+            <a class="site-card" href="https://urban-legends.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">都市传说档案</div>
+              <div class="site-card-desc">日本与世界都市传说 32 则的起源与验证</div>
+              <div class="site-card-host">urban-legends.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/unsolved-cases/" target="_blank" rel="noopener">
+              <div class="site-card-name">未解事件档案</div>
+              <div class="site-card-desc">日本与世界未解事件 24 件的经过与争论点</div>
+              <div class="site-card-host">pg-darksan.github.io/unsolved-cases</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="geo" aria-labelledby="sites-cat-geo">
+          <h4 class="sites-group-title" id="sites-cat-geo"><span>地图·地理·自然</span><span class="sites-group-count">13</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://furusato.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">故乡图鉴</div>
+              <div class="site-card-desc">47 个都道府县的名胜、方言、乡土料理与特产</div>
+              <div class="site-card-host">furusato.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://hyakumeizan-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本百名山地图</div>
+              <div class="site-card-desc">用地形图和航拍照片探索全部 100 座山</div>
+              <div class="site-card-host">hyakumeizan-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://japan-history-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">发祥地·历史事件地图</div>
+              <div class="site-card-desc">查找附近的“日本第一”与历史事件现场 258 处</div>
+              <div class="site-card-host">japan-history-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://anime-seichi-map.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">动漫·漫画圣地巡礼地图</div>
+              <div class="site-card-desc">在地图上查找 97 部作品的 152 处圣地</div>
+              <div class="site-card-host">anime-seichi-map.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/japan-campus-map/" target="_blank" rel="noopener">
+              <div class="site-card-name">全国大学校区地图</div>
+              <div class="site-card-desc">按院系和偏差值查找 264 所大学的 419 个校区</div>
+              <div class="site-card-host">pg-darksan.github.io/japan-campus-map</div>
+            </a>
+            <a class="site-card" href="https://japan-railways.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本铁道大鉴</div>
+              <div class="site-card-desc">55 条线路的停靠站与 155 年铁道史</div>
+              <div class="site-card-host">japan-railways.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/world-heritage-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">世界遗产图鉴</div>
+              <div class="site-card-desc">用世界地图和卫星照片巡游 45 处世界遗产</div>
+              <div class="site-card-host">pg-darksan.github.io/world-heritage-atlas</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/world-flags-quiz/" target="_blank" rel="noopener">
+              <div class="site-card-name">世界国旗·首都图鉴</div>
+              <div class="site-card-desc">用问答记住 197 个国家和地区的国旗与首都</div>
+              <div class="site-card-host">pg-darksan.github.io/world-flags-quiz</div>
+            </a>
+            <a class="site-card" href="https://us-states-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">美国 50 州图鉴</div>
+              <div class="site-card-desc">用 5 种地图问答学习州的形状、位置与州府</div>
+              <div class="site-card-host">us-states-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://constellations.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">星空·星座图鉴</div>
+              <div class="site-card-desc">可查看当前可见星星与 46 个星座最佳观测期的星空地图</div>
+              <div class="site-card-host">constellations.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://cosmos-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">宇宙·天体图鉴</div>
+              <div class="site-card-desc">用模拟器学习行星、星云与星系</div>
+              <div class="site-card-host">cosmos-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fish-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">鱼类大鉴</div>
+              <div class="site-card-desc">36 种鱼的时令、处理方法与栖息地</div>
+              <div class="site-card-host">fish-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://gemstone-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">世界宝石图鉴</div>
+              <div class="site-card-desc">40 种宝石的矿物数据与 1 克拉市价行情</div>
+              <div class="site-card-host">gemstone-atlas.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="ent" aria-labelledby="sites-cat-ent">
+          <h4 class="sites-group-title" id="sites-cat-ent"><span>娱乐·游戏</span><span class="sites-group-count">15</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://trivia.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Trivia Lab</div>
+              <div class="site-card-desc">附讲解和出处的四选一冷知识问答</div>
+              <div class="site-card-host">trivia.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/igo/" target="_blank" rel="noopener">
+              <div class="site-card-name">幽玄围棋</div>
+              <div class="site-card-desc">可在 9、13、19 路棋盘与电脑对弈的围棋</div>
+              <div class="site-card-host">pg-darksan.github.io/igo</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/shogi/" target="_blank" rel="noopener">
+              <div class="site-card-name">将棋道场</div>
+              <div class="site-card-desc">可与 4 档 AI 对弈的正式将棋</div>
+              <div class="site-card-host">pg-darksan.github.io/shogi</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/sports-rules/" target="_blank" rel="noopener">
+              <div class="site-card-name">Sporuru</div>
+              <div class="site-card-desc">用裁判游戏和问答学习 12 项运动的规则</div>
+              <div class="site-card-host">pg-darksan.github.io/sports-rules</div>
+            </a>
+            <a class="site-card" href="https://mystery-dungeon-lab.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">神秘迷宫机制实验室</div>
+              <div class="site-card-desc">边玩边学 Roguelike 的机制</div>
+              <div class="site-card-host">mystery-dungeon-lab.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://zelda-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">海拉鲁年代记</div>
+              <div class="site-card-desc">按时间顺序讲解《The Legend of Zelda》25 部作品的故事</div>
+              <div class="site-card-host">zelda-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fate-story-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">Fate Chronicle</div>
+              <div class="site-card-desc">按时间顺序讲解 Fate 系列 8 个系统的故事</div>
+              <div class="site-card-host">fate-story-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://jojo-chronicle.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">JoJo 分部编年史</div>
+              <div class="site-card-desc">第 1 至 9 部的讲解、血统图与替身图鉴</div>
+              <div class="site-card-host">jojo-chronicle.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/seiyuu-atlas/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本声优名鉴</div>
+              <div class="site-card-desc">48 位声优的声线、所属与代表作及官方 PV</div>
+              <div class="site-card-host">pg-darksan.github.io/seiyuu-atlas</div>
+            </a>
+            <a class="site-card" href="https://idol-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">偶像团体完全图鉴</div>
+              <div class="site-card-desc">国内外 45 组偶像的历史与谱系</div>
+              <div class="site-card-host">idol-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://singer-origins.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">著名歌手成长档案</div>
+              <div class="site-card-desc">34 组歌手从幼年到名曲诞生</div>
+              <div class="site-card-host">singer-origins.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://enka-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">演歌大鉴</div>
+              <div class="site-card-desc">演歌的历史、47 位歌手与 75 首名曲</div>
+              <div class="site-card-host">enka-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kouhaku-archive/" target="_blank" rel="noopener">
+              <div class="site-card-name">NHK Kōhaku Uta Gassen 档案</div>
+              <div class="site-card-desc">1951 至 2026 年的出场歌手与曲目</div>
+              <div class="site-card-host">pg-darksan.github.io/kouhaku-archive</div>
+            </a>
+            <a class="site-card" href="https://western-hits-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">欧美名曲档案</div>
+              <div class="site-card-desc">按年份列出 1960 至 2026 年的 134 首热门欧美歌曲</div>
+              <div class="site-card-host">western-hits-archive.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://owarai-gp-archive.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">笑冠大鉴</div>
+              <div class="site-card-desc">搞笑奖项赛事 6 大赛的历届冠军与决赛选手</div>
+              <div class="site-card-host">owarai-gp-archive.hisator-notebook.com</div>
+            </a>
+          </div>
+        </section>
+
+        <section class="sites-group" data-cat="life" aria-labelledby="sites-cat-life">
+          <h4 class="sites-group-title" id="sites-cat-life"><span>生活·金钱·地区</span><span class="sites-group-count">14</span></h4>
+          <div class="sites-grid">
+            <a class="site-card" href="https://japan-tax-simulator.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">日本税金模拟器</div>
+              <div class="site-card-desc">估算 2026 年度的所得税、居民税与到手收入</div>
+              <div class="site-card-host">japan-tax-simulator.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/trade-guide/" target="_blank" rel="noopener">
+              <div class="site-card-name">Trade Atlas</div>
+              <div class="site-card-desc">股票·外汇·加密货币的方法与 PBR 的看法</div>
+              <div class="site-card-host">pg-darksan.github.io/trade-guide</div>
+            </a>
+            <a class="site-card" href="https://takarakuji.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">彩票完全图鉴</div>
+              <div class="site-card-desc">全部 21 种的中奖概率、奖金与期望值</div>
+              <div class="site-card-host">takarakuji.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/kaiten-sushi/" target="_blank" rel="noopener">
+              <div class="site-card-name">回转寿司连锁比较导航</div>
+              <div class="site-card-desc">比较 6 家公司的财报、门店数与价格</div>
+              <div class="site-card-host">pg-darksan.github.io/kaiten-sushi</div>
+            </a>
+            <a class="site-card" href="https://business-manners.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">职场礼仪辞典</div>
+              <div class="site-card-desc">用图解学习座次、交换名片与敬语</div>
+              <div class="site-card-host">business-manners.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://dental-care-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">牙齿护理图鉴</div>
+              <div class="site-card-desc">刷牙部位、蛀牙 C1 至 C4 与牙刷的选择</div>
+              <div class="site-card-host">dental-care-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://fatigue-gi-atlas.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">不易疲劳的饮食＆GI 辞典</div>
+              <div class="site-card-desc">130 种食品的 GI 值、GL 值与不易疲劳的食材</div>
+              <div class="site-card-host">fatigue-gi-atlas.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/pollen-radar/" target="_blank" rel="noopener">
+              <div class="site-card-name">花粉雷达</div>
+              <div class="site-card-desc">估算当前位置周边的花粉飘散量并挑选药物</div>
+              <div class="site-card-host">pg-darksan.github.io/pollen-radar</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/nearby-companies/" target="_blank" rel="noopener">
+              <div class="site-card-name">周边企业地图</div>
+              <div class="site-card-desc">在地图上查找当前位置附近的企业与办公室</div>
+              <div class="site-card-host">pg-darksan.github.io/nearby-companies</div>
+            </a>
+            <a class="site-card" href="https://matching.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">相遇雷达</div>
+              <div class="site-card-desc">按半径查找附近的联谊派对与婚活活动</div>
+              <div class="site-card-host">matching.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://live.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">现场雷达</div>
+              <div class="site-card-desc">按半径查找附近的现场演出与演唱会</div>
+              <div class="site-card-host">live.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://martial-arts.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">格斗雷达</div>
+              <div class="site-card-desc">按半径查找附近的格斗健身房与道场</div>
+              <div class="site-card-host">martial-arts.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://volunteer.hisator-notebook.com/" target="_blank" rel="noopener">
+              <div class="site-card-name">志愿者雷达</div>
+              <div class="site-card-desc">按半径查找附近的志愿者招募</div>
+              <div class="site-card-host">volunteer.hisator-notebook.com</div>
+            </a>
+            <a class="site-card" href="https://pg-darksan.github.io/circle-finder/" target="_blank" rel="noopener">
+              <div class="site-card-name">成年人社团手册</div>
+              <div class="site-card-desc">适合年龄与性别的社会人社团及体验示例</div>
+              <div class="site-card-host">pg-darksan.github.io/circle-finder</div>
+            </a>
+          </div>
+        </section>
+
+        <p class="sites-empty" hidden>没有符合条件的网站</p>
+      </div>
+      <!-- sites:end -->
+    </section>
+    </div>
+
   </div>
 </main>
 
@@ -642,7 +1193,7 @@
   </div>
 </footer>
 
-<script src="../app.js?v=20261202b" defer></script>
+<script src="../app.js?v=20261208a" defer></script>
 
 </body>
 </html>
