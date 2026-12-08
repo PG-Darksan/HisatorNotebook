@@ -674,5 +674,9 @@
  "ブラウザー拡張機能": "브라우저 확장 기능",
  "Google Chrome・Microsoft Edge・Mozilla Firefox 向けの軽量・外部送信ゼロの拡張機能です。": "Google Chrome, Microsoft Edge, Mozilla Firefox용 경량 · 외부 전송 제로 확장 기능입니다.",
  "マインドマップ・ノート・PDF・Office・動画・AIを一つに統合": "마인드맵·노트·PDF·Office·동영상·AI를 하나로 통합",
- "製作物カテゴリ": "제작물 카테고리"
+ "製作物カテゴリ": "제작물 카테고리",
+ "Mac 版をダウンロード": "Mac 버전 다운로드",
+ "b638 ・ dmg 166 MB": "b638 · dmg 166 MB",
+ "iOS 版": "iOS 버전",
+ "<t0>Windows 10 / 11（64bit）</t0>・<t1>Android 8.0 以上</t1> ・ <t2>macOS 12 以上</t2> ・ <t3>30言語対応</t3>": "<t0>Windows 10 / 11 (64bit)</t0> · <t1>Android 8.0 이상</t1> · <t2>macOS 12 이상</t2> · <t3>30개 언어 지원</t3>"
 }

@@ -674,5 +674,9 @@
  "ブラウザー拡張機能": "Extensões de navegador",
  "Google Chrome・Microsoft Edge・Mozilla Firefox 向けの軽量・外部送信ゼロの拡張機能です。": "Extensões leves e sem telemetria para Google Chrome, Microsoft Edge e Mozilla Firefox.",
  "マインドマップ・ノート・PDF・Office・動画・AIを一つに統合": "Mapa mental, notas, PDF, Office, vídeo e IA integrados em um só lugar",
- "製作物カテゴリ": "Categorias de projetos"
+ "製作物カテゴリ": "Categorias de projetos",
+ "Mac 版をダウンロード": "Baixar para Mac",
+ "b638 ・ dmg 166 MB": "b638 · dmg 166 MB",
+ "iOS 版": "iOS",
+ "<t0>Windows 10 / 11（64bit）</t0>・<t1>Android 8.0 以上</t1> ・ <t2>macOS 12 以上</t2> ・ <t3>30言語対応</t3>": "<t0>Windows 10 / 11 (64 bits)</t0> · <t1>Android 8.0 ou superior</t1> · <t2>macOS 12 ou superior</t2> · <t3>Interface em 30 idiomas</t3>"
 }
