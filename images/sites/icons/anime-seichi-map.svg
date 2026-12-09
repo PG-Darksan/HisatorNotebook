@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d64532"/>
+      <stop offset="100%" stop-color="#9f2718"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#bg)"/>
+  <rect x="7" y="7" width="50" height="50" rx="11" stroke="#f8f6f1" stroke-opacity="0.28" stroke-width="1.5"/>
+  <!-- Map pin silhouette containing a stylized Torii gate -->
+  <path d="M32 13C22.6 13 15 20.4 15 29.6C15 41.3 29.1 51.6 31.1 53C31.6 53.3 32.4 53.3 32.9 53C34.9 51.6 49 41.3 49 29.6C49 20.4 41.4 13 32 13Z" fill="#f8f6f1"/>
+  <!-- Torii roof (Kasagi) -->
+  <path d="M21 22.8C24.5 24 28.2 24.4 32 24.4C35.8 24.4 39.5 24 43 22.8L42.3 25.3C39 26.2 35.6 26.6 32 26.6C28.4 26.6 25 26.2 21.7 25.3L21 22.8Z" fill="#c83e2b"/>
+  <!-- Second beam (Nuki) -->
+  <rect x="23.2" y="28.3" width="17.6" height="2.3" rx="1" fill="#c83e2b"/>
+  <!-- Pillars -->
+  <rect x="25.6" y="25.8" width="2.7" height="12.7" rx="1" fill="#c83e2b"/>
+  <rect x="35.7" y="25.8" width="2.7" height="12.7" rx="1" fill="#c83e2b"/>
+  <!-- Center strut -->
+  <rect x="30.9" y="25.8" width="2.2" height="3.2" fill="#c83e2b"/>
+</svg>

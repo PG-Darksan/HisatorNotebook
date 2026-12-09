@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="社会人マナー辞典">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F" />
+      <stop offset="100%" stop-color="#12243D" />
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D4B06A" />
+      <stop offset="100%" stop-color="#A67C37" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" />
+  <rect x="6" y="6" width="52" height="52" rx="10" fill="none" stroke="url(#gold)" stroke-width="1.5" stroke-opacity="0.65" />
+  <!-- Stylized lapel / folded origami etiquette crest -->
+  <path d="M18 19 L32 34 L46 19" fill="none" stroke="#FAF8F4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M23 45 L32 34 L41 45" fill="none" stroke="url(#gold)" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Crimson seal dot (上座 / 礼) -->
+  <circle cx="32" cy="20" r="3.4" fill="#C4493F" />
+</svg>

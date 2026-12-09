@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="水産学アトラス アイコン">
+  <defs>
+    <linearGradient id="oceanBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E4A66"/>
+      <stop offset="100%" stop-color="#196D60"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#oceanBg)"/>
+  <!-- Subtle nautical compass meridian -->
+  <circle cx="32" cy="32" r="24" fill="none" stroke="rgba(250,248,243,0.22)" stroke-width="1.2"/>
+  <!-- Streamlined pelagic fish silhouette -->
+  <path d="M18 28 C25 18, 39 18, 48 26 C51 24, 54 21, 56 19 C54 24, 53 27, 53 29 C53 31, 54 34, 56 38 C53 36, 50 33, 48 31 C39 38, 25 38, 18 28 Z" fill="#FAF8F3"/>
+  <circle cx="25.5" cy="26.8" r="1.8" fill="#0E4A66"/>
+  <!-- Layered Kuroshio & Oyashio wave crests -->
+  <path d="M10 44 C17 39, 24 39, 31 44 C38 49, 45 49, 54 43" fill="none" stroke="#8CE0D0" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M12 51 C19 47, 25 47, 32 51 C39 55, 46 55, 52 50" fill="none" stroke="rgba(250,248,243,0.55)" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

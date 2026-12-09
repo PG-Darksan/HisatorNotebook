@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="企業歴史図鑑">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17325C"/>
+      <stop offset="100%" stop-color="#0F213E"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7C888"/>
+      <stop offset="100%" stop-color="#B8873D"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="5" y="5" width="54" height="54" rx="10" fill="none" stroke="url(#gold)" stroke-width="1.6" stroke-opacity="0.7"/>
+  <!-- Classical archive columns & timeline bar -->
+  <path d="M16 22h32M19 22v20M28 22v20M36 22v20M45 22v20M15 44h34" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M16 20L32 12l16 8" fill="none" stroke="url(#gold)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="49.5" r="2.2" fill="#D95D48"/>
+  <line x1="18" y1="49.5" x2="27" y2="49.5" stroke="#E7C888" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.75"/>
+  <line x1="37" y1="49.5" x2="46" y2="49.5" stroke="#E7C888" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.75"/>
+</svg>

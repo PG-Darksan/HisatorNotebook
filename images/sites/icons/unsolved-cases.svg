@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="未解決事件アーカイブ">
+  <rect width="64" height="64" rx="10" fill="#1C1917"/>
+  <rect x="6" y="6" width="52" height="52" rx="6" fill="none" stroke="#8A6A2F" stroke-width="1.5" opacity="0.7"/>
+  <path d="M16 18h14l4 5h14v23H16z" fill="#F4F0E8"/>
+  <path d="M16 23h32v23H16z" fill="#EAE3D5"/>
+  <rect x="21" y="29" width="22" height="10" rx="1.5" fill="none" stroke="#9B1C1C" stroke-width="2" transform="rotate(-7 32 34)"/>
+  <circle cx="32" cy="34" r="2.2" fill="#9B1C1C"/>
+  <line x1="25" y1="34" x2="28" y2="34" stroke="#9B1C1C" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="36" y1="34" x2="39" y2="34" stroke="#9B1C1C" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Singer Origins">
+  <rect width="64" height="64" rx="14" fill="#171412"/>
+  <circle cx="32" cy="32" r="24" fill="#231E1B" stroke="#A67C37" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="19" fill="none" stroke="#3D3530" stroke-width="1"/>
+  <circle cx="32" cy="32" r="14.5" fill="none" stroke="#3D3530" stroke-width="1"/>
+  <circle cx="32" cy="32" r="10.5" fill="#B83B28"/>
+  <circle cx="32" cy="32" r="3" fill="#FAF7F2"/>
+  <path d="M41 16v14.5a4.2 4.2 0 1 1-2.5-3.85V19.5l9-2.2v3.1l-6.5 1.6z" fill="#E6C37A"/>
+</svg>

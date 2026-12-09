@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#173D6E"/>
+      <stop offset="100%" stop-color="#0F2747"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <!-- Subtle phase-space ellipse -->
+  <ellipse cx="32" cy="34" rx="22" ry="13" fill="none" stroke="#8CC2F5" stroke-opacity="0.28" stroke-width="1.6"/>
+  <!-- Varied trial paths -->
+  <path d="M 11 45 Q 32 6 53 45" fill="none" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="1.6" stroke-dasharray="3 3"/>
+  <path d="M 11 45 Q 32 32 53 45" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <!-- Stationary action path (true trajectory) -->
+  <path d="M 11 45 Q 32 16 53 45" fill="none" stroke="#F06A3E" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Endpoints -->
+  <circle cx="11" cy="45" r="3.4" fill="#FAF8F4"/>
+  <circle cx="53" cy="45" r="3.4" fill="#FAF8F4"/>
+  <!-- Moving particle along stationary trajectory -->
+  <circle cx="32" cy="30.5" r="4" fill="#F06A3E" stroke="#FAF8F4" stroke-width="1.6"/>
+</svg>

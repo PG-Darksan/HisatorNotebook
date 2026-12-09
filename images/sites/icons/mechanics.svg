@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#183d6e"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1.5"/>
+  <!-- Kepler Orbit Ellipse -->
+  <ellipse cx="32" cy="33" rx="22" ry="13.5" transform="rotate(-24 32 33)" stroke="#93c5fd" stroke-width="2.2" stroke-dasharray="3 2.5"/>
+  <!-- Central Mass at Focus -->
+  <circle cx="24" cy="36" r="6.5" fill="#e07a3f"/>
+  <circle cx="22.3" cy="34.2" r="2" fill="#fde68a" fill-opacity="0.85"/>
+  <!-- Radius Vector r -->
+  <line x1="29.5" y1="33.5" x2="45" y2="23.5" stroke="#ffffff" stroke-opacity="0.7" stroke-width="1.6"/>
+  <!-- Orbiting Particle -->
+  <circle cx="47.5" cy="22" r="4.2" fill="#ffffff"/>
+  <circle cx="47.5" cy="22" r="2.1" fill="#38bdf8"/>
+  <!-- Velocity Tangent Vector -->
+  <path d="M47.5 17.5 L42 10.5" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M41.3 14.5 L41.5 9.8 L46 11.4" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

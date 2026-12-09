@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#141820"/>
+  <!-- Layered architectural planes representing Mobile, Enterprise, and Game stacks -->
+  <path d="M32 11L53 21.5L32 32L11 21.5L32 11Z" fill="#0F766E" stroke="#5EEAD4" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M11 32L32 42.5L53 32" stroke="#60A5FA" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M11 42.5L32 53L53 42.5" stroke="#FB923C" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="21.5" r="3.2" fill="#F8FAFC"/>
+</svg>

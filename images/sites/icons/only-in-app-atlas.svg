@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Only-in-App Atlas">
+  <rect width="64" height="64" rx="14" fill="#16181D"/>
+  <rect x="11" y="13" width="18" height="18" rx="4" fill="#0F5C99"/>
+  <rect x="35" y="13" width="18" height="18" rx="4" fill="#117A4B"/>
+  <rect x="11" y="37" width="18" height="14" rx="4" fill="#B8324F"/>
+  <circle cx="44" cy="44" r="7" fill="#F8F7F4"/>
+  <circle cx="44" cy="44" r="3" fill="#C85A17"/>
+</svg>

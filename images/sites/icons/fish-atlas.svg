@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="魚類大鑑アイコン">
+  <rect width="64" height="64" rx="14" fill="#12314d"/>
+  <path d="M8 46 Q18 40 28 46 T48 46 T60 44" fill="none" stroke="#48a9b8" stroke-width="2.5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M12 31 C20 18 37 18 46 29 L55 21 L52 31 L55 41 L46 33 C37 44 20 44 12 31 Z" fill="#f7f5f0"/>
+  <path d="M22 22 C28 19 36 20 42 26" fill="none" stroke="#c94a38" stroke-width="2.4" stroke-linecap="round"/>
+  <circle cx="21" cy="29.5" r="2.6" fill="#12314d"/>
+  <circle cx="20.4" cy="28.8" r="0.9" fill="#f7f5f0"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#182420"/>
+  <rect x="4" y="4" width="56" height="56" rx="12" stroke="#1D7C4D" stroke-width="2.5"/>
+  <!-- Stylized Referee Whistle -->
+  <path d="M16 33C16 25.82 21.82 20 29 20H47C48.66 20 50 21.34 50 23V27.5C50 29.16 48.66 30.5 47 30.5H39.5C38.4 30.5 37.5 31.4 37.5 32.5V33C37.5 40.18 31.68 46 24.5 46C19.8 46 16 42.2 16 37.5V33Z" fill="#FAF8F4"/>
+  <circle cx="26.5" cy="34" r="5" fill="#E45225"/>
+  <!-- Sound burst lines -->
+  <path d="M46 12L49 8M53 16L57 14M53 24H58" stroke="#F4C14F" stroke-width="3" stroke-linecap="round"/>
+</svg>

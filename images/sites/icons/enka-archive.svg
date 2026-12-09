@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="sealBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B92B31"/>
+      <stop offset="100%" stop-color="#7E161B"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="url(#sealBg)"/>
+  <rect x="9" y="9" width="46" height="46" rx="8" fill="none" stroke="#F6E6C2" stroke-width="1.8" stroke-opacity="0.72"/>
+  <text x="32" y="44" text-anchor="middle" font-family="'Shippori Mincho B1', 'Hiragino Mincho ProN', 'Yu Mincho', serif" font-size="33" font-weight="700" fill="#FDF8EE">演</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d5c63"/>
+      <stop offset="100%" stop-color="#093c42"/>
+    </linearGradient>
+    <linearGradient id="curve" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f2b880"/>
+      <stop offset="100%" stop-color="#e76f51"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <!-- Subtle slope field ticks -->
+  <g stroke="#7dd3c8" stroke-opacity="0.35" stroke-width="1.6" stroke-linecap="round">
+    <line x1="12" y1="20" x2="18" y2="17"/>
+    <line x1="25" y1="16" x2="31" y2="18"/>
+    <line x1="40" y1="18" x2="46" y2="15"/>
+    <line x1="12" y1="45" x2="18" y2="41"/>
+    <line x1="44" y1="44" x2="50" y2="47"/>
+    <line x1="30" y1="49" x2="36" y2="46"/>
+  </g>
+  <!-- Flowing solution trajectory & phase spiral -->
+  <path d="M10 46 C 18 46, 20 18, 32 22 C 42 25, 38 42, 46 38 C 51 35, 53 26, 54 18"
+        fill="none" stroke="url(#curve)" stroke-width="3.6" stroke-linecap="round"/>
+  <!-- Secondary flow line -->
+  <path d="M10 32 C 20 30, 26 38, 36 33 C 45 29, 48 16, 55 13"
+        fill="none" stroke="#9be7dd" stroke-width="2" stroke-linecap="round" stroke-opacity="0.85"/>
+  <!-- Equilibrium / initial condition node -->
+  <circle cx="32" cy="22" r="3.4" fill="#faf8f3"/>
+  <circle cx="32" cy="22" r="1.7" fill="#e76f51"/>
+</svg>

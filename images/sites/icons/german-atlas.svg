@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Deutsch Atlas">
+  <rect width="64" height="64" rx="14" fill="#1D3552"/>
+  <rect x="5" y="5" width="54" height="54" rx="10" fill="none" stroke="#C68B1A" stroke-width="1.8" opacity="0.85"/>
+  <text x="32" y="42" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="30" fill="#FAF7F2" letter-spacing="-0.5">ß</text>
+  <rect x="18" y="49" width="9" height="2.4" rx="1" fill="#1C212B"/>
+  <rect x="27.5" y="49" width="9" height="2.4" rx="1" fill="#A62639"/>
+  <rect x="37" y="49" width="9" height="2.4" rx="1" fill="#D49A2A"/>
+</svg>

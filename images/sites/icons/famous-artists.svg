@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="世界の著名芸術家ギャラリー">
+  <rect width="64" height="64" rx="14" fill="#1C1917"/>
+  <rect x="7" y="7" width="50" height="50" rx="9" fill="none" stroke="#C8A267" stroke-width="2.5"/>
+  <rect x="13" y="13" width="38" height="38" rx="4" fill="#FAF7F2"/>
+  <path d="M16 44 L27 29 L35 38 L41 31 L48 44 Z" fill="#9E3B2B" opacity="0.9"/>
+  <circle cx="40" cy="23" r="4.5" fill="#C8A267"/>
+</svg>

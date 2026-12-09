@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="日本百名山マップ">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A5C40"/>
+      <stop offset="100%" stop-color="#113C2B"/>
+    </linearGradient>
+    <linearGradient id="peak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBF9F4"/>
+      <stop offset="100%" stop-color="#DCE6DF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <circle cx="47" cy="18" r="6" fill="#D97436" opacity="0.92"/>
+  <path d="M8 50 L26 19 L37 37 L44 27 L56 50 Z" fill="#0D2E21" opacity="0.55"/>
+  <path d="M10 50 L28 17 L46 50 Z" fill="url(#peak)"/>
+  <path d="M28 17 L21 30 L26 27 L29 31 L33 27 L35 30 Z" fill="#FFFFFF"/>
+  <path d="M35 50 L45 31 L55 50 Z" fill="#9AC0AD"/>
+  <path d="M10 50 H54" stroke="#E4C178" stroke-width="2" stroke-linecap="round" opacity="0.85"/>
+</svg>

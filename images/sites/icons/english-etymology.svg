@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="英語の語源アトラス">
+  <rect width="64" height="64" rx="14" fill="#1F1B17"/>
+  <rect x="4" y="4" width="56" height="56" rx="10" fill="none" stroke="#C89B54" stroke-width="1.5" stroke-opacity="0.75"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="700" fill="#FAF7F1" letter-spacing="-1">Æ</text>
+  <circle cx="50" cy="14" r="3.2" fill="#8B2635"/>
+</svg>

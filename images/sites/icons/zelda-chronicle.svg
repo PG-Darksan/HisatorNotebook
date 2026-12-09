@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ハイラル年代記 エンブレム">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E563B"/>
+      <stop offset="100%" stop-color="#113322"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F2D27A"/>
+      <stop offset="100%" stop-color="#B9872A"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#C89D45" stroke-width="2.5"/>
+  <rect x="18" y="11" width="28" height="4" rx="2" fill="url(#gold)"/>
+  <rect x="18" y="49" width="28" height="4" rx="2" fill="url(#gold)"/>
+  <polygon points="21,18 43,18 32,32" fill="url(#gold)"/>
+  <polygon points="32,32 43,46 21,46" fill="url(#gold)"/>
+</svg>

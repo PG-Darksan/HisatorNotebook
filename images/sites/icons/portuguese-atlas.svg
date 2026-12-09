@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Português Atlas Azulejo Icon">
+  <rect width="64" height="64" rx="14" fill="#164A8A"/>
+  <rect x="5" y="5" width="54" height="54" rx="10" fill="none" stroke="#FAF8F4" stroke-width="2.2" opacity="0.88"/>
+  <path d="M32 10 L54 32 L32 54 L10 32 Z" fill="#FAF8F4"/>
+  <path d="M32 16 L48 32 L32 48 L16 32 Z" fill="#164A8A"/>
+  <path d="M32 21 C35 27 37 29 43 32 C37 35 35 37 32 43 C29 37 27 35 21 32 C27 29 29 27 32 21 Z" fill="#D99B26"/>
+  <circle cx="32" cy="32" r="4.2" fill="#FAF8F4"/>
+  <circle cx="14" cy="14" r="2.2" fill="#D99B26"/>
+  <circle cx="50" cy="14" r="2.2" fill="#D99B26"/>
+  <circle cx="14" cy="50" r="2.2" fill="#D99B26"/>
+  <circle cx="50" cy="50" r="2.2" fill="#D99B26"/>
+</svg>
