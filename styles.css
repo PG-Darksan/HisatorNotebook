@@ -6240,3 +6240,58 @@ body[data-page="home"] .hero .constellation-1 {
     padding: 12px 13px 11px;
   }
 }
+
+/* ── 15. 2026-12-12 の見直し ──
+   (1) 下層ページの固定の惑星 (app.js が入れる .cosmic-bg の土星・火星) は画面に固定で
+       浮くため、 1440px 前後では本文の見出しやカードの上に重なっていた (スマホでは
+       カードの裏から橙色がにじむ)。 本文の列 (幅 1200px) の外の余白に収まる大きさに
+       縮め、 余白が足りない幅では出さない。 層も本文の後ろへ。
+   (2) 3 列のカードの帯 (.app-shot-grid-3) で題名が ●●● にくっつき、 「軌 / 跡」 のように
+       語の途中で 2 行に折れていた → 1 段目に ●●● と札、 2 段目に題名 (スマホと同じ形)。
+   (3) 料金の比較表 (スマホ幅) で 「無制 / 限」 「一覧の先 / 頭 2 ペ / ージ」 と字の途中で
+       折れていた → 値の列は文節で折り、 最小幅を持たせる。 */
+.cosmic-bg { z-index: -1; }
+.cosmic-bg .planet-saturn {
+  left: 1.5vw;
+  width: clamp(0px, calc(48.5vw - 624px), 200px);
+  height: clamp(0px, calc(48.5vw - 624px), 200px);
+}
+.cosmic-bg .planet-mars {
+  right: 1.5vw;
+  width: clamp(0px, calc(48.5vw - 624px), 70px);
+  height: clamp(0px, calc(48.5vw - 624px), 70px);
+}
+@media (max-width: 1299px) {
+  .cosmic-bg .planet { display: none; }
+}
+
+.app-shot-bar { gap: 10px; }
+.app-shot-title { min-width: 0; line-height: 1.5; }
+.app-shot-grid-3 .app-shot-bar {
+  flex-wrap: wrap;
+  row-gap: 6px;
+}
+.app-shot-grid-3 .app-shot-title {
+  order: 3;
+  flex: 1 1 100%;
+  text-align: left;
+  word-break: keep-all;
+  word-break: auto-phrase;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .feature-matrix thead th:not(:first-child),
+  .feature-matrix tbody td:not(:first-child) {
+    padding-left: 3px;
+    padding-right: 3px;
+    min-width: 3.8em;
+    word-break: keep-all;
+    word-break: auto-phrase;
+    overflow-wrap: normal;
+  }
+  .feature-matrix .matrix-meta {
+    display: inline-block;
+    line-height: 1.4;
+  }
+}
