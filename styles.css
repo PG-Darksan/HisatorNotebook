@@ -5993,6 +5993,15 @@ body[data-page="home"] .hero .constellation-1 {
   box-shadow: none;
 }
 
+/* ダウンロードボタンが奇数 (5 つ) の時、 最後の 1 つは同じ大きさのまま中央に置く */
+@media (min-width: 721px) {
+  .hero-cta-dl > .btn-dl:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 7px);
+  }
+}
+
 /* ═══ 14. その他の製作物: Web サイト一覧 (2026-12-08、 約 100 件) ═══
    extensions.html の <!-- sites:begin --> 〜 <!-- sites:end -->。 カテゴリーのチップと
    語句で絞り込む (app.js)。 カード全体が 1 つのリンク。 名前・説明・URL は別の div
