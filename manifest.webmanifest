@@ -1,13 +1,22 @@
 {
+  "id": "/",
   "name": "HisatorNotebook",
   "short_name": "HisatorNotebook",
-  "description": "マインドマップ・ノート・PDF・Office・動画・AI を一つに統合した Windows / Mac / Android 向けオールインワン・ワークスペース。",
+  "description": "マインドマップ・ノート・PDF・Office・動画・AI を一つに統合したデスクトップ（Windows / Mac / Linux）・モバイル（Android）向けオールインワン・ワークスペース。",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#0C1622",
   "theme_color": "#0C1622",
   "lang": "ja",
+  "categories": ["productivity", "education", "utilities"],
   "icons": [
+    {
+      "src": "/images/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "/images/icon-192.png",
       "sizes": "192x192",

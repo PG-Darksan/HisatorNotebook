@@ -319,13 +319,18 @@
   }
 
   /* ── ナビアクティブ判定 ──
-     <body data-page="X"> の値で現在ページを判別し、 該当する nav-link に .active を付与。
+     <body data-page="X"> の値で現在ページを判別し、 該当する nav-link に .active と aria-current を付与。
   */
   const currentPage = document.body.dataset.page || 'home';
   document.querySelectorAll('.nav-link').forEach(link => {
     const lp = link.dataset.page;
     const isActive = (lp === currentPage);
     link.classList.toggle('active', isActive);
+    if (isActive) {
+      link.setAttribute('aria-current', 'page');
+    } else {
+      link.removeAttribute('aria-current');
+    }
   });
 
   /* ── スクロール検知 ── */
@@ -349,6 +354,36 @@
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
   } else {
     document.querySelectorAll('.reveal').forEach(el => el.classList.add('in'));
+  }
+
+  /* ── デモ動画の遅延再生 (初期表示の LCP / 帯域を圧迫しない) ──
+     画面外にある動画は poster だけを表示し、 ビューポートに近づいたら再生、
+     画面外へ出たら一時停止する。 prefers-reduced-motion では自動再生しない。 */
+  const lazyVideos = document.querySelectorAll('video[data-autoplay]');
+  if (lazyVideos.length) {
+    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion && 'IntersectionObserver' in window) {
+      const vio = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          const v = entry.target;
+          if (entry.isIntersecting) {
+            if (v.closest('[hidden]')) return;
+            v.muted = true;
+            v.play().catch(() => {});
+          } else {
+            try { v.pause(); } catch (e) {}
+          }
+        });
+      }, { rootMargin: '200px 0px' });
+      lazyVideos.forEach(v => vio.observe(v));
+    } else if (!reduceMotion) {
+      lazyVideos.forEach(v => {
+        if (!v.closest('[hidden]')) {
+          v.muted = true;
+          v.play().catch(() => {});
+        }
+      });
+    }
   }
 
   /* ── 料金プラン: 月額/年額トグル ── */
@@ -412,7 +447,7 @@
         panel.hidden = !active;
         panel.querySelectorAll('video').forEach(v => {
           if (active) {
-            if (v.hasAttribute('autoplay') && v.muted) {
+            if ((v.hasAttribute('autoplay') || v.hasAttribute('data-autoplay')) && v.muted) {
               v.play().catch(() => {});
             }
           } else {

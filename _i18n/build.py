@@ -292,9 +292,10 @@ class Renderer:
             if JP.search(o) and self.tr is not None:
                 return self.tr(o, '%s [json-ld]' % self.page)
             if self.lang is not None and not org and o.startswith(BASE):
-                path = o[len(BASE):]
+                rest = o[len(BASE):]
+                path, sep, frag = rest.partition('#')
                 if path in PAGES or path == '':
-                    return page_url(self.lang, path or 'index.html')
+                    return page_url(self.lang, path or 'index.html') + (sep + frag if sep else '')
         return o
 
     def raw(self, tok, name):

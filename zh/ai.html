@@ -32,7 +32,7 @@
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="HisatorNotebook 应用图标">
+  <meta property="og:image:alt" content="HisatorNotebook — AI 功能与三大 AI CLI 集成">
   <meta property="og:site_name" content="HisatorNotebook">
   <meta property="og:locale" content="zh_CN">
   <!-- i18n:og-locales (_i18n/build.py が書く) -->
@@ -51,7 +51,7 @@
   <meta name="twitter:title" content="AI 功能 — ChatGPT、Gemini、Claude 与三大 AI CLI | HisatorNotebook">
   <meta name="twitter:description" content="输入主题，AI 即自动生成导图。支持全面模式、翻译、摘要、相关视频获取与文件摘要。可使用您自行准备的 API 密钥（Gemini / ChatGPT / Claude），或凭您自己的 Claude Code、Codex、Antigravity CLI 订阅（在各服务商套餐的用量额度内）运行。">
   <meta name="twitter:image" content="https://hisator-notebook.com/images/og-image.png">
-  <meta name="twitter:image:alt" content="HisatorNotebook 应用图标">
+  <meta name="twitter:image:alt" content="HisatorNotebook — AI 功能与三大 AI CLI 集成">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -61,10 +61,11 @@
   <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="../images/icon-192.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png">
-  <link rel="stylesheet" href="../styles.css?v=20261212">
+  <link rel="stylesheet" href="../styles.css?v=20261214">
 
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "HisatorNotebook", "url": "https://hisator-notebook.com/", "logo": "https://hisator-notebook.com/images/icon.png", "sameAs": ["https://github.com/PG-Darksan", "https://github.com/PG-Darksan/HisatorNotebook", "https://apps.microsoft.com/detail/9N1TW1JD747L", "https://it-lab.hisator-notebook.com/", "https://study-lab.hisator-notebook.com/", "https://trivia.hisator-notebook.com/", "https://matching.hisator-notebook.com/"]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://hisator-notebook.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "AI 功能", "item": "https://hisator-notebook.com/zh/ai.html"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://hisator-notebook.com/zh/"}, {"@type": "ListItem", "position": 2, "name": "AI 功能", "item": "https://hisator-notebook.com/zh/ai.html"}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "AI 功能 — ChatGPT、Gemini、Claude 与三大 AI CLI | HisatorNotebook", "url": "https://hisator-notebook.com/zh/ai.html", "inLanguage": "zh-Hans", "isPartOf": {"@type": "WebSite", "name": "HisatorNotebook", "url": "https://hisator-notebook.com/zh/"}}</script>
 </head>
 <body data-page="ai">
 
@@ -76,8 +77,8 @@
   </a>
   <div class="nav-links">
     <a href="index.html" class="nav-link" data-page="home">首页</a>
-    <a href="features-windows.html" class="nav-link" data-page="fwin">Windows 版</a>
-    <a href="features-android.html" class="nav-link" data-page="fand">Android 版</a>
+    <a href="features-windows.html" class="nav-link" data-page="fwin">桌面版</a>
+    <a href="features-android.html" class="nav-link" data-page="fand">移动版</a>
     <a href="pricing.html" class="nav-link" data-page="pricing">套餐</a>
     <a href="extensions.html" class="nav-link" data-page="ext">其他作品</a>
     <a href="contact.html" class="nav-link nav-cta" data-page="contact">联系我们</a>
@@ -127,7 +128,7 @@
           </div>
           <div class="fd-right">
             <div class="fd-media">
-              <video autoplay loop muted playsinline aria-label="AI 自动生成说明文字与子节点的演示">
+              <video data-autoplay loop muted playsinline preload="none" width="1264" height="680" poster="../images/poster_AI_questions.webp" aria-label="AI 自动生成说明文字与子节点的演示">
                 <source src="../videos/AI_questions.mp4" type="video/mp4">
               </video>
             </div>
@@ -157,7 +158,7 @@
                 <span class="app-shot-badge">AI &amp; CLI</span>
               </div>
               <div class="app-shot-media">
-                <img src="../images/shot_ai_workspace.webp" alt="在思维导图上切换 AI (API) 与 Claude Code / Codex CLI / Antigravity CLI 的实机界面" width="1264" height="681" loading="lazy">
+                <img src="../images/shot_ai_workspace.webp" alt="在思维导图上切换 AI (API) 与 Claude Code / Codex CLI / Antigravity CLI 的实机界面" width="1264" height="681" loading="lazy" decoding="async">
               </div>
             </div>
           </div>
@@ -203,7 +204,7 @@
           </div>
           <div class="fd-right">
             <div class="fd-media">
-              <video autoplay loop muted playsinline aria-label="将 PDF 摘要整理为思维导图的演示">
+              <video data-autoplay loop muted playsinline preload="none" width="1264" height="680" poster="../images/poster_summarize.webp" aria-label="将 PDF 摘要整理为思维导图的演示">
                 <source src="../videos/summarize.mp4" type="video/mp4">
               </video>
             </div>
@@ -244,7 +245,7 @@
         <div class="pages-nav-grid">
           <a href="features-windows.html" class="pages-nav-card" data-page="fwin">
             <span class="pn-label">← 返回</span>
-            <span class="pn-title">Windows 版功能</span>
+            <span class="pn-title">桌面版功能</span>
           </a>
           <a href="platform.html" class="pages-nav-card next" data-page="platform">
             <span class="pn-label">下一个功能 →</span>
@@ -264,8 +265,8 @@
     </div>
     <nav class="footer-nav" aria-label="页脚导航">
       <a href="index.html">首页</a>
-      <a href="features-windows.html">Windows 版功能</a>
-      <a href="features-android.html">Android 版功能</a>
+      <a href="features-windows.html">桌面版功能</a>
+      <a href="features-android.html">移动版功能</a>
       <a href="ai.html">AI 功能</a>
       <a href="platform.html">平台</a>
       <a href="pricing.html">套餐</a>
@@ -281,7 +282,7 @@
   </div>
 </footer>
 
-<script src="../app.js" defer></script>
+<script src="../app.js?v=20261214" defer></script>
 
 </body>
 </html>

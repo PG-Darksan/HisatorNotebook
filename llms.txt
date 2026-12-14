@@ -1,0 +1,42 @@
+# HisatorNotebook
+
+> All-in-one AI mind-mapping, note-taking, PDF, Office, video, and automation workspace for Desktop (Windows, macOS, Linux) and Mobile (Android; iOS coming soon). Available in 30 languages.
+
+## Overview
+
+HisatorNotebook integrates 6 page types (Mind Map, 2D Gallery, Freehand Note, Rich Document, Markdown with Mermaid/LaTeX, and Timeline Video Editor) with frontier AI models (ChatGPT, Gemini, Claude via user's own API keys) and 3 AI CLIs (Claude Code, Codex CLI, Antigravity CLI via user's own plans) plus a built-in MCP server.
+
+- **Platforms (Desktop)**: Windows 10/11 (64-bit, direct zip & Microsoft Store), macOS 12+ (DMG), Ubuntu 22.04+ Linux (DEB)
+- **Platforms (Mobile)**: Android 8.0+ (APK / Google Play), iOS (coming soon)
+- **Pricing**: Free ($0, open first 2 pages, all core features + BYOK AI), Pro ($5.99/mo or $57.48/yr, unlimited pages & split view & web automation), Max ($19.99/mo or $191.88/yr, auto-merge cloud sync, real-time co-editing, Markdown web publishing, PDF/Office-to-MindMap AI generation)
+- **Languages**: 30 UI languages; official website available in 9 languages (Japanese, English, Simplified Chinese, Korean, Spanish, French, German, Portuguese, Russian)
+
+## Core Pages (Japanese / Default)
+
+- [Top & Downloads](https://hisator-notebook.com/): Product overview, latest downloads (Windows, macOS, Linux, Android), Microsoft Store link
+- [Desktop Features (Windows / macOS / Linux)](https://hisator-notebook.com/features-windows.html): 12-shape mouse gestures, 2/4-pane split screen, auto clicker, 3 AI CLIs, PDF/Office editing, benchmarks, 317 exam prep, cloud sync
+- [Mobile Features (Android / iOS coming soon)](https://hisator-notebook.com/features-android.html): Floating auto clicker, silent camera & OCR/QR, split screen, 120Hz/144Hz rendering, built-in 3 AI CLIs, cloud sync
+- [AI Features & 3 AI CLIs](https://hisator-notebook.com/ai.html): Topic-to-mindmap generation, ChatGPT/Gemini/Claude (BYOK), Claude Code / Codex / Antigravity CLI & built-in MCP server, 30-language translation, PDF/Office summarization
+- [Multi-platform & Data Protection](https://hisator-notebook.com/platform.html): Desktop & Mobile UX, auto-save, OS recycle bin & recovery center, auto-merge sync, 30 UI languages
+- [Pricing Plans & FAQ](https://hisator-notebook.com/pricing.html): Free / Pro / Max comparison matrix, BYOK AI policy, frequently asked questions
+- [Other Works (Browser Extensions & 97 Free Web Apps)](https://hisator-notebook.com/extensions.html): Mouse Gestures, Tempo video speed, Side Memo extensions (Chrome/Edge/Firefox) and 97 free learning/reference web apps (ITlab, StudyLab, Trivia Lab, Matching, etc.)
+- [Contact](https://hisator-notebook.com/contact.html): Bug reports and feature requests
+
+## English & International Editions
+
+- [English](https://hisator-notebook.com/en/)
+- [简体中文](https://hisator-notebook.com/zh/)
+- [한국어](https://hisator-notebook.com/ko/)
+- [Español](https://hisator-notebook.com/es/)
+- [Français](https://hisator-notebook.com/fr/)
+- [Deutsch](https://hisator-notebook.com/de/)
+- [Português](https://hisator-notebook.com/pt/)
+- [Русский](https://hisator-notebook.com/ru/)
+
+## Legal & Policies
+
+- [Privacy Policy](https://hisator-notebook.com/privacy.html)
+- [Terms of Use](https://hisator-notebook.com/terms.html)
+- [Browser Extensions Privacy Policy](https://hisator-notebook.com/extensions-privacy.html)
+- [Account & Data Deletion](https://hisator-notebook.com/account-deletion.html)
+- [Act on Specified Commercial Transactions (JP)](https://hisator-notebook.com/tokutei.html)
