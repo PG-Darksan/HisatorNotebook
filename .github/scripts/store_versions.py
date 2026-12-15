@@ -136,10 +136,12 @@ def play_version():
             errs.append('gl=%s: %s' % (gl, e))
             continue
         blocks = play_blocks(html)
-        # ds:5 の [1][2][140][0][0][0] が「バージョン」 (google-play-scraper と同じ位置)
-        v = dig(blocks.get('ds:5'), 1, 2, 140, 0, 0, 0)
-        if isinstance(v, str) and v.strip():
-            return v.strip()
+        # 「バージョン」 の位置。 2026-12 時点は ds:5 の [1][2][112][141][0][0][0]
+        #   (その次の [1][1][0][0][1] は「Android x.x 以上」)。 前の形 [1][2][140][0][0][0] も見る
+        for path in ((1, 2, 112, 141, 0, 0, 0), (1, 2, 140, 0, 0, 0)):
+            v = dig(blocks.get('ds:5'), *path)
+            if isinstance(v, str) and re.match(r'^\d+\.\d+', v.strip()):
+                return v.strip()
         # 位置が変わった時の予備: 1.0.0+644 の形の文字列をページ全体から探す
         found = [(k,) + p for k, b in blocks.items() for p, s in walk_strings(b)
                  if re.fullmatch(r'\d+\.\d+\.\d+\+\d+', s)]
