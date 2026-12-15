@@ -105,9 +105,10 @@ def play_blocks(html):
 
 
 def dig(o, *path):
+    """o[k1][k2]...。 途中が JSON のオブジェクト ({"141": ...}) なら鍵は文字列で引く"""
     for k in path:
         try:
-            o = o[k]
+            o = o[str(k)] if isinstance(o, dict) else o[k]
         except (IndexError, KeyError, TypeError):
             return None
     return o
