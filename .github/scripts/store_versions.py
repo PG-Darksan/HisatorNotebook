@@ -113,26 +113,27 @@ def dig(o, *path):
     return o
 
 
-def walk_strings(o):
+def walk_strings(o, path=()):
+    """(位置, 文字列) を全部たどる"""
     if isinstance(o, str):
-        yield o
+        yield path, o
     elif isinstance(o, list):
-        for v in o:
-            yield from walk_strings(v)
+        for i, v in enumerate(o):
+            yield from walk_strings(v, path + (i,))
     elif isinstance(o, dict):
-        for v in o.values():
-            yield from walk_strings(v)
+        for k, v in o.items():
+            yield from walk_strings(v, path + (k,))
 
 
 def play_version():
     """Google Play に出ている versionName (例 1.0.0+644)"""
-    last = None
+    errs = []
     for gl in ('JP', 'US'):
         url = 'https://play.google.com/store/apps/details?id=%s&hl=en&gl=%s' % (PLAY_ID, gl)
         try:
             html = fetch(url, 'text/html')
         except Exception as e:  # 国によっては配信していない (404)
-            last = e
+            errs.append('gl=%s: %s' % (gl, e))
             continue
         blocks = play_blocks(html)
         # ds:5 の [1][2][140][0][0][0] が「バージョン」 (google-play-scraper と同じ位置)
@@ -140,11 +141,16 @@ def play_version():
         if isinstance(v, str) and v.strip():
             return v.strip()
         # 位置が変わった時の予備: 1.0.0+644 の形の文字列をページ全体から探す
-        for s in walk_strings(list(blocks.values())):
-            if re.fullmatch(r'\d+\.\d+\.\d+\+\d+', s):
-                return s
-        last = ValueError('ページ (gl=%s) に版が見つからない (ds ブロック %d 個)' % (gl, len(blocks)))
-    raise last or ValueError('読めなかった')
+        found = [(k,) + p for k, b in blocks.items() for p, s in walk_strings(b)
+                 if re.fullmatch(r'\d+\.\d+\.\d+\+\d+', s)]
+        if found:
+            return dig(blocks, *found[0])
+        # 見つからない時は、 版らしい文字列の位置を出しておく (Google がページの形を変えた時の手がかり)
+        hints = ['%s=%r' % ('/'.join(map(str, (k,) + p)), s) for k, b in blocks.items()
+                 for p, s in walk_strings(b) if re.fullmatch(r'\d+(\.\d+){1,3}([+-]\w+)?', s)]
+        errs.append('ページ (gl=%s) に版が見つからない (ds ブロック %d 個: %s、 版らしい文字列: %s)'
+                    % (gl, len(blocks), ' '.join(sorted(blocks)), ', '.join(hints[:15]) or 'なし'))
+    raise ValueError(' / '.join(errs))
 
 
 # ── ページへの書き込み ───────────────────────────────────────────────────────
