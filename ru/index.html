@@ -286,6 +286,9 @@
               <span class="nowrap hero-desc-line">Универсальное рабочее пространство, где интуитивное управление ускоряет мысль</span>
             </p>
             <div class="hero-cta hero-cta-dl">
+              <!-- 並びは PC (Windows・Mac・Linux) → モバイル (Android・iOS)。
+                   dl-ver (ストアで公開中の版) は .github/workflows/store-versions.yml が数時間おきに
+                   ストアから読み取って全言語のページへ書き込む。 手で直さないこと。 空の間は版を出さない -->
               <a href="https://apps.microsoft.com/detail/9N1TW1JD747L"
                  class="btn-primary btn-dl" target="_blank" rel="noopener">
                 <span class="dl-os" aria-hidden="true">
@@ -298,30 +301,7 @@
                 </span>
                 <span class="dl-text">
                   <span class="dl-label">Скачать для Windows</span>
-                  <span class="dl-sub">Microsoft Store</span>
-                </span>
-              </a>
-              <a href="https://play.google.com/store/apps/details?id=com.hisatornotebook.app"
-                 class="btn-primary btn-dl" target="_blank" rel="noopener">
-                <span class="dl-os" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none"
-                       stroke="currentColor" stroke-width="1.7"
-                       stroke-linecap="round" stroke-linejoin="round">
-                    <line x1="6.8" y1="4.2" x2="8.6" y2="6.6"/>
-                    <line x1="17.2" y1="4.2" x2="15.4" y2="6.6"/>
-                    <path d="M5.5 11.5 a6.5 6.5 0 0 1 13 0 Z" fill="currentColor" stroke="none"/>
-                    <circle cx="9.2" cy="9.5" r="0.7" fill="var(--paper)" stroke="none"/>
-                    <circle cx="14.8" cy="9.5" r="0.7" fill="var(--paper)" stroke="none"/>
-                    <rect x="6.5" y="12.5" width="11" height="6.5" rx="1.4" fill="currentColor" stroke="none"/>
-                    <rect x="3.5" y="12.5" width="2" height="5" rx="1" fill="currentColor" stroke="none"/>
-                    <rect x="18.5" y="12.5" width="2" height="5" rx="1" fill="currentColor" stroke="none"/>
-                    <rect x="8.5" y="19" width="2" height="3.5" rx="0.9" fill="currentColor" stroke="none"/>
-                    <rect x="13.5" y="19" width="2" height="3.5" rx="0.9" fill="currentColor" stroke="none"/>
-                  </svg>
-                </span>
-                <span class="dl-text">
-                  <span class="dl-label">Скачать для Android</span>
-                  <span class="dl-sub">Google Play</span>
+                  <span class="dl-sub"><span class="dl-ver" data-store="msstore"></span><span class="dl-sep"> · </span><span class="dl-store">Microsoft Store</span></span>
                 </span>
               </a>
               <a href="https://github.com/PG-Darksan/HisatorNotebook/releases/download/v1.0.0-642/HisatorNotebook-642-macos.dmg"
@@ -353,6 +333,29 @@
                 <span class="dl-text">
                   <span class="dl-label">Скачать для Linux</span>
                   <span class="dl-sub">b642 · deb 139 МБ</span>
+                </span>
+              </a>
+              <a href="https://play.google.com/store/apps/details?id=com.hisatornotebook.app"
+                 class="btn-primary btn-dl" target="_blank" rel="noopener">
+                <span class="dl-os" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="none"
+                       stroke="currentColor" stroke-width="1.7"
+                       stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="6.8" y1="4.2" x2="8.6" y2="6.6"/>
+                    <line x1="17.2" y1="4.2" x2="15.4" y2="6.6"/>
+                    <path d="M5.5 11.5 a6.5 6.5 0 0 1 13 0 Z" fill="currentColor" stroke="none"/>
+                    <circle cx="9.2" cy="9.5" r="0.7" fill="var(--paper)" stroke="none"/>
+                    <circle cx="14.8" cy="9.5" r="0.7" fill="var(--paper)" stroke="none"/>
+                    <rect x="6.5" y="12.5" width="11" height="6.5" rx="1.4" fill="currentColor" stroke="none"/>
+                    <rect x="3.5" y="12.5" width="2" height="5" rx="1" fill="currentColor" stroke="none"/>
+                    <rect x="18.5" y="12.5" width="2" height="5" rx="1" fill="currentColor" stroke="none"/>
+                    <rect x="8.5" y="19" width="2" height="3.5" rx="0.9" fill="currentColor" stroke="none"/>
+                    <rect x="13.5" y="19" width="2" height="3.5" rx="0.9" fill="currentColor" stroke="none"/>
+                  </svg>
+                </span>
+                <span class="dl-text">
+                  <span class="dl-label">Скачать для Android</span>
+                  <span class="dl-sub"><span class="dl-ver" data-store="play"></span><span class="dl-sep"> · </span><span class="dl-store">Google Play</span></span>
                 </span>
               </a>
               <!-- iOS は App Store の審査中。 通ったら App Store のリンクに差し替える -->

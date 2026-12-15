@@ -6423,3 +6423,10 @@ body[data-page="home"] .page-main > .hero {
   }
 }
 
+
+/* ストア版のボタンの版 (dl-ver)。 .github/workflows/store-versions.yml がストアの公開中の版を
+   書き込む。 まだ読めていない (空) 間は区切りごと隠し、 ストア名だけを出す */
+.btn-dl .dl-ver:empty,
+.btn-dl .dl-ver:empty + .dl-sep {
+  display: none;
+}

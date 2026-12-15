@@ -1,0 +1,64 @@
+# ストア (Microsoft Store・Google Play) で公開中の版を読み取り、 トップページのダウンロード
+# ボタン (dl-ver) へ書き込む。 版が変わっていた時だけ main へ commit し、 GitHub Pages を作り直す。
+#
+#   定期      3 時間おき (main のみ。 GitHub は 60 日間 commit の無いリポジトリの定期実行を止める)
+#   手動      Actions → このワークフロー → Run workflow
+#   試し      スクリプトかこのファイルを変えて push すると、 main 以外では書き換えずに読み取りだけ試す
+#             (どちらかのストアが読めなければ失敗にする)。 読み取った版は実行結果の注記に出る
+name: store-versions
+
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/store-versions.yml'
+      - '.github/scripts/store_versions.py'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: store-versions-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: ストアの版を読み取ってページへ書き込む
+        id: read
+        run: |
+          if [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            python3 .github/scripts/store_versions.py
+          else
+            python3 .github/scripts/store_versions.py --dry-run --strict
+          fi
+
+      - name: 変わっていたら main へ commit
+        if: github.ref == 'refs/heads/main' && steps.read.outputs.changed == 'true'
+        env:
+          SUMMARY: ${{ steps.read.outputs.summary }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- index.html '*/index.html'
+          git commit -m "ストアの公開中の版をダウンロードボタンへ反映 ($SUMMARY)"
+          for i in 1 2 3; do
+            git pull --rebase --quiet origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1
+
+      - name: GitHub Pages を作り直す
+        if: github.ref == 'refs/heads/main' && steps.read.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" >/dev/null \
+            || echo "::notice::Pages の作り直しを頼めなかった (push で作り直されていれば問題ない)"
