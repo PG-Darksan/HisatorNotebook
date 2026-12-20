@@ -62,7 +62,7 @@ LEGAL = {'privacy.html', 'terms.html'}
 SITEMAP_PAGES = ['index.html', 'features-windows.html', 'features-android.html',
                  'pricing.html', 'ai.html', 'platform.html', 'extensions.html', 'contact.html',
                  'privacy.html', 'terms.html', 'tokutei.html',
-                 'extensions-privacy.html', 'account-deletion.html']
+                 'extensions-privacy.html', 'account-deletion.html', 'dungeon-voyage-privacy.html']
 
 # 規約類の訳の頭に置く断り書き ({ja} = 日本語の原文への相対リンク)
 NOTICE = {
