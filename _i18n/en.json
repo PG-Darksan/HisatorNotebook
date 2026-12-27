@@ -810,5 +810,7 @@
  "当方は、本規約を変更することがあります。 重要な変更を行う場合は、 アプリ内またはウェブサイト上で告知します。": "We may change these Terms. If we make important changes, we will announce them in the App or on our website.",
  "準拠法・裁判管轄": "Governing law and jurisdiction",
  "本規約は日本法に準拠します。 本アプリに関して紛争が生じた場合は、 横浜地方裁判所を第一審の専属的合意管轄裁判所とします。": "These Terms are governed by the laws of Japan. Any dispute arising in connection with the App shall be subject to the exclusive agreed jurisdiction of the Yokohama District Court as the court of first instance.",
- "制定日：2026 年 8 月 28 日": "Established: August 28, 2026"
+ "制定日：2026 年 8 月 28 日": "Established: August 28, 2026",
+ "アプリ内のブラウザで AI の Web サイト（ChatGPT・Gemini・Claude・Grok・DeepSeek・Perplexity など）を開いて質問や本文を渡す場合は、 その内容がそのサイトの運営会社（OpenAI、Google LLC、Anthropic PBC、xAI、DeepSeek、Perplexity AI など）へ送信されます。 iOS 版のアプリは、AI へ送る前に、送る内容と送信先を画面に示して利用者の許可を求め、許可されなければ送信しません （送信先ごとに 1 回。許可はアプリの「API キー」の画面で取り消せます）。 当方は、本ポリシーに定めるのと同等以上の利用者データの保護を提供する AI 事業者に限って、上記の内容を送信します。": "When you open an AI website (ChatGPT, Gemini, Claude, Grok, DeepSeek, Perplexity, etc.) in the in-app browser and pass it a question or text, that content is sent to the company operating the site (OpenAI, Google LLC, Anthropic PBC, xAI, DeepSeek, Perplexity AI, etc.). Before sending anything to an AI service, the iOS app shows on screen what will be sent and to whom, and asks for the user’s permission; nothing is sent without permission (asked once per recipient; permission can be withdrawn on the app’s “API keys” screen). We send the above content only to AI providers that provide the same or equal protection of user data as described in this policy.",
+ "制定日：2026 年 8 月 28 日<t0/> 最終改定日：2026 年 12 月 27 日": "Established: August 28, 2026<t0/>Last revised: December 27, 2026"
 }
